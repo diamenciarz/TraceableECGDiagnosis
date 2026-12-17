@@ -1,0 +1,112 @@
+{
+  "patient_values": {
+    "V3": {
+      "files": [
+        "data/mapping_agents/V3/run.py",
+        "data/mapping_agents/V3/config.yaml",
+        "data/mapping_agents/V3/prompts/worker.txt",
+        "data/mapping_agents/V3/prompts/lead.txt",
+        "data/mapping_agents/V3/skills/resolve.md",
+        "data/mapping_agents/V2/run.py"
+      ]
+    },
+    "V2": {
+      "files": [
+        "data/mapping_agents/V2/run.py",
+        "data/mapping_agents/V2/config.yaml",
+        "data/mapping_agents/V2/prompts/worker.txt",
+        "data/mapping_agents/V2/prompts/lead.txt",
+        "data/mapping_agents/V2/skills/resolve.md"
+      ]
+    },
+    "V1": {
+      "files": [
+        "data/mapping_agents/V1/run.py",
+        "data/mapping_agents/V1/config.yaml",
+        "data/mapping_agents/V1/prompts/worker.txt",
+        "data/mapping_agents/V1/prompts/lead.txt",
+        "data/mapping_agents/V1/skills/resolve.md"
+      ]
+    }
+  },
+  "patient_values_default": "V3",
+  "mapping": {
+    "V3": {
+      "files": [
+        "data/mapping_agents/V3/run.py",
+        "data/mapping_agents/V3/config.yaml",
+        "data/mapping_agents/V3/prompts/worker.txt",
+        "data/mapping_agents/V3/prompts/lead.txt",
+        "data/mapping_agents/V3/skills/resolve.md",
+        "data/mapping_agents/V2/run.py"
+      ]
+    },
+    "V2": {
+      "files": [
+        "data/mapping_agents/V2/run.py",
+        "data/mapping_agents/V2/config.yaml",
+        "data/mapping_agents/V2/prompts/worker.txt",
+        "data/mapping_agents/V2/prompts/lead.txt",
+        "data/mapping_agents/V2/skills/resolve.md"
+      ]
+    },
+    "V1": {
+      "files": [
+        "data/mapping_agents/V1/run.py",
+        "data/mapping_agents/V1/config.yaml",
+        "data/mapping_agents/V1/prompts/worker.txt",
+        "data/mapping_agents/V1/prompts/lead.txt",
+        "data/mapping_agents/V1/skills/resolve.md"
+      ]
+    }
+  },
+  "reasoning": {
+    "V10": {
+      "files": [
+        "data/reasoning_agents/V10/run.py",
+        "data/reasoning_agents/V10/config.yaml",
+        "data/reasoning_agents/V10/prompts/system_prompt.txt",
+        "data/reasoning_agents/V10/prompts/human_prompt.txt",
+        "data/reasoning_agents/V10/prompts/worker.txt"
+      ]
+    },
+    "V9": {
+      "files": [
+        "data/reasoning_agents/V9/run.py",
+        "data/reasoning_agents/V9/config.yaml",
+        "data/reasoning_agents/V9/prompts/system_prompt.txt",
+        "data/reasoning_agents/V9/prompts/human_prompt.txt",
+        "data/reasoning_agents/V9/prompts/worker.txt"
+      ]
+    },
+    "V8": {
+      "files": [
+        "data/reasoning_agents/V8/run.py",
+        "data/reasoning_agents/V8/config.yaml",
+        "data/reasoning_agents/V8/prompts/system_prompt.txt",
+        "data/reasoning_agents/V8/prompts/human_prompt.txt",
+        "data/reasoning_agents/V8/prompts/worker.txt"
+      ]
+    }
+  },
+  "reasoning_default": "V10",
+  "kb_matching": {
+    "V1": {
+      "files": [
+        "data/kb_matching_agents/V1/run.py",
+        "data/kb_matching_agents/V1/config.yaml",
+        "data/kb_matching_agents/V1/prompts/diagnoses.txt",
+        "data/kb_matching_agents/V1/prompts/rules.txt",
+        "data/kb_matching_agents/V1/skills/match.md"
+      ]
+    }
+  },
+  "kb_matching_default": "V1",
+  "judge": {
+    "v1": {
+      "files": [
+        "src/app/prompts/reasoning_judge.md"
+      ]
+    }
+  }
+}

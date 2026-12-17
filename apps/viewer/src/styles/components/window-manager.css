@@ -1,0 +1,93 @@
+.source-viewer.is-windows-chrome {
+  border-radius: 0;
+}
+
+.source-viewer-actions button.is-window-close:not(:disabled):hover,
+.source-viewer-actions button.is-window-close:not(:disabled):focus-visible {
+  background: rgba(220, 38, 38, 0.95);
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #fff;
+}
+
+.source-viewer-actions button.is-window-close:not(:disabled):active {
+  background: rgba(185, 28, 28, 0.98);
+}
+
+.floating-window-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1rem;
+  margin-right: 0.5rem;
+  max-width: min(40vw, 320px);
+  font-size: 0.72rem;
+  color: rgba(229, 240, 247, 0.82);
+}
+
+.floating-window-breadcrumb-sep {
+  color: rgba(229, 240, 247, 0.45);
+  margin: 0 0.1rem;
+}
+
+.window-taskbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 65;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(8, 14, 18, 0.94);
+}
+
+.window-taskbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 0;
+  background: rgba(13, 20, 24, 0.95);
+  color: rgba(229, 240, 247, 0.92);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+}
+
+.window-taskbar-label {
+  max-width: 14rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.widget-with-actions {
+  position: relative;
+}
+
+.widget-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.25rem;
+}
+
+.widget-action-detach {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0;
+  background: rgba(12, 20, 26, 0.85);
+  color: rgba(229, 240, 247, 0.92);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72rem;
+}
+
+.unified-app-shell.is-clinician-wiki.has-taskbar {
+  padding-bottom: 2.5rem;
+}

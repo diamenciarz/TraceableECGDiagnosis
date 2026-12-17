@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "plugins": ["@stryker-mutator/vitest-runner"],
+  "mutate": [
+    "src/components/wiki/wikiTabs.ts",
+    "src/utils/caseSession.ts",
+    "src/components/reasoning/reasoningReportParse.ts"
+  ],
+  "vitest": {
+    "configFile": "vite.config.ts"
+  },
+  "reporters": ["clear-text", "json"],
+  "jsonReporter": {
+    "fileName": "reports/mutation/sta212-full-final.json"
+  },
+  "concurrency": 6,
+  "timeoutMS": 120000,
+  "disableTypeChecks": true,
+  "ignoreStatic": true
+}

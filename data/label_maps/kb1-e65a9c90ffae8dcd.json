@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "kb_hash": "kb1:e65a9c90ffae8dcd",
+  "kb_run": "data/graph_building/runs/run_20261201_160701 (branch runs/v8-full-20261201; kb_stamp.json there holds the same graph_sha256)",
+  "graph_sha256": "cb4a80bcadcc397c4d4717a6c6b412fa044c7e534dc5cddd6835f3cc4b91548c",
+  "rules": "data/label_maps/README.md",
+  "digest": "021404558b122faf11328a127319f1fe9dee3a85e033b1de34908c8b24448134",
+  "entries": [
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in anterior leads",
+      "id": "ISCAN",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 37,
+        "code": "ISCAN",
+        "description": "ischemic in anterior leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in anterior leads"
+      },
+      "rationale": "Ischaemic ST-T changes in anterior leads are anterior-wall ischaemia. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. The node names no ST elevation as a condition of the label: 'associated with ... precordial ST elevation' describes its pattern, so a label of ST-T changes or ST depression is not excluded. Relation: broader."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in lateral leads",
+      "id": "ISCLA",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 29,
+        "code": "ISCLA",
+        "description": "ischemic in lateral leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in lateral leads"
+      },
+      "rationale": "Ischaemic ST-T changes in lateral leads are lateral-wall ischaemia. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" The node is wider (lateral plus posterior wall) and does not require ST elevation. Relation: broader."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "subendocardial injury in lateral leads",
+      "id": "INJLA",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 41,
+        "code": "INJLA",
+        "description": "subendocardial injury in lateral leads",
+        "diagnostic_class": "MI",
+        "statement_category": "ischemic ST-T changes compatible with subendocardial injury",
+        "scp_ecg_description": "in lateral leads"
+      },
+      "rationale": "ST-T changes of subendocardial injury (ST depression) in lateral leads are lateral-wall ischaemia. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" The node is wider and does not require ST elevation, so ST depression is not excluded. Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: anterior wall",
+      "id": "STEMI: anterior wall",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: anterior wall"
+      },
+      "rationale": "The label is a STEMI; the wall is localisation detail. Node ST-Elevation Myocardial Infarction: \"ST elevation with chest pain meeting the stated ECG pattern.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: anterior wall",
+      "id": "STEMI: anterior wall",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: anterior wall"
+      },
+      "rationale": "An anterior-wall STEMI is anterior-wall infarction. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: apical",
+      "id": "STEMI: apical",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: apical"
+      },
+      "rationale": "The label is a STEMI; the wall is localisation detail. Node ST-Elevation Myocardial Infarction: \"ST elevation with chest pain meeting the stated ECG pattern.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: inferior wall",
+      "id": "STEMI: inferior wall",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: inferior wall"
+      },
+      "rationale": "The label is a STEMI; the wall is localisation detail. Node ST-Elevation Myocardial Infarction: \"ST elevation with chest pain meeting the stated ECG pattern.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: lateral wall",
+      "id": "STEMI: lateral wall",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: lateral wall"
+      },
+      "rationale": "The label is a STEMI; the wall is localisation detail. Node ST-Elevation Myocardial Infarction: \"ST elevation with chest pain meeting the stated ECG pattern.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "STEMI: septal",
+      "id": "STEMI: septal",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Stemi: septal"
+      },
+      "rationale": "The label is a STEMI; the wall is localisation detail. Node ST-Elevation Myocardial Infarction: \"ST elevation with chest pain meeting the stated ECG pattern.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: anterior wall",
+      "id": "Scar formation: anterior wall",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: anterior wall"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: anterior wall",
+      "id": "Scar formation: anterior wall",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: anterior wall"
+      },
+      "rationale": "Scar of the anterior wall is anterior-wall infarction (old). Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: apical",
+      "id": "Scar formation: apical",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: apical"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: inferior wall",
+      "id": "Scar formation: inferior wall",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: inferior wall"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: lateral wall",
+      "id": "Scar formation: lateral wall",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: lateral wall"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: posterior wall",
+      "id": "Scar formation: posterior wall",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: posterior wall"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Scar formation: septal",
+      "id": "Scar formation: septal",
+      "diagnosis": "prior_or_silent_mi",
+      "diagnosis_name": "Prior or Silent/Unrecognized Myocardial Infarction",
+      "description_sha256": "0dc4168b81f780a58cca66f04434fe7a90db512dc0e6a897ab6b8d5e82e8b38a",
+      "relation": "exact",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Scar formation: septal"
+      },
+      "rationale": "Scar formation is prior infarction; the wall is localisation detail. Node Prior or Silent/Unrecognized Myocardial Infarction: \"Prior or silent MI supported by pathological Q waves, imaging evidence of ischaemic-pattern myocardial loss, or pathological findings.\" Same diagnosis. Relation: exact."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "anterior wall",
+      "id": "Ischemia: anterior wall",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: anterior wall"
+      },
+      "rationale": "Anterior-wall ischaemia. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. The node names no ST elevation as a condition of the label: 'associated with ... precordial ST elevation' describes its pattern, so a label of ST-T changes or ST depression is not excluded. Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "lateral wall",
+      "id": "Ischemia: lateral wall",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: lateral wall"
+      },
+      "rationale": "Lateral-wall ischaemia. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" The node is wider (lateral plus posterior wall). Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "posterior wall",
+      "id": "Ischemia: posterior wall",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: posterior wall"
+      },
+      "rationale": "Posterior-wall ischaemia, as LUDB defines the label (the dataset's own definition is followed). Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" The node is wider (lateral plus posterior wall). Relation: broader."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "balloon occlusion",
+      "label": "myocardial ischaemia during balloon occlusion: LAD",
+      "id": "balloon_occlusion_lad",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "artery": "LAD",
+        "rule": "inflation recording = expected ischaemia",
+        "reason": "transient balloon-occlusion ischaemia, not infarction; label text is fixed per artery"
+      },
+      "rationale": "LAD occlusion principally supplies the anterior wall (principal-territory line; its territory also reaches the septum). Transient balloon ischaemia is not infarction. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. Relation: broader."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "balloon occlusion",
+      "label": "myocardial ischaemia during balloon occlusion: LCX",
+      "id": "balloon_occlusion_lcx",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "broader",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "artery": "LCX",
+        "rule": "inflation recording = expected ischaemia",
+        "reason": "transient balloon-occlusion ischaemia, not infarction; label text is fixed per artery"
+      },
+      "rationale": "LCX territory is lateral and posterior; transient balloon ischaemia. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" The node is wider than the territory of one artery's occlusion. Relation: broader."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "posterolateral_ischemia_suggested",
+      "diagnosis_name": "Posterolateral Ischaemia Suggested",
+      "description_sha256": "8dfa1d4cdd4817f31ddbc20c9668821a53c13347eecd18730ffd041a7a952089",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "inferobasal_ischemia_suspected",
+      "diagnosis_name": "Inferobasal Myocardial Ischaemia",
+      "description_sha256": "9b190933a838e524a5d27346977e25bfafdd85e9f8b562fb67f2b83bd8dadd72",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "st_elevation_myocardial_infarction",
+      "diagnosis_name": "ST-Elevation Myocardial Infarction",
+      "description_sha256": "5db4dba091874b3b19933144724cf7a6f617edc58d8f31d5b4d346eebcf30eeb",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "acute_myocardial_infarction",
+      "diagnosis_name": "Acute Myocardial Infarction",
+      "description_sha256": "caf91fcd8b0dc784a58d8a62c3479233bb21e45ae3119983d9820b43954ab5e8",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "proximal_lad_occlusion_suggested",
+      "diagnosis_name": "Proximal LAD Occlusion Suggested",
+      "description_sha256": "36c6d8f81417c96b89ad43b1c1510988c8d552db863b1e29dd7304118382c705",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "intermediate_lad_occlusion_suggested",
+      "diagnosis_name": "LAD Occlusion Between First Septal and First Diagonal Branches Suggested",
+      "description_sha256": "874a0c2e1e54969f7590b28ff43f1c7b5c9e71d14fcaed3cb0f64ff1e820347c",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "distal_lad_occlusion_suggested",
+      "diagnosis_name": "Distal LAD Occlusion Suggested",
+      "description_sha256": "dbf6b4f286354e94700c4bcf8b663940ec2bc39132dfcc6a749f816eda3c1481",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "suspected_left_main_coronary_occlusion",
+      "diagnosis_name": "Suspected Left Main Coronary Artery Occlusion",
+      "description_sha256": "69d0ffc26e6717ece41e8f3a647724ec68e4692e3090da6afa542a20e733dba3",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "suspected_r_c_a_occlusion_in_inferior_mi",
+      "diagnosis_name": "Suspected RCA Occlusion in Inferior MI",
+      "description_sha256": "8d37f5e7cb750c80b8563f03c3da6df7ff41119b2d8a280c0d7f125c42587b7a",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "suspected_circumflex_occlusion_in_inferior_mi",
+      "diagnosis_name": "Suspected Circumflex Occlusion in Inferior MI",
+      "description_sha256": "9147ae524ba4eaf723c56e4bc6e1933111d28199387949a7a80f1f2f321be439",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "multivessel_or_left_main_ischemia",
+      "diagnosis_name": "Suggestive ECG Evidence of Multivessel or Left Main Disease",
+      "description_sha256": "d04dc20fbfb80e2e38c0cc61951119da6a7af198f6f480e674ccb1ae822a15ac",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "must_not_call",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "diagnosis": "large_ischemic_area_at_risk",
+      "diagnosis_name": "Large Ischemic Area at Risk",
+      "description_sha256": "59bc562c555bc2ae85ab3ec70fb38e49e47348e6ee4a565df1294a1c6915343e",
+      "relation": "exact",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "rule": "baseline or post-occlusion recording = no ischaemia expected",
+        "reason": "the recording has no balloon occlusion; the label is a must_not_call row, so a call of the node is a false positive"
+      },
+      "rationale": "Negative label: no ischaemia at all. 'exact' on a negative means a call of this node contradicts the label, so the call is a false positive. Membership rule (README, 'Negative labels'): every KB node whose definition asserts acute ischaemia, infarction or occlusion. Never prior_or_silent_mi, because many STAFF patients carry prior infarction at baseline; never postischemic_t_wave_pattern_diagnosis, which is expected after balloon release."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "anterior myocardial infarction",
+      "id": "AMI",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 20,
+        "code": "AMI",
+        "description": "anterior myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "anterior myocardial infarction"
+      },
+      "rationale": "Anterior MI is anterior-wall infarction. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. Relation: broader."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: anterior wall",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: anterior wall",
+      "diagnosis": "anterior_stemi_localization",
+      "diagnosis_name": "Anterior Wall Ischemia or Infarction",
+      "description_sha256": "0592d024f0d225873602cf808fbcd37b03d71e787610775b2bc1dc31f726089b",
+      "relation": "broader",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: anterior wall"
+      },
+      "rationale": "Ischaemia, scar or suspected NSTEMI of the anterior wall are all anterior-wall ischaemia or infarction. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" The node is wider: it covers anterior-wall ischemia and infarction, with no acuity named. The node names no ST elevation as a condition of the label: 'associated with ... precordial ST elevation' describes its pattern, so a label of ST-T changes or ST depression is not excluded. Relation: broader."
+    }
+  ],
+  "reviewed_without_match": [
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "anterolateral myocardial infarction",
+      "id": "ALMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 21,
+        "code": "ALMI",
+        "description": "anterolateral myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "anterolateral myocardial infarction"
+      },
+      "reason": "Spans two walls. Anterior node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" names the anterior wall only; posterolateral node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" names the posterolateral wall only. A label that also covers another wall is not contained in a one-wall node, so neither is the same or wider."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in anterolateral leads",
+      "id": "ISCAL",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 15,
+        "code": "ISCAL",
+        "description": "ischemic in anterolateral leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in anterolateral leads"
+      },
+      "reason": "Spans two walls. Anterior node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" names the anterior wall only; posterolateral node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" names the posterolateral wall only. A label that also covers another wall is not contained in a one-wall node, so neither is the same or wider."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "subendocardial injury in anterolateral leads",
+      "id": "INJAL",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 28,
+        "code": "INJAL",
+        "description": "subendocardial injury in anterolateral leads",
+        "diagnostic_class": "MI",
+        "statement_category": "ischemic ST-T changes compatible with subendocardial injury",
+        "scp_ecg_description": "in anterolateral leads"
+      },
+      "reason": "Spans two walls. Anterior node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" names the anterior wall only; posterolateral node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" names the posterolateral wall only. A label that also covers another wall is not contained in a one-wall node, so neither is the same or wider."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "inferior myocardial infarction",
+      "id": "IMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 7,
+        "code": "IMI",
+        "description": "inferior myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "inferior myocardial infarction"
+      },
+      "reason": "No node's description names inferior MI. 'Suspected RCA Occlusion in Inferior MI': \"An inferior ST vector pattern may suggest RCA occlusion ...\" and 'Suspected Circumflex Occlusion in Inferior MI': \"Inferior-lead ST vector associated with circumflex coronary artery occlusion.\" name one artery, so they are narrower than inferior MI."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "inferolateral myocardial infarction",
+      "id": "ILMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 18,
+        "code": "ILMI",
+        "description": "inferolateral myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "inferolateral myocardial infarction"
+      },
+      "reason": "Spans two walls (inferior and lateral). No node's description covers both; the posterolateral node (Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\") names ischaemia of another region and no inferior node exists."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "inferoposterolateral myocardial infarction",
+      "id": "IPLMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 36,
+        "code": "IPLMI",
+        "description": "inferoposterolateral myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "inferoposterolateral myocardial infarction"
+      },
+      "reason": "Spans three walls. No node's description covers inferior, posterior and lateral walls together. Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\" \"An inferior ST vector pattern may suggest RCA occlusion; ...\" (RCA node) and \"Inferior-lead ST vector associated with circumflex coronary artery occlusion.\" (circumflex node) are artery-specific occlusion nodes, not a diagnosis of inferior infarction or ischaemia."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "inferoposterior myocardial infarction",
+      "id": "IPMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 38,
+        "code": "IPMI",
+        "description": "inferoposterior myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "inferoposterior myocardial infarction"
+      },
+      "reason": "Spans two walls (inferior and posterior). No node's description covers both. Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\" \"An inferior ST vector pattern may suggest RCA occlusion; ...\" (RCA node) and \"Inferior-lead ST vector associated with circumflex coronary artery occlusion.\" (circumflex node) are artery-specific occlusion nodes, not a diagnosis of inferior infarction or ischaemia."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "lateral myocardial infarction",
+      "id": "LMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 24,
+        "code": "LMI",
+        "description": "lateral myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "lateral myocardial infarction"
+      },
+      "reason": "Lateral infarction. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" It names ischaemia, not infarction, so it does not cover an infarction label; the anterior node names the anterior wall only."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "posterior myocardial infarction",
+      "id": "PMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 42,
+        "code": "PMI",
+        "description": "posterior myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "posterior myocardial infarction"
+      },
+      "reason": "Posterior infarction. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" It names ischaemia, not infarction, so it does not cover an infarction label; the anterior node names the anterior wall only."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "subendocardial injury in inferior leads",
+      "id": "INJIN",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 40,
+        "code": "INJIN",
+        "description": "subendocardial injury in inferior leads",
+        "diagnostic_class": "MI",
+        "statement_category": "ischemic ST-T changes compatible with subendocardial injury",
+        "scp_ecg_description": "in inferior leads"
+      },
+      "reason": "Inferior-lead injury. No node's description names inferior-wall ischaemia or injury; 'Inferobasal Myocardial Ischaemia' (\"ST depression in V1–V3 may indicate inferobasal ischaemia but is non-specific.\") is read in V1-V3, not in inferior leads."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "subendocardial injury in inferolateral leads",
+      "id": "INJIL",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 44,
+        "code": "INJIL",
+        "description": "subendocardial injury in inferolateral leads",
+        "diagnostic_class": "MI",
+        "statement_category": "ischemic ST-T changes compatible with subendocardial injury",
+        "scp_ecg_description": "in inferolateral leads"
+      },
+      "reason": "Inferolateral-lead injury spans two walls; no node's description covers an inferior wall. Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\" \"An inferior ST vector pattern may suggest RCA occlusion; ...\" (RCA node) and \"Inferior-lead ST vector associated with circumflex coronary artery occlusion.\" (circumflex node) are artery-specific occlusion nodes, not a diagnosis of inferior infarction or ischaemia."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in inferior leads",
+      "id": "ISCIN",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 22,
+        "code": "ISCIN",
+        "description": "ischemic in inferior leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in inferior leads"
+      },
+      "reason": "Inferior-lead ischaemia. No node's description names inferior-wall ischaemia; 'Inferobasal Myocardial Ischaemia' (\"ST depression in V1–V3 may indicate inferobasal ischaemia but is non-specific.\") is a V1-V3 pattern."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in inferolateral leads",
+      "id": "ISCIL",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 25,
+        "code": "ISCIL",
+        "description": "ischemic in inferolateral leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in inferolateral leads"
+      },
+      "reason": "Inferolateral-lead ischaemia spans two walls; no node's description covers an inferior wall. Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\" \"An inferior ST vector pattern may suggest RCA occlusion; ...\" (RCA node) and \"Inferior-lead ST vector associated with circumflex coronary artery occlusion.\" (circumflex node) are artery-specific occlusion nodes, not a diagnosis of inferior infarction or ischaemia."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "non-specific ischemic",
+      "id": "ISC_",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 11,
+        "code": "ISC_",
+        "description": "non-specific ischemic",
+        "diagnostic_class": "STTC",
+        "statement_category": "Basic roots for coding ST-T changes and abnormalities",
+        "scp_ecg_description": "ischemic ST-T changes"
+      },
+      "reason": "Non-specific ischaemic ST-T changes with no region. Every ischaemia node names a region or pattern ('Anterior-wall ...', 'posterolateral ischemia', 'ST depression in V1–V3', 'widespread ST-depression pattern'), so none is the same or wider. Anterior node: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\""
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: apical",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: apical",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: apical"
+      },
+      "reason": "The label is ischaemia, scar or suspected NSTEMI of the apical. No node's description names the apical: the anterior node says 'Anterior-wall', the posterolateral node 'posterolateral'. Anterior node: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\""
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: inferior wall",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: inferior wall",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: inferior wall"
+      },
+      "reason": "The label is ischaemia, scar or suspected NSTEMI of the inferior wall. No node's description names the inferior wall: the anterior node says 'Anterior-wall', the posterolateral node 'posterolateral'. Anterior node: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\""
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: lateral wall",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: lateral wall",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: lateral wall"
+      },
+      "reason": "The label is ischaemia, scar or suspected NSTEMI of the lateral wall. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" names ischaemia only; scar and NSTEMI are infarction, so the label's cases are not all inside the node."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: posterior wall",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: posterior wall",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: posterior wall"
+      },
+      "reason": "The label is ischaemia, scar or suspected NSTEMI of the posterior wall. Node Posterolateral Ischaemia Suggested: \"An ECG pattern suggestive of posterolateral ischemia.\" names ischaemia only; scar and NSTEMI are infarction, so the label's cases are not all inside the node."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "Undefined ischemia/scar/supp.NSTEMI: septal",
+      "id": "Undefined ischemia/scar/supp.NSTEMI: septal",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Undefined ischemia/scar/supp.nstemi: septal"
+      },
+      "reason": "The label is ischaemia, scar or suspected NSTEMI of the septal. It names the septum. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" says 'Anterior-wall', which does not cover the septum. Judgement call for Stan."
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "apical",
+      "id": "Ischemia: apical",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: apical"
+      },
+      "reason": "Ischaemia of the apical. No node's description names it: the anterior node says 'Anterior-wall', the posterolateral node 'posterolateral'. Anterior node: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\""
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "inferior wall",
+      "id": "Ischemia: inferior wall",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: inferior wall"
+      },
+      "reason": "Ischaemia of the inferior wall. No node's description names it: the anterior node says 'Anterior-wall', the posterolateral node 'posterolateral'. Anterior node: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" Posterolateral node: \"An ECG pattern suggestive of posterolateral ischemia.\""
+    },
+    {
+      "dataset": "ludb",
+      "group": "Ischemia",
+      "label": "septal",
+      "id": "Ischemia: septal",
+      "source": {
+        "file": "data/evaluation/catalogs/ludb.csv",
+        "column": "Ischemia",
+        "text": "Ischemia: septal"
+      },
+      "reason": "Ischaemia of the septum. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" says 'Anterior-wall', which does not cover the septum. Judgement call for Stan."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "anteroseptal myocardial infarction",
+      "id": "ASMI",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 8,
+        "code": "ASMI",
+        "description": "anteroseptal myocardial infarction",
+        "diagnostic_class": "MI",
+        "statement_category": "Myocardial Infarction",
+        "scp_ecg_description": "anteroseptal myocardial infarction"
+      },
+      "reason": "The label names the septum. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" says 'Anterior-wall', which does not cover the septum, so the node is not the same or wider. Judgement call for Stan."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "STTC",
+      "label": "ischemic in anteroseptal leads",
+      "id": "ISCAS",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 27,
+        "code": "ISCAS",
+        "description": "ischemic in anteroseptal leads",
+        "diagnostic_class": "STTC",
+        "statement_category": "ischemic ST-T changes",
+        "scp_ecg_description": "in anteroseptal leads"
+      },
+      "reason": "The label names the septum. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" says 'Anterior-wall', which does not cover the septum, so the node is not the same or wider. Judgement call for Stan."
+    },
+    {
+      "dataset": "ptb_xl",
+      "group": "MI",
+      "label": "subendocardial injury in anteroseptal leads",
+      "id": "INJAS",
+      "source": {
+        "file": "data/evaluation/catalogs/scp_statements.csv",
+        "row": 23,
+        "code": "INJAS",
+        "description": "subendocardial injury in anteroseptal leads",
+        "diagnostic_class": "MI",
+        "statement_category": "ischemic ST-T changes compatible with subendocardial injury",
+        "scp_ecg_description": "in anteroseptal leads"
+      },
+      "reason": "The label names the septum. Node Anterior Wall Ischemia or Infarction: \"Anterior-wall ischemia/infarction is associated with LAD occlusion and precordial ST elevation.\" says 'Anterior-wall', which does not cover the septum, so the node is not the same or wider. Judgement call for Stan."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "balloon occlusion",
+      "label": "myocardial ischaemia during balloon occlusion: RCA",
+      "id": "balloon_occlusion_rca",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "artery": "RCA",
+        "rule": "inflation recording = expected ischaemia",
+        "reason": "transient balloon-occlusion ischaemia, not infarction"
+      },
+      "reason": "No node's description covers RCA-territory ischaemia. 'Suspected RCA Occlusion in Inferior MI' (\"An inferior ST vector pattern may suggest RCA occlusion ...\") is an occlusion-localisation node, not an ischaemia diagnosis, and 'Inferobasal Myocardial Ischaemia' (\"ST depression in V1–V3 ...\") is not inferior."
+    },
+    {
+      "dataset": "staff_iii",
+      "group": "balloon occlusion",
+      "label": "myocardial ischaemia during balloon occlusion: LM",
+      "id": "balloon_occlusion_lm",
+      "source": {
+        "file": "src/evaluation/staff_labels.py",
+        "artery": "LM",
+        "rule": "inflation recording = expected ischaemia",
+        "reason": "transient balloon-occlusion ischaemia, not infarction"
+      },
+      "reason": "No node's description covers left-main occlusion ischaemia. 'Suspected Left Main Coronary Artery Occlusion' (\"ECG pattern suggestive of acute left main coronary artery occlusion; not definitive proof of anatomy.\") is an occlusion-localisation node, and 'Suggestive ECG Evidence of Multivessel or Left Main Disease' (\"A widespread ST-depression pattern is suggestive of multivessel or left-main disease, not definitive.\") is evidence of disease, not the occlusion event."
+    }
+  ]
+}

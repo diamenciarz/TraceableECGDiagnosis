@@ -1,0 +1,2714 @@
+{
+  "active_all_true": [
+    "aVL_vector_localization_qualifier",
+    "acquired_rbbb_in_mi_context",
+    "acute_mi_advanced_av_block_caveat",
+    "acute_mi_av_nodal_block_context",
+    "acute_mi_classification_context",
+    "acute_mi_conduction_disturbance_context",
+    "acute_mi_ecg_timing_qualifier",
+    "acute_mi_mimic_differential",
+    "aha_ecg_lexicon_convention",
+    "aivr_context",
+    "arc2_procedural_definition_qualifier",
+    "atrial_fibrillation_troponin_st_change_caveat",
+    "atrial_infarction_qualifier",
+    "av_conduction_blood_supply_caveat",
+    "basal_st_vector_pattern_caveat",
+    "cabg_ecg_caveat",
+    "cabg_injury_followup_caveat",
+    "cabg_troponin_injury_mass_context",
+    "chronic_kidney_disease_troponin_context",
+    "circumflex_localization_caveat",
+    "deep_anterior_pattern_caveat",
+    "early_diagonal_lad_anatomy_caveat",
+    "epidemiological_ecg_mi_context",
+    "inferior_artery_pattern_caveat",
+    "inferior_st_vector_anatomy_caveat",
+    "inferoposterior_localization_caveat",
+    "injury_vs_ischaemia_ecg_caveat",
+    "ischemia_grade_context",
+    "ischemic_st_changes_temporal_caveat",
+    "lad_branch_vector_caveat",
+    "lad_localization_caveat",
+    "lad_occlusion_pattern_qualifier",
+    "lbbb_diagnostic_reliability_qualifier",
+    "lbbb_infarction_criteria_caveat",
+    "left_main_conduction_caveat",
+    "mi_imaging_modalities_context",
+    "mi_intraventricular_conduction_qualifier",
+    "minoca_workup_qualifier",
+    "myocardial_injury_context",
+    "nonstandard_st_lead_thresholds",
+    "nonsustained_vt_reperfusion_caveat",
+    "pericarditis_clinical_and_ecg_features",
+    "posterior_ischaemia_extent_caveat",
+    "posterior_lead_left_main_caveat",
+    "prior_mi_q_wave_coding_caveat",
+    "prior_mi_qrs_scoring_context",
+    "prior_q_wave_ecg_caveat",
+    "procedural_myocardial_injury_context",
+    "proximal_lad_localization_qualifier",
+    "proximal_sinoatrial_block_localization",
+    "q_wave_ischaemia_reperfusion_caveat",
+    "q_wave_prior_mi_coding_caveat",
+    "rca_territory_context",
+    "reinfarction_ecg_caveat",
+    "reinfarction_sampling_caveat",
+    "reperfusion_arrhythmia_context",
+    "reperfusion_early_large_area_qualifier",
+    "reperfusion_timing_context",
+    "resource_limited_q_wave_mi_context",
+    "rv_st_elevation_mimic_qualifier",
+    "sinus_bradycardia_in_mi_context",
+    "sinus_bradycardia_mechanisms",
+    "sinus_node_blood_supply_context",
+    "st_deviation_score_context",
+    "st_elevation_lead_threshold_qualifier",
+    "st_elevation_reperfusion_caveat",
+    "st_shift_not_specific_caveat",
+    "st_vector_localization_caveat",
+    "stemi_label_caveat",
+    "stemi_risk_index_mortality_context",
+    "stemi_transfer_risk_qualifier",
+    "supplemental_lead_st_thresholds",
+    "sustained_monomorphic_vt_context",
+    "takotsubo_context",
+    "trial_mi_standardization_qualifier",
+    "troponin_assay_caveat",
+    "type4a_assay_caveat",
+    "type4b_timing_qualifier",
+    "type4c_excerpt_caveat",
+    "type_1_mi_context",
+    "type_1_mi_ecg_classification",
+    "type_2_mi_context",
+    "type_3_autopsy_reclassification",
+    "v4r_distal_rca_context",
+    "v4r_localization_caveat",
+    "very_proximal_lad_conduction_caveat",
+    "very_proximal_lad_infranodal_block_context"
+  ],
+  "active_empty": [],
+  "classified_all_true": {
+    "aVL_vector_localization_qualifier": {
+      "active": true
+    },
+    "acquired_rbbb_in_mi_context": {
+      "active": true
+    },
+    "acute_mi_advanced_av_block_caveat": {
+      "active": true
+    },
+    "acute_mi_av_nodal_block_context": {
+      "active": true
+    },
+    "acute_mi_classification_context": {
+      "active": true
+    },
+    "acute_mi_conduction_disturbance_context": {
+      "active": true
+    },
+    "acute_mi_ecg_timing_qualifier": {
+      "active": true
+    },
+    "acute_mi_mimic_differential": {
+      "active": true
+    },
+    "aha_ecg_lexicon_convention": {
+      "active": true
+    },
+    "aivr_context": {
+      "active": true
+    },
+    "arc2_procedural_definition_qualifier": {
+      "active": true
+    },
+    "atrial_fibrillation_troponin_st_change_caveat": {
+      "active": true
+    },
+    "atrial_infarction_qualifier": {
+      "active": true
+    },
+    "av_conduction_blood_supply_caveat": {
+      "active": true
+    },
+    "basal_st_vector_pattern_caveat": {
+      "active": true
+    },
+    "cabg_ecg_caveat": {
+      "active": true
+    },
+    "cabg_injury_followup_caveat": {
+      "active": true
+    },
+    "cabg_troponin_injury_mass_context": {
+      "active": true
+    },
+    "chronic_kidney_disease_troponin_context": {
+      "active": true
+    },
+    "circumflex_localization_caveat": {
+      "active": true
+    },
+    "deep_anterior_pattern_caveat": {
+      "active": true
+    },
+    "early_diagonal_lad_anatomy_caveat": {
+      "active": true
+    },
+    "epidemiological_ecg_mi_context": {
+      "active": true
+    },
+    "inferior_artery_pattern_caveat": {
+      "active": true
+    },
+    "inferior_st_vector_anatomy_caveat": {
+      "active": true
+    },
+    "inferoposterior_localization_caveat": {
+      "active": true
+    },
+    "injury_vs_ischaemia_ecg_caveat": {
+      "active": true
+    },
+    "ischemia_grade_context": {
+      "active": true
+    },
+    "ischemic_st_changes_temporal_caveat": {
+      "active": true
+    },
+    "lad_branch_vector_caveat": {
+      "active": true
+    },
+    "lad_localization_caveat": {
+      "active": true
+    },
+    "lad_occlusion_pattern_qualifier": {
+      "active": true
+    },
+    "lbbb_diagnostic_reliability_qualifier": {
+      "active": true
+    },
+    "lbbb_infarction_criteria_caveat": {
+      "active": true
+    },
+    "left_main_conduction_caveat": {
+      "active": true
+    },
+    "mi_imaging_modalities_context": {
+      "active": true
+    },
+    "mi_intraventricular_conduction_qualifier": {
+      "active": true
+    },
+    "minoca_workup_qualifier": {
+      "active": true
+    },
+    "myocardial_injury_context": {
+      "active": true
+    },
+    "nonstandard_st_lead_thresholds": {
+      "active": true
+    },
+    "nonsustained_vt_reperfusion_caveat": {
+      "active": true
+    },
+    "pericarditis_clinical_and_ecg_features": {
+      "active": true
+    },
+    "posterior_ischaemia_extent_caveat": {
+      "active": true
+    },
+    "posterior_lead_left_main_caveat": {
+      "active": true
+    },
+    "prior_mi_q_wave_coding_caveat": {
+      "active": true
+    },
+    "prior_mi_qrs_scoring_context": {
+      "active": true
+    },
+    "prior_q_wave_ecg_caveat": {
+      "active": true
+    },
+    "procedural_myocardial_injury_context": {
+      "active": true
+    },
+    "proximal_lad_localization_qualifier": {
+      "active": true
+    },
+    "proximal_sinoatrial_block_localization": {
+      "active": true
+    },
+    "q_wave_ischaemia_reperfusion_caveat": {
+      "active": true
+    },
+    "q_wave_prior_mi_coding_caveat": {
+      "active": true
+    },
+    "rca_territory_context": {
+      "active": true
+    },
+    "reinfarction_ecg_caveat": {
+      "active": true
+    },
+    "reinfarction_sampling_caveat": {
+      "active": true
+    },
+    "reperfusion_arrhythmia_context": {
+      "active": true
+    },
+    "reperfusion_early_large_area_qualifier": {
+      "active": true
+    },
+    "reperfusion_timing_context": {
+      "active": true
+    },
+    "resource_limited_q_wave_mi_context": {
+      "active": true
+    },
+    "rv_st_elevation_mimic_qualifier": {
+      "active": true
+    },
+    "sinus_bradycardia_in_mi_context": {
+      "active": true
+    },
+    "sinus_bradycardia_mechanisms": {
+      "active": true
+    },
+    "sinus_node_blood_supply_context": {
+      "active": true
+    },
+    "st_deviation_score_context": {
+      "active": true
+    },
+    "st_elevation_lead_threshold_qualifier": {
+      "active": true
+    },
+    "st_elevation_reperfusion_caveat": {
+      "active": true
+    },
+    "st_shift_not_specific_caveat": {
+      "active": true
+    },
+    "st_vector_localization_caveat": {
+      "active": true
+    },
+    "stemi_label_caveat": {
+      "active": true
+    },
+    "stemi_risk_index_mortality_context": {
+      "active": true
+    },
+    "stemi_transfer_risk_qualifier": {
+      "active": true
+    },
+    "supplemental_lead_st_thresholds": {
+      "active": true
+    },
+    "sustained_monomorphic_vt_context": {
+      "active": true
+    },
+    "takotsubo_context": {
+      "active": true
+    },
+    "trial_mi_standardization_qualifier": {
+      "active": true
+    },
+    "troponin_assay_caveat": {
+      "active": true
+    },
+    "type4a_assay_caveat": {
+      "active": true
+    },
+    "type4b_timing_qualifier": {
+      "active": true
+    },
+    "type4c_excerpt_caveat": {
+      "active": true
+    },
+    "type_1_mi_context": {
+      "active": true
+    },
+    "type_1_mi_ecg_classification": {
+      "active": true
+    },
+    "type_2_mi_context": {
+      "active": true
+    },
+    "type_3_autopsy_reclassification": {
+      "active": true
+    },
+    "v4r_distal_rca_context": {
+      "active": true
+    },
+    "v4r_localization_caveat": {
+      "active": true
+    },
+    "very_proximal_lad_conduction_caveat": {
+      "active": true
+    },
+    "very_proximal_lad_infranodal_block_context": {
+      "active": true
+    }
+  },
+  "classified_empty": {
+    "aVL_vector_localization_qualifier": {
+      "active": false
+    },
+    "acquired_rbbb_in_mi_context": {
+      "active": false
+    },
+    "acute_mi_advanced_av_block_caveat": {
+      "active": false
+    },
+    "acute_mi_av_nodal_block_context": {
+      "active": false
+    },
+    "acute_mi_classification_context": {
+      "active": false
+    },
+    "acute_mi_conduction_disturbance_context": {
+      "active": false
+    },
+    "acute_mi_ecg_timing_qualifier": {
+      "active": false
+    },
+    "acute_mi_mimic_differential": {
+      "active": false
+    },
+    "aha_ecg_lexicon_convention": {
+      "active": false
+    },
+    "aivr_context": {
+      "active": false
+    },
+    "arc2_procedural_definition_qualifier": {
+      "active": false
+    },
+    "atrial_fibrillation_troponin_st_change_caveat": {
+      "active": false
+    },
+    "atrial_infarction_qualifier": {
+      "active": false
+    },
+    "av_conduction_blood_supply_caveat": {
+      "active": false
+    },
+    "basal_st_vector_pattern_caveat": {
+      "active": false
+    },
+    "cabg_ecg_caveat": {
+      "active": false
+    },
+    "cabg_injury_followup_caveat": {
+      "active": false
+    },
+    "cabg_troponin_injury_mass_context": {
+      "active": false
+    },
+    "chronic_kidney_disease_troponin_context": {
+      "active": false
+    },
+    "circumflex_localization_caveat": {
+      "active": false
+    },
+    "deep_anterior_pattern_caveat": {
+      "active": false
+    },
+    "early_diagonal_lad_anatomy_caveat": {
+      "active": false
+    },
+    "epidemiological_ecg_mi_context": {
+      "active": false
+    },
+    "inferior_artery_pattern_caveat": {
+      "active": false
+    },
+    "inferior_st_vector_anatomy_caveat": {
+      "active": false
+    },
+    "inferoposterior_localization_caveat": {
+      "active": false
+    },
+    "injury_vs_ischaemia_ecg_caveat": {
+      "active": false
+    },
+    "ischemia_grade_context": {
+      "active": false
+    },
+    "ischemic_st_changes_temporal_caveat": {
+      "active": false
+    },
+    "lad_branch_vector_caveat": {
+      "active": false
+    },
+    "lad_localization_caveat": {
+      "active": false
+    },
+    "lad_occlusion_pattern_qualifier": {
+      "active": false
+    },
+    "lbbb_diagnostic_reliability_qualifier": {
+      "active": false
+    },
+    "lbbb_infarction_criteria_caveat": {
+      "active": false
+    },
+    "left_main_conduction_caveat": {
+      "active": false
+    },
+    "mi_imaging_modalities_context": {
+      "active": false
+    },
+    "mi_intraventricular_conduction_qualifier": {
+      "active": false
+    },
+    "minoca_workup_qualifier": {
+      "active": false
+    },
+    "myocardial_injury_context": {
+      "active": false
+    },
+    "nonstandard_st_lead_thresholds": {
+      "active": false
+    },
+    "nonsustained_vt_reperfusion_caveat": {
+      "active": false
+    },
+    "pericarditis_clinical_and_ecg_features": {
+      "active": false
+    },
+    "posterior_ischaemia_extent_caveat": {
+      "active": false
+    },
+    "posterior_lead_left_main_caveat": {
+      "active": false
+    },
+    "prior_mi_q_wave_coding_caveat": {
+      "active": false
+    },
+    "prior_mi_qrs_scoring_context": {
+      "active": false
+    },
+    "prior_q_wave_ecg_caveat": {
+      "active": false
+    },
+    "procedural_myocardial_injury_context": {
+      "active": false
+    },
+    "proximal_lad_localization_qualifier": {
+      "active": false
+    },
+    "proximal_sinoatrial_block_localization": {
+      "active": false
+    },
+    "q_wave_ischaemia_reperfusion_caveat": {
+      "active": false
+    },
+    "q_wave_prior_mi_coding_caveat": {
+      "active": false
+    },
+    "rca_territory_context": {
+      "active": false
+    },
+    "reinfarction_ecg_caveat": {
+      "active": false
+    },
+    "reinfarction_sampling_caveat": {
+      "active": false
+    },
+    "reperfusion_arrhythmia_context": {
+      "active": false
+    },
+    "reperfusion_early_large_area_qualifier": {
+      "active": false
+    },
+    "reperfusion_timing_context": {
+      "active": false
+    },
+    "resource_limited_q_wave_mi_context": {
+      "active": false
+    },
+    "rv_st_elevation_mimic_qualifier": {
+      "active": false
+    },
+    "sinus_bradycardia_in_mi_context": {
+      "active": false
+    },
+    "sinus_bradycardia_mechanisms": {
+      "active": false
+    },
+    "sinus_node_blood_supply_context": {
+      "active": false
+    },
+    "st_deviation_score_context": {
+      "active": false
+    },
+    "st_elevation_lead_threshold_qualifier": {
+      "active": false
+    },
+    "st_elevation_reperfusion_caveat": {
+      "active": false
+    },
+    "st_shift_not_specific_caveat": {
+      "active": false
+    },
+    "st_vector_localization_caveat": {
+      "active": false
+    },
+    "stemi_label_caveat": {
+      "active": false
+    },
+    "stemi_risk_index_mortality_context": {
+      "active": false
+    },
+    "stemi_transfer_risk_qualifier": {
+      "active": false
+    },
+    "supplemental_lead_st_thresholds": {
+      "active": false
+    },
+    "sustained_monomorphic_vt_context": {
+      "active": false
+    },
+    "takotsubo_context": {
+      "active": false
+    },
+    "trial_mi_standardization_qualifier": {
+      "active": false
+    },
+    "troponin_assay_caveat": {
+      "active": false
+    },
+    "type4a_assay_caveat": {
+      "active": false
+    },
+    "type4b_timing_qualifier": {
+      "active": false
+    },
+    "type4c_excerpt_caveat": {
+      "active": false
+    },
+    "type_1_mi_context": {
+      "active": false
+    },
+    "type_1_mi_ecg_classification": {
+      "active": false
+    },
+    "type_2_mi_context": {
+      "active": false
+    },
+    "type_3_autopsy_reclassification": {
+      "active": false
+    },
+    "v4r_distal_rca_context": {
+      "active": false
+    },
+    "v4r_localization_caveat": {
+      "active": false
+    },
+    "very_proximal_lad_conduction_caveat": {
+      "active": false
+    },
+    "very_proximal_lad_infranodal_block_context": {
+      "active": false
+    }
+  },
+  "diagnoses_with_qualifier_nodes": [
+    "acute_st_elevation_pattern",
+    "abnormal_j_point_st_depression",
+    "proximal_lad_stenosis_or_cva_pattern",
+    "anterior_wall_ischemia_infarction",
+    "proximal_lad_occlusion_suspected",
+    "stemi_presentation_pattern",
+    "myocardial_injury",
+    "acute_myocardial_infarction",
+    "large_salvageable_ischemic_area",
+    "suspected_rca_occlusion",
+    "suspected_circumflex_occlusion",
+    "type_1_myocardial_infarction",
+    "type_2_myocardial_infarction",
+    "type_3_mi",
+    "cardiac_procedural_myocardial_injury",
+    "type_4a_mi",
+    "suspected_very_proximal_lad_occlusion",
+    "type_4b_mi",
+    "suspected_lad_between_first_septal_and_diagonal",
+    "type_4c_mi",
+    "suspected_lad_early_diagonal_branch_occlusion",
+    "type_5_mi",
+    "suspected_left_main_occlusion",
+    "arc2_periprocedural_mi",
+    "arc2_significant_procedural_injury",
+    "reinfarction",
+    "takotsubo_syndrome",
+    "suspected_inferobasal_ischaemia",
+    "minoca",
+    "stemi_risk_index_assessment",
+    "prior_myocardial_infarction",
+    "prolonged_pr_interval",
+    "aivr_reperfusion_arrhythmia",
+    "nonsustained_ventricular_tachycardia",
+    "acute_pericarditis"
+  ],
+  "format_all": "Diagnosis abnormal_j_point_st_depression\n  - [always] nonstandard_st_lead_thresholds\n    text: The cited abnormal J-point elevation cut-points are 0.5 mm in V7\u2013V9 and 0.5 mm in V3R/V4R, except 1 mm is more appropriate in males younger than 30 years. These right-sided and posterior leads are not computed by this system; do not substitute a standard V lead.\n    description: Noncomputed supplemental-lead criteria.\n    sources: ['AHA_Ischemia_Infarction_2009_PartVI/V1/6']\n    qualifies: abnormal_j_point_st_depression, acute_st_elevation_pattern\nDiagnosis acute_myocardial_infarction\n  - [always] acquired_rbbb_in_mi_context\n    text: Distinguish acquired from pre-existing RBBB in MI for prognosis: acquired RBBB is commonly associated with very proximal LAD occlusion and poor prognosis; QR/qR in V1 suggests acquired RBBB, while RsR\u2032 suggests pre-existing RBBB. Pre-existing RBBB does not carry the same excess in-hospital mortality; comparison with prior ECG is important. Acquired bundle-branch block in anterior MI is typically RBBB \u00b1 left hemiblock; complete LBBB is rare in acute anterior MI and may occur with inferoposterior MI during AV nodal block and slow rate. Delayed LBBB after a long interval can reflect phase-4 block. These findings depend on beat morphology and timing unavailable to the current feature engine.\n    description: Prognostic and morphological distinction between acquired and preexisting RBBB.\n    sources: ['ECG_Emergency_Decision_Making/V1/53', 'ECG_Emergency_Decision_Making/V1/54']\n    qualifies: acute_myocardial_infarction\n  - [always] acute_mi_advanced_av_block_caveat\n    text: For second-degree-or-worse AV conduction disturbances in acute MI, inferoposterior infarction is associated with proximal RCA and anterior infarction with proximal LAD. Escape rhythms are narrow or wide QRS in inferoposterior MI and wide QRS in anterior MI; reported rates are 40\u201360 bpm in inferoposterior MI and <40 bpm in anterior MI. Incidence is reported at 12\u201320% and 5%, respectively, with excess in-hospital mortality 2\u20133\u00d7 and 4\u00d7, respectively. These are clinical associations, not diagnostic criteria.\n    description: Territory-specific AV block associations and prognosis.\n    sources: ['ECG_Emergency_Decision_Making/V1/51']\n    qualifies: acute_myocardial_infarction\n  - [always] acute_mi_av_nodal_block_context\n    text: Acute MI-related AV nodal block is usually associated with RCA occlusion proximal to the RV branch and may appear as PR prolongation >200 ms, Wenckebach, 2:1, or complete AV nodal block; cited examples involve inferoposterior MI. High-degree AV nodal block has 2\u20133-fold excess mortality. In 2:1 AV nodal block the conducted P wave typically has a markedly prolonged PR, whereas subnodal 2:1 block usually has a normal conducted PR. Inferior-MI AV nodal block is rarely permanent; long-term pacing is indicated only for symptomatic second-degree or complete block persisting >2 weeks. Early reperfusion, preferably primary PCI, is emphasized.\n    description: Localization, prognostic, ECG-pattern and management context for AV nodal block during MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/50']\n    qualifies: acute_myocardial_infarction, prolonged_pr_interval\n  - [always] acute_mi_classification_context\n    text: STEMI, NSTEMI, and unstable angina are customarily included in ACS. Clinical ECG classification and MI type should be determined from the full clinical presentation and current universal-definition criteria. ECG patterns and laboratory, imaging, and sometimes pathological findings must be interpreted in the context of the event time course. A computable MI phenotype requires careful informatics translation; in research use, verify acute MI in the record rather than inferring it from billing codes.\n    description: Clinical context for ECG presentation labels and MI categories.\n    sources: ['Fourth_Definition_of_MI_2018/V2/59']\n    qualifies: acute_myocardial_infarction\n  - [always] acute_mi_conduction_disturbance_context\n    text: Conduction disturbances between sinus node and right atrium, and between atrium and ventricles, have prognostic and therapeutic significance and should be recognized immediately. The block site is related to the occluded coronary artery.\n    description: Clinical significance of conduction block in acute MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/43']\n    qualifies: acute_myocardial_infarction\n  - [always] acute_mi_mimic_differential\n    text: Acute MI mimics in the cited source include pulmonary embolism, acute pericarditis, aortic dissection, pancreatitis, cholecystitis, myocarditis, and Takotsubo syndrome. Aortic dissection can have a normal ECG or ST changes, including pericarditis-like changes with aortic-root involvement/pericardial hemorrhage; suspect from clinical context and confirm with CT, transesophageal echocardiography, or MRI (aortography rarely needed). Dissection pain may radiate posteriorly and be pulsatile/systolic, unlike typical MI. Myocarditis may mimic MI and is diagnosed by excluding MI and assessing clinical course, with biopsy if needed. Pancreatitis/cholecystitis may cause chest pain and are distinguished using abdominal ultrasound and appropriate blood tests. ECG findings alone do not establish these alternatives.\n    description: Reviewer context for noncoronary MI mimics, especially pulmonary embolism.\n    sources: ['ECG_Emergency_Decision_Making/V1/71', 'ECG_Emergency_Decision_Making/V1/72', 'ECG_Emergency_Decision_Making/V1/78', 'ECG_Emergency_Decision_Making/V1/79', 'ECG_Emergency_Decision_Making/V1/80']\n    qualifies: acute_myocardial_infarction, acute_st_elevation_pattern\n  - [always] av_conduction_blood_supply_caveat\n    text: The AV conduction system comprises the AV node, bundle of His, and bundle branches. RCA supply reaches the AV node and proximal His; LAD septal branches supply distal His, right bundle, and anterior left fascicle; posterior left fascicle has septal supply from both LAD and RCA.\n    description: Anatomic blood-supply context for conduction findings.\n    sources: ['ECG_Emergency_Decision_Making/V1/46']\n    qualifies: acute_myocardial_infarction\n  - [always] chronic_kidney_disease_troponin_context\n    text: Baseline cTn elevation is common in CKD, especially with hs-cTnT in end-stage disease. Use serial changes as in patients with normal renal function; do not use different cTn decision thresholds solely for CKD. An unchanged elevated value is likely chronic injury when event timing makes a rise/fall unlikely. A short-term absent change in a late presenter with strong clinical evidence should not rule out MI. Rising/falling cTn may reflect volume overload or heart failure as well as MI; integrate symptoms, new ischaemic ECG changes, and imaging. CKD-related elevation reflects myocardial injury and is prognostic; renal clearance has only a minor effect at low cTn levels and not during acute injury.\n    description: CKD-specific context for serial cTn interpretation.\n    sources: ['Fourth_Definition_of_MI_2018/V2/32']\n    qualifies: acute_myocardial_infarction, myocardial_injury\n  - [always] epidemiological_ecg_mi_context\n    text: The WHO ECG-based definition of MI was established primarily for epidemiological use; the original description, with minor modifications, remains in use in epidemiological surveys.\n    description: Historical purpose of the ECG-based definition.\n    sources: ['Fourth_Definition_of_MI_2018/V2/1']\n    qualifies: acute_myocardial_infarction\n  - [always] injury_vs_ischaemia_ecg_caveat\n    text: ECG manifestations of acute or chronic myocardial injury cannot initially be distinguished from acute myocardial ischaemia. Rapidly developing dynamic ECG changes that temporally match the clinical presentation may support acute ischaemia/MI in a symptomatic patient with elevated cTn. ECG abnormalities also occur with myocarditis and takotsubo syndrome.\n    description: Interpretive limitation of ECG evidence in myocardial injury.\n    sources: ['Fourth_Definition_of_MI_2018/V2/41']\n    qualifies: acute_myocardial_infarction\n  - [always] ischemia_grade_context\n    text: After coronary occlusion, the source describes three grades: grade 1, peaked symmetrical T waves without ST elevation; grade 2, ST elevation without terminal QRS distortion; grade 3, terminal QRS distortion with ST elevation and J-point/R-wave ratio >0.5. Grade III is associated with more high-degree AV block and reinfarction. Reperfusion within 2 hours yields similar benefit for grades II and III; later reperfusion has less benefit, with grade III linked to higher in-hospital mortality. These morphology criteria are not fully computable from the available ECG leaves.\n    description: Morphology-based ischemia grade descriptions and prognostic context.\n    sources: ['ECG_Emergency_Decision_Making/V1/38']\n    qualifies: acute_myocardial_infarction\n  - [always] lbbb_diagnostic_reliability_qualifier\n    text: In patients with LBBB and chest pain, the ECG is not a reliable source of information for diagnosing ischaemia or MI; the source authors favor reperfusion when the clinical presentation suggests MI, whereas ACC/AHA guidance cited here suggests reperfusion only for new or presumed-new bundle branch block. LBBB is seldom caused by acute ischaemia and most patients with LBBB and chest pain have preexisting LBBB. Apply clinical context and determine whether LBBB is new; do not regard the ECG criteria as sensitive exclusion criteria.\n    description: Clinical and guideline context for MI assessment in LBBB.\n    sources: ['ECG_Emergency_Decision_Making/V1/58']\n    qualifies: acute_myocardial_infarction\n  - [always] lbbb_infarction_criteria_caveat\n    text: Published LBBB MI criteria include: (1) ST elevation >1 mm concordant with QRS and positive T waves in I, aVL, V5, and V6 (score 5; OR 25.2, 95% CI 11.6\u201354.7); (2) ST depression >1 mm in any of V1\u2013V3 (score 3; OR 6.0, 95% CI 1.9\u201319.3); and (3) ST elevation >5 mm discordant with QRS in V2\u2013V4 (score 2; OR 4.3, 95% CI 1.8\u201310.6). A minimum total score of 3 gives 78% sensitivity and 90% specificity. Other possible criteria include Q waves in I, aVL, V5 or V6 for anteroseptal MI and persistent ST elevation in II, III, aVF for inferoposterior MI, but their sensitivity and specificity have not been analyzed. The system cannot calculate QRS concordance/polarity or the full score, so these criteria require expert review.\n    description: Published ECG criteria and limitations in LBBB.\n    sources: ['ECG_Emergency_Decision_Making/V1/57']\n    qualifies: acute_myocardial_infarction\n  - [always] mi_imaging_modalities_context\n    text: Common modalities for acute and prior MI include echocardiography, SPECT/PET, CMR and possibly CT; they assess perfusion, viability, wall thickness/thickening/motion, and scar/fibrosis with differing capabilities. CMR scar patterns distinguish ischaemic from non-ischaemic injury; in late presentation, regional motion/thickening/thinning abnormality or scar supports past MI if no non-ischaemic cause. Imaging can aid diagnosis and risk stratification but findings are not uniquely specific for acute MI, and normal function does not exclude small infarction. CTCA alone does not diagnose MI.\n    description: Overview of non-invasive imaging in MI assessment.\n    sources: ['Fourth_Definition_of_MI_2018/V2/48', 'Fourth_Definition_of_MI_2018/V2/54', 'Fourth_Definition_of_MI_2018/V2/53', 'Fourth_Definition_of_MI_2018/V2/51']\n    qualifies: acute_myocardial_infarction, myocardial_injury\n  - [always] mi_intraventricular_conduction_qualifier\n    text: MI ECG localization and diagnosis depend on expected ventricular activation in sinus rhythm with intact bundle-branch conduction. LBBB, right-ventricular pacing and some pre-excitation patterns markedly alter activation; RBBB has relatively little effect on LV activation. Pacing may produce LBBB-like QRS/ST changes, and ventricular pre-excitation can create pseudo-infarct Q waves (including inferior initial negativity from an inferoposterior pathway). Whether pre-excitation masks infarction depends on accessory-pathway location. ST elevation \u22651 mm concordant with QRS in LBBB, or new RBBB-associated ST/T abnormalities outside V1\u2013V4, may indicate acute ischaemia; interpret cautiously against baseline ECG. Electrical alternans of paced QRS may occur in severe extensive ischaemia.\n    description: LBBB/RBBB and paced-rhythm criteria require clinical context and QRS morphology.\n    sources: ['ECG_Emergency_Decision_Making/V1/55', 'ECG_Emergency_Decision_Making/V1/59', 'ECG_Emergency_Decision_Making/V1/60', 'Fourth_Definition_of_MI_2018/V2/46']\n    qualifies: acute_myocardial_infarction, stemi_presentation_pattern\n  - [always] myocardial_injury_context\n    text: Abnormal cardiac biomarkers alone do not establish MI. A rising/falling cTn pattern with at least one value above the assay-specific 99th-percentile URL defines acute myocardial injury; a stable elevation suggests chronic injury. Acute MI requires evidence of acute myocardial ischaemia alongside myocardial injury. If ischaemia is absent, diagnose myocardial injury rather than MI; non-ischaemic injury has cardiac and non-cardiac causes. A cTn elevation alone does not identify its mechanism. Investigate other causes when cTn is elevated without ischaemic evidence, and reassess if later evaluation establishes MI criteria.\n    description: Distinguishes injury from infarction and notes alternative causes.\n    sources: ['Fourth_Definition_of_MI_2018/V2/37']\n    qualifies: myocardial_injury, acute_myocardial_infarction\n  - [always] pericarditis_clinical_and_ecg_features\n    text: Acute pericarditis may mimic MI with chest pain and ST elevation. Diagnostic clues include sharp pleuritic pain worsened by inspiration or recumbency and relieved leaning forward, a pericardial friction rub at the left lower sternal border/precordium, and characteristic ECG evolution (not all four stages occur in every case). Diffuse concave ST elevation may occur in the first days and last up to two weeks, unlike usually convex MI elevation; ST returns to baseline and T waves flatten in a subsequent stage. Pericarditis ST elevation does not localize to a coronary territory; Q waves and reciprocal changes are absent among the helpful clues. Echocardiography may show pericardial effusion. The passage says no response to nitroglycerin is not among the features on which pericarditis diagnosis is based.\n    description: Clinical and qualitative ECG findings that distinguish pericarditis from acute MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/73', 'ECG_Emergency_Decision_Making/V1/74', 'ECG_Emergency_Decision_Making/V1/75', 'ECG_Emergency_Decision_Making/V1/77']\n    qualifies: acute_pericarditis, acute_myocardial_infarction\n  - [always] prior_mi_qrs_scoring_context\n    text: The ECG diagnosis of MI is most specific when Q waves occur in several leads or lead groupings, or when they are longer than 0.04 seconds. Minor Q waves 0.02 to <0.03 seconds and at least 1 mm deep suggest prior MI when accompanied by T-wave inversion in the same lead group. Imaging evidence of regional thinning, scar, or reduced motion supports prior MI without a non-ischaemic cause, but normal imaging does not exclude MI. New Q/QS complexes can result from lead placement, QRS abnormalities, or technical error; confirm suspected silent Q-wave MI with repeat correctly placed ECG, symptom review, or imaging.\n    description: Context and limits of QRS scoring methods for remote infarction.\n    sources: ['Fourth_Definition_of_MI_2018/V2/43']\n    qualifies: acute_myocardial_infarction\n  - [always] procedural_myocardial_injury_context\n    text: After cardiac procedures, an increase in cTn is generally procedural myocardial injury, not MI, unless the applicable biomarker and ancillary ischaemia criteria are met. Perioperative MI similarly requires a cTn increase plus evidence of myocardial ischaemia; without acute ischaemia, diagnose acute myocardial injury. A preoperative baseline helps distinguish acute from chronic elevation. Rising postoperative hs-cTn signals evolving injury and larger rises carry greater risk; postoperative surveillance is recommended in high-risk individuals. Perioperative evidence of ischaemia may include ST changes, repeated hypoxia, hypotension or tachycardia, or imaging. Perioperative demand may cause MI in stable CAD; most perioperative MI may be asymptomatic. Injury without ancillary ischaemic evidence is common after non-cardiac surgery and remains prognostically important.\n    description: Context for interpreting troponin after PCI or CABG.\n    sources: ['Fourth_Definition_of_MI_2018/V2/28']\n    qualifies: myocardial_injury, cardiac_procedural_myocardial_injury, acute_myocardial_infarction\n  - [always] proximal_sinoatrial_block_localization\n    text: Grade 2 or complete sinoatrial block suggests proximal RCA or circumflex occlusion and is often accompanied by atrial infarction; this pattern suggests a large infarction and may prompt PCI. Pacing is indicated when slow heart rate causes low cardiac output or increased formation of ventricular ectopic impulses.\n    description: Clinical localization and management implications of sinoatrial block.\n    sources: ['ECG_Emergency_Decision_Making/V1/49']\n    qualifies: acute_myocardial_infarction\n  - [always] q_wave_ischaemia_reperfusion_caveat\n    text: Q waves do not necessarily indicate myocardial necrosis; extensive ischaemia may produce transient Q waves through conduction delay beneath the electrode. Reperfusion can achieve significant myocardial salvage in patients presenting with new pathological Q waves, limit infarct size with qR complexes in STEMI, and may still benefit patients with acquired RBBB and a large anterior MI.\n    description: Interpretation of Q waves and reperfusion potential in acute MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/41']\n    qualifies: acute_myocardial_infarction\n  - [always] q_wave_prior_mi_coding_caveat\n    text: Q waves can support prior or silent MI, but apparent Q waves may be normal or arise without MI. A Q wave in aVL may be normal with frontal QRS axis 60\u201390\u00b0; QS in V1 may be normal. Septal Q waves may be non-pathological when <0.03 s and <0.25 of R amplitude in I, aVL, aVF, V4\u2013V6; Q in III may be normal when <0.03 s and <0.25 of R with axis \u221230\u00b0 to 0\u00b0. Q/QS complexes can occur with pre-excitation, cardiomyopathy/TTS, amyloidosis, LBBB, left anterior hemiblock, LVH, RVH, myocarditis, acute cor pulmonale and hyperkalaemia. Consider confounders including pre-excitation, pericarditis and cardiomyopathy. Lead-level Q-wave shape and frontal axis are not computed here; do not infer these exact normal variants from the formula graph.\n    description: Q-wave diagnostic criteria are referenced but not specified here.\n    sources: ['Fourth_Definition_of_MI_2018/V2/45']\n    qualifies: acute_myocardial_infarction\n  - [always] reperfusion_arrhythmia_context\n    text: Restoration of patency of an occluded coronary vessel is frequently accompanied by atrial or ventricular arrhythmias, with ventricular arrhythmias more common; AIVR, VPBs, nonsustained VT, atrial tachycardia and atrial fibrillation are described. Transient bradycardia during vessel reopening does not affect short- or long-term prognosis; it is usually sinus bradycardia, especially with inferior MI, but can reflect complete SA block. Atrial arrhythmia significance during reperfusion is unclear; AF later after MI may indicate pump failure and should be distinguished from reperfusion arrhythmia. Sustained monomorphic VT is not a reperfusion arrhythmia and in acute MI usually indicates prior-MI scar. AIVR is generally transient and self-terminating; nonsustained VT is not specific for reperfusion.\n    description: Arrhythmias associated with reperfusion.\n    sources: ['ECG_Emergency_Decision_Making/V1/70']\n    qualifies: acute_myocardial_infarction\n  - [always] reperfusion_early_large_area_qualifier\n    text: Reperfusion therapy is most beneficial when acute MI patients are seen soon after chest-pain onset and have signs of a large infarction or extensive cardiac ischaemia; ST-segment behavior can identify this in most patients. Risk categorization at smaller hospitals also uses admission ECG, clinical findings, protein markers, and imaging.\n    description: Risk and reperfusion context from ECG decision-making guidance.\n    sources: ['ECG_Emergency_Decision_Making/V1/31']\n    qualifies: acute_myocardial_infarction\n  - [always] reperfusion_timing_context\n    text: Necrosis timing depends on collateral circulation and intermittent occlusion. Reperfusion should begin as soon as possible; the source states that definite universal time limits cannot be specified. For symptoms beginning >3 hours before presentation, PCI is preferred to fibrinolysis, especially when a large area is threatened; PCI's success in restoring patency and reducing cell loss is less dependent on symptom duration than fibrinolysis.\n    description: Treatment timing and myocardial salvage context.\n    sources: ['ECG_Emergency_Decision_Making/V1/42']\n    qualifies: acute_myocardial_infarction\n  - [always] sinus_bradycardia_in_mi_context\n    text: In general, sinus bradycardia in MI is usually vagally induced and indicates a smaller infarct; it is reported three times more often in inferoposterior MI than in anterior MI.\n    description: Contextual implication of sinus bradycardia in acute MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/47']\n    qualifies: acute_myocardial_infarction\n  - [always] sinus_bradycardia_mechanisms\n    text: Possible mechanisms include neurologic reflexes (Bezold\u2013Jarisch), vagally mediated coronary chemoreflexes, humoral non-neural reflexes (including pH, enzymes, adenosine, or potassium), an oxygen-conserving diving reflex, and ischaemia/infarction of the sinus node or adjacent atrium.\n    description: Possible reflex and ischemic mechanisms of sinus bradycardia after MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/48']\n    qualifies: acute_myocardial_infarction\n  - [always] sustained_monomorphic_vt_context\n    text: Sustained monomorphic VT is not a reperfusion arrhythmia; when it occurs during acute MI, a scar from prior MI is usually present.\n    description: Interpretive context for sustained monomorphic VT during acute MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/67']\n    qualifies: acute_myocardial_infarction\n  - [always] trial_mi_standardization_qualifier\n    text: A universal MI definition and standardized event reporting support consistent interpretation and comparison of MI rates across trials and pooling of results to detect safety signals. Trial teams should determine assay-specific 99th-percentile URLs consistently. A single assay or central core laboratory may reduce variability when cTn is a key safety endpoint, although a single assay is generally infeasible for post-discharge testing across hospitals. MI may serve as an entry criterion, efficacy endpoint, or safety endpoint in drug and device development.\n    description: Clinical-trial reporting and biomarker standardization context.\n    sources: ['Fourth_Definition_of_MI_2018/V2/55']\n    qualifies: acute_myocardial_infarction\n  - [always] troponin_assay_caveat\n    text: Cardiac troponin I and T are preferred biomarkers; use the assay-specific 99th-percentile URL as the injury decision limit, with validated assay imprecision. Assays differ and URL multiples may be assay-dependent. A changing pattern must exceed expected analytical/biological variation. For hs-cTn, a \u226520% change is recommended when the initial value is above URL; when baseline is at or below URL, a 50\u201360% change has been suggested. Age-dependent cutoffs are not recommended; sex-specific hs-cTn URLs have been recommended but remain controversial across assays. In conventional assays, change should be at least three times assay standard deviation. Avoid comparing different assays or mixing contemporary and hs-cTn units. If cTn unavailable, CK-MB mass is an alternative; >99th-percentile URL defines increased CK-MB.\n    description: Biomarker assay caveats relevant to injury diagnosis.\n    sources: ['Fourth_Definition_of_MI_2018/V2/59']\n    qualifies: myocardial_injury, acute_myocardial_infarction\n  - [always] very_proximal_lad_infranodal_block_context\n    text: In acute MI, disturbances in or below the bundle of His indicate very proximal LAD occlusion and a large LV area at risk. The described patterns include Mobitz II second-degree AV block, 2:1 block, and RBBB with or without left anterior/posterior fascicular block. MI-related RBBB, especially with left fascicular block, has an ominous prognosis: early death may result from pump failure, and survivors of the first days have a reported 30% risk of sustained VT/VF 1\u20132 weeks later. RBBB with or without left fascicular block is common with LAD occlusion proximal to the first septal branch and more common than complete LBBB.\n    description: Anatomic and prognostic context for acute MI conduction abnormalities.\n    sources: ['ECG_Emergency_Decision_Making/V1/52']\n    qualifies: acute_myocardial_infarction, suspected_very_proximal_lad_occlusion\nDiagnosis acute_myocardial_injury\nDiagnosis acute_pericarditis\n  - (see above) pericarditis_clinical_and_ecg_features\nDiagnosis acute_st_elevation_pattern\n  - [always] acute_mi_ecg_timing_qualifier\n    text: For suspected MI, obtain ECG promptly (within 10 minutes of first medical contact). Repeat ECG every 15\u201330 minutes during the first 1\u20132 hours or use continuous computer-assisted recording for persistent/recurrent symptoms or nondiagnostic initial ECG. For biomarkers, obtain cTn at first assessment (0 h) and repeat at 3\u20136 h, or earlier with hs-cTn; sample beyond 6 h for recurrent ischaemia or high-risk presentation. Timing changes the relevant cutoff and whether a rise/fall can be observed. hs-cTn allows diagnosis within 3 h in many patients, but some rule in later. Late presenters on the downslope may need prolonged monitoring. Single-sample very-low hs-cTn rule-out strategies have high sensitivity/NPV in appropriately selected patients, but should not be used within 2 h of symptom onset; rapid 1\u20132 h rule-in has limited specificity and does not eliminate non-MI differential diagnosis.\n    description: Acquisition timing and clinical integration guidance.\n    sources: ['Fourth_Definition_of_MI_2018/V2/57']\n    qualifies: acute_st_elevation_pattern\n  - (see above) acute_mi_mimic_differential\n  - [always] atrial_infarction_qualifier\n    text: With ventricular infarction, particularly right-ventricular involvement, small transient PR (PTa) segment elevation and reciprocal depression with P-wave configuration changes should raise suspicion for atrial infarction.\n    description: Atrial infarction is suggested by PR/PTa and P-wave changes in context.\n    sources: ['Fourth_Definition_of_MI_2018/V2/39']\n    qualifies: acute_st_elevation_pattern\n  - [always] inferoposterior_localization_caveat\n    text: Inferoposterior ischaemia may result from either RCA or circumflex occlusion. Limb leads and V4R can help distinguish the culprit; precordial leads help assess RV and posterior LV involvement. V4R is not computed by this system, so do not infer its ST criterion from standard V4.\n    description: Anatomical and supplemental-lead context for inferoposterior ischemia.\n    sources: ['ECG_Emergency_Decision_Making/V1/7']\n    qualifies: acute_st_elevation_pattern\n  - [always] ischemic_st_changes_temporal_caveat\n    text: Following acute coronary occlusion, ST deviation is described as the earliest ECG change of cardiac ischaemia; its amount and direction indicate location and severity. Reperfusion may salvage or limit jeopardized myocardium; failure to restore flow is followed by necrosis/MI and QRS and T-wave changes.\n    description: Temporal and physiologic interpretation of ST changes.\n    sources: ['ECG_Emergency_Decision_Making/V1/0']\n    qualifies: acute_st_elevation_pattern\n  - [always] lad_occlusion_pattern_qualifier\n    text: Pattern clues for significant LAD occlusion include absent precordial ST elevation with tall symmetric precordial T waves, upsloping precordial ST depression >1 mm at J-point, usually aVR elevation >1 mm, or deep symmetric anterior T-wave inversion. These patterns are suggestive, not a definitive diagnosis; context and other causes matter.\n    description: LAD pattern recognition requires clinical interpretation.\n    sources: ['Fourth_Definition_of_MI_2018/V2/39']\n    qualifies: acute_st_elevation_pattern\n  - (see above) nonstandard_st_lead_thresholds\n  - [always] st_elevation_lead_threshold_qualifier\n    text: Threshold criteria differ by lead and sex/age, and should be applied to J-point elevation in at least two contiguous leads. For males aged 40 years or more, V2\u2013V3 threshold is 2 mm; for males under 40 it is 2.5 mm; for women it is 1.5 mm. New J-point elevation of at least 1 mm is generally used in other leads. The cited tables include differing context-specific criteria; lesser ST displacement or T-wave inversion may still represent ischaemia, particularly with likely CAD and compatible clinical presentation. Consider ECG confounders and compare prior tracing. A new V2/V3 rise relative to prior tracing may be significant even when absolute cut-offs are not met.\n    description: Threshold and context caveats accompanying the ST-elevation pattern.\n    sources: ['Fourth_Definition_of_MI_2018/V2/38', 'Fourth_Definition_of_MI_2018/V2/39']\n    qualifies: acute_st_elevation_pattern\n  - [always] st_elevation_reperfusion_caveat\n    text: A large prompt fall in ST elevation after reperfusion usually indicates reperfusion. Resolution >70% within 1 hour after fibrinolysis strongly suggests infarct-artery patency; location-specific thresholds may differ (>70% inferior, >50% anterior). Lack of resolution does not reliably prove occlusion but may indicate impaired perfusion/no-reflow; no/partial resolution is associated with worse prognosis. Continuous ST monitoring best evaluates reperfusion and can identify reocclusion. Small ST-shift variations during the first 4 hours may predict worse outcome. Falling ST deviation is usually accompanied by terminal T-wave inversion in affected leads: precordial leads in anterior MI and II, III, aVF in inferior MI. In posterior MI with precordial ST depression, terminal T wave may instead become positive. T-wave inversion >4 hours is not a reperfusion indicator but follows myocardial necrosis. Compare serial ECGs; for stable baseline use TP as a more accurate isoelectric reference, whereas QRS onset is recommended in acute settings with tachycardia or baseline shift. New convex ST elevation and reciprocal depression favor coronary occlusion but are not individually definitive.\n    description: Time course and measurement cautions for ST change.\n    sources: ['ECG_Emergency_Decision_Making/V1/63']\n    qualifies: acute_st_elevation_pattern\n  - [always] st_shift_not_specific_caveat\n    text: ST-segment deviation alone is not specific to acute ischaemia or infarction. Consider the clinical setting and alternatives including hypertrophy, conduction disturbance, pericarditis, electrolyte abnormalities, myocarditis, Brugada pattern, and early repolarization; ECG findings alone may be insufficient.\n    description: Differential diagnosis caveat for an ST-elevation pattern.\n    sources: ['ECG_Emergency_Decision_Making/V1/2']\n    qualifies: acute_st_elevation_pattern\nDiagnosis aivr_reperfusion_arrhythmia\n  - [always] aivr_context\n    text: AIVR is described as a highly specific reperfusion arrhythmia (>80% specificity and >90% positive predictive value), less common after PCI than fibrinolytic reperfusion, transient and self-terminating, generally requiring no treatment and rarely causing major haemodynamic consequences or malignant ventricular arrhythmia. AIVR incidence/severity is associated with later LV wall-motion abnormality and worsening LV function. ECG engine lacks sequence morphology and late-diastolic onset data; confirm the recorded rhythm rather than treating rate alone as sufficient.\n    description: Clinical performance and interpretation context for AIVR.\n    sources: ['ECG_Emergency_Decision_Making/V1/66']\n    qualifies: aivr_reperfusion_arrhythmia\nDiagnosis anterior_wall_ischemia_infarction\n  - [always] lad_localization_caveat\n    text: These ST distributions suggest but do not establish the culprit artery or exact occlusion site. The described patterns depend on coronary anatomy and were observational localization findings.\n    description: Caveat for ECG-based artery localization.\n    sources: ['ECG_Emergency_Decision_Making/V1/23']\n    qualifies: proximal_lad_occlusion_suspected, anterior_wall_ischemia_infarction\nDiagnosis arc2_periprocedural_mi\n  - [always] arc2_procedural_definition_qualifier\n    text: There is no universal consensus on cTn or hs-cTn cut-points distinguishing procedural myocardial injury from MI. ARC-2 suggests \u226535\u00d7 URL plus an ancillary criterion for peri-procedural MI and \u226570\u00d7 URL alone for significant procedural injury, subject to specified baseline conditions. Assay heterogeneity can make URL multiples assay-dependent; use a standard assay where possible.\n    description: Identifies ARC-2 as a proposal, not universal consensus.\n    sources: ['Fourth_Definition_of_MI_2018/V2/24']\n    qualifies: arc2_periprocedural_mi, arc2_significant_procedural_injury\nDiagnosis arc2_significant_procedural_injury\n  - (see above) arc2_procedural_definition_qualifier\nDiagnosis atrial_tachyarrhythmia\nDiagnosis cardiac_procedural_myocardial_injury\n  - (see above) procedural_myocardial_injury_context\nDiagnosis incident_mi\nDiagnosis increased_ventricular_premature_beats\nDiagnosis large_salvageable_ischemic_area\n  - [always] st_deviation_score_context\n    text: The ST-segment deviation score is historically used to estimate the site and size of the area at risk; greater score height was associated with thrombolytic benefit. ST deviation fluctuates with ischemia and may underestimate the threatened area if recorded during moderate deviation; the ST deviation vector may better determine area size. Extremity leads provide more global and precordial leads more local information.\n    description: Interpretation caveats for score and area-at-risk estimates.\n    sources: ['ECG_Emergency_Decision_Making/V1/33']\n    qualifies: large_salvageable_ischemic_area\nDiagnosis minoca\n  - [always] minoca_workup_qualifier\n    text: Ensure obstructive CAD was not missed, including spontaneous coronary artery dissection. Possible mechanisms include plaque disruption/thrombosis, coronary spasm, and spontaneous coronary dissection. Additional coronary imaging and functional testing may clarify the mechanism. The source estimates MINOCA at 6\u20138% of MI diagnoses, more common in women and NSTEMI presentations.\n    description: Work-up caveat and epidemiologic context for MINOCA.\n    sources: ['Fourth_Definition_of_MI_2018/V2/31']\n    qualifies: minoca\nDiagnosis multivessel_or_left_main_ischemia\nDiagnosis myocardial_injury\n  - [always] atrial_fibrillation_troponin_st_change_caveat\n    text: Atrial fibrillation with rapid ventricular rate or paroxysmal supraventricular tachycardia can cause ST depression or T-wave inversion without CAD. Cardiac memory after abnormal ventricular activation, including transient rate-related conduction disturbance or pacing, can explain diffuse T-wave inversions. Tachycardia may cause supply-demand hypoxia and abnormal repolarization, but new-onset AF, elevated baseline cTn, and new ST depression alone do not justify type 2 MI. Consider ischemic symptoms, timing relative to AF onset, serial cTn pattern, and imaging or angiography; without evidence of myocardial ischaemia, classify elevated cTn as myocardial injury.\n    description: Clinical differential for ST-T abnormalities and troponin elevation during atrial fibrillation.\n    sources: ['Fourth_Definition_of_MI_2018/V2/47']\n    qualifies: type_2_myocardial_infarction, myocardial_injury\n  - (see above) chronic_kidney_disease_troponin_context\n  - (see above) mi_imaging_modalities_context\n  - (see above) myocardial_injury_context\n  - (see above) procedural_myocardial_injury_context\n  - (see above) troponin_assay_caveat\nDiagnosis nonsustained_ventricular_tachycardia\n  - [always] nonsustained_vt_reperfusion_caveat\n    text: Nonsustained VT has limited diagnostic value as a reperfusion sign because it often occurs without reperfusion.\n    description: Limits interpretation of nonsustained VT as reperfusion evidence.\n    sources: ['ECG_Emergency_Decision_Making/V1/68']\n    qualifies: nonsustained_ventricular_tachycardia\nDiagnosis postischemic_t_wave_inversion\nDiagnosis prior_myocardial_infarction\n  - [always] prior_mi_q_wave_coding_caveat\n    text: There is no firm consensus on the frequency of ECG surveillance for silent Q-wave MI or whether routine surveillance should be implemented. Annual ECG monitoring is common in epidemiological studies and trials and is reasonable in trials expected to have accelerated atherosclerotic events. Review baseline and interim-event tracings and protocol-mandated annual ECGs, together with imaging when available. Q waves may regress after symptomatic Q-wave MI.\n    description: Surveillance considerations for silent or unrecognized Q-wave MI.\n    sources: ['Fourth_Definition_of_MI_2018/V2/56']\n    qualifies: prior_myocardial_infarction\n  - [always] prior_q_wave_ecg_caveat\n    text: The source refers to pathological Q waves as described in Table 3, but those lead-specific thresholds are not available as computed waveform features here. Apparent Q waves can have non-ischaemic or technical causes; confirm in context and exclude non-ischaemic causes.\n    description: Q-wave criteria are not directly scored by this graph.\n    sources: ['Fourth_Definition_of_MI_2018/V2/44']\n    qualifies: prior_myocardial_infarction\n  - [always] resource_limited_q_wave_mi_context\n    text: When cardiac biomarkers and imaging are unavailable and the available information is limited to clinical history and ECG, development of pathological Q waves may confirm MI in resource-constrained settings. The WHO recommends the Universal Definition in settings without resource constraints and more flexible standards where resources are constrained. Changing biomarkers and diagnostic methods, especially the introduction of cardiac troponin, complicate comparisons over time and increase the number of epidemiologically diagnosable MIs.\n    description: Resource-dependent MI diagnostic and epidemiological context.\n    sources: ['Fourth_Definition_of_MI_2018/V2/58']\n    qualifies: prior_myocardial_infarction\nDiagnosis prolonged_pr_interval\n  - (see above) acute_mi_av_nodal_block_context\nDiagnosis proximal_lad_occlusion_suspected\n  - [always] basal_st_vector_pattern_caveat\n    text: A ST-deviation vector toward the heart base is associated with ST elevation in aVR, aVL, V1 (>2 mm), and V2\u2013V4; depression in II, III, and aVF; and isoelectric or depressed ST in V5\u2013V6. Acquired intra-Hissal block or RBBB may occur in this pattern.\n    description: Lead pattern and possible conduction disturbance with basal-directed vector.\n    sources: ['ECG_Emergency_Decision_Making/V1/20']\n    qualifies: proximal_lad_occlusion_suspected\n  - [always] inferior_artery_pattern_caveat\n    text: Inferior-lead ST elevation alone may result from either RCA or LCx occlusion; culprit identity depends on which artery supplies the posterior descending branch. RCA generally shifts the vector farther right, with III elevation greater than II and often depression in I/aVL. Right-sided leads V3R/V4R can help, but their criteria are not measured by this system and their elevation may resolve early; record promptly.\n    description: Inferior MI culprit-localization caveat and right-sided lead advice.\n    sources: ['AHA_Ischemia_Infarction_2009_PartVI/V1/8']\n    qualifies: proximal_lad_occlusion_suspected\n  - (see above) lad_localization_caveat\n  - [always] proximal_lad_localization_qualifier\n    text: Determine LAD branch occlusion location from the direction of the ST-segment vector in frontal-plane leads. More proximal occlusion jeopardizes a larger area; lead-pattern inference is a localization clue rather than proof of coronary anatomy.\n    description: Vector localization guidance for anterior ischemia.\n    sources: ['ECG_Emergency_Decision_Making/V1/18', 'ECG_Emergency_Decision_Making/V1/34']\n    qualifies: proximal_lad_occlusion_suspected\n  - [always] st_vector_localization_caveat\n    text: The ST-segment vector approach was developed from single-coronary-occlusion observations; published performance is high specificity and positive predictive accuracy but low sensitivity. It has limited or no value with old infarction, baseline ST abnormalities, LBBB, pacing or pre-excitation, multivessel disease, coronary dominance/underdevelopment, or abnormal coronary origin. Regional and culprit-vessel localization is suggestive, not definitive.\n    description: Vector-based localization is qualitative interpretation rather than a simple threshold test.\n    sources: ['ECG_Emergency_Decision_Making/V1/29']\n    qualifies: proximal_lad_occlusion_suspected\nDiagnosis proximal_lad_stenosis_or_cva_pattern\n  - [always] deep_anterior_pattern_caveat\n    text: After chest pain, deep T-wave inversion in V2\u2013V4 (sometimes V5) with significant QT prolongation and no ongoing ischemia is associated with severe proximal LAD stenosis with collateral circulation, but may resemble intracranial hemorrhage and occur in cardiomyopathy. The text provides no computable QT prolongation threshold; do not treat the formula as a complete diagnostic test.\n    description: Interpret deep anterior T-wave inversion in clinical context.\n    sources: ['AHA_Ischemia_Infarction_2009_PartVI/V1/12', 'AHA_Ischemia_Infarction_2009_PartVI/V1/13']\n    qualifies: proximal_lad_stenosis_or_cva_pattern\nDiagnosis recurrent_mi\nDiagnosis reinfarction\n  - [always] reinfarction_ecg_caveat\n    text: After an initial MI, ECG evolution may confound assessment. Recurrent ST elevation can also indicate threatened myocardial rupture or pericarditis and warrants further evaluation. The source's criterion is \u22651 mm recurrent ST elevation or new pathognomonic Q waves in at least two contiguous leads, particularly with ischaemic symptoms; the latter Q-wave feature is not computed by this graph.\n    description: Limits and differential diagnosis for suspected reinfarction.\n    sources: ['Fourth_Definition_of_MI_2018/V2/26']\n    qualifies: reinfarction\n  - [always] reinfarction_sampling_caveat\n    text: Measure cTn immediately when reinfarction is suspected and obtain a second sample 3\u20136 hours later, or earlier with more sensitive assays. If cTn is elevated but stable/decreasing, a >20% rise in the second sample is required. If the initial cTn is normal, apply the criteria for a new acute MI.\n    description: Biomarker sampling and trend criteria.\n    sources: ['Fourth_Definition_of_MI_2018/V2/26']\n    qualifies: reinfarction\nDiagnosis stemi_presentation_pattern\n  - [always] aha_ecg_lexicon_convention\n    text: The standardized ECG lexicon organizes primary and secondary diagnostic statements, modifiers, and comparison statements. Primary statements may stand alone; secondary statements and modifiers refine their interpretation. \u201cSuggests\u201d denotes a likely clinical diagnosis responsible for an ECG observation, while \u201cconsider\u201d indicates potentially associated disorders. The lexicon aims for a limited, clinically useful, non-vague set and should be reviewed periodically.\n    description: Source-wide convention for reading standardized ECG diagnostic statements.\n    sources: ['AHA_Standard_Statements_2007_PartII/V1/12']\n    qualifies: stemi_presentation_pattern\n  - (see above) mi_intraventricular_conduction_qualifier\n  - [always] rv_st_elevation_mimic_qualifier\n    text: In isolated right-ventricular ST-elevation MI, ST elevation can occur in both right- and left-precordial leads because the RV is anterior, potentially mimicking anterior-wall STEMI. Use the anterior STEMI pattern context to distinguish; right-sided leads such as V4R are not measured by this system.\n    description: Right ventricular infarction may mimic anterior STEMI on standard precordial leads.\n    sources: ['ECG_Emergency_Decision_Making/V1/17']\n    qualifies: stemi_presentation_pattern\n  - [always] stemi_label_caveat\n    text: This ECG-based STEMI/non-STEMI grouping guides acute management and is not the complete biomarker-based clinical definition of MI. Widespread ST depression with left-main or circumflex occlusion should not be classified as non-STEMI. ST changes can estimate the threatened area and guide reperfusion; a large area at risk favors PCI-capable care.\n    description: Context and limitations of ECG presentation labels.\n    sources: ['ECG_Emergency_Decision_Making/V1/1']\n    qualifies: stemi_presentation_pattern\n  - [always] stemi_transfer_risk_qualifier\n    text: For STEMI, transfer to a primary PCI-capable center should consider ischemic-area size and severity, conduction disturbances, vital signs, and time from chest-pain onset to presentation.\n    description: Clinical factors informing transfer decisions.\n    sources: ['ECG_Emergency_Decision_Making/V1/32']\n    qualifies: stemi_presentation_pattern\nDiagnosis stemi_risk_index_assessment\n  - [always] stemi_risk_index_mortality_context\n    text: The source associates risk index <30 with in-hospital mortality <5%, a value of 60 with 5%\u201330%, and >60 with >30%. It gives no interval here for values 30\u2013<60.\n    description: Published risk index to in-hospital mortality associations.\n    sources: ['ECG_Emergency_Decision_Making/V1/39']\n    qualifies: stemi_risk_index_assessment\nDiagnosis suspected_circumflex_occlusion\n  - [always] circumflex_localization_caveat\n    text: Circumflex occlusion can cause inferoposterior/posterolateral injury. A V4R ST depression and negative T wave, or equal II/III ST elevations with V4R findings, may aid distinction; V4R is not computed. Posterior-wall extension may cause precordial ST depression, and lateral/posterolateral extension may cause elevation in I, aVL, V5, V6. ECG does not definitively identify culprit anatomy.\n    description: Noncomputed lead and regional extension context.\n    sources: ['ECG_Emergency_Decision_Making/V1/14']\n    qualifies: suspected_circumflex_occlusion\n  - [always] sinus_node_blood_supply_context\n    text: The sinus-node/SA region is supplied by a proximal RCA atrial branch in about 55% of cases and by a proximal circumflex branch in about 45%; proximal occlusion of either may cause sinus-node and adjacent atrial ischaemia.\n    description: Anatomical context for sinus-node ischemia.\n    sources: ['ECG_Emergency_Decision_Making/V1/45']\n    qualifies: suspected_rca_occlusion, suspected_circumflex_occlusion\n  - [always] v4r_localization_caveat\n    text: V4R aids localization in inferoposterior MI and can distinguish RCA from circumflex and proximal from distal RCA occlusion. ST elevation with a positive T wave in V4R suggests proximal RCA occlusion before the RV branch, RV involvement, and significant risk of advanced AV nodal block. Distal RCA occlusion beyond the RV branch spares the RV and may show positive T without ST elevation. V4R is not computed here; do not treat standard V4 as V4R.\n    description: Supplemental-lead interpretation caveat.\n    sources: ['ECG_Emergency_Decision_Making/V1/35']\n    qualifies: suspected_rca_occlusion, suspected_circumflex_occlusion\nDiagnosis suspected_distal_lad_occlusion\nDiagnosis suspected_inferobasal_ischaemia\n  - [always] posterior_ischaemia_extent_caveat\n    text: The extent of posterior-wall ischaemia is assessed by the number of precordial leads with ST depression and the depth of that depression.\n    description: Interpretive description for posterior ischemia extent.\n    sources: ['ECG_Emergency_Decision_Making/V1/36']\n    qualifies: suspected_inferobasal_ischaemia\n  - [always] supplemental_lead_st_thresholds\n    text: In inferior infarction with suspected RV infarction, aVR or V1 may show \u22651 mm elevation. V3R/V4R should be recorded early; \u22650.5 mm elevation supports RV infarction, or \u22651 mm in men younger than 30. Right-precordial changes can be transient; their absence does not rule out RV infarction. V7\u2013V9 use \u22650.5 mm elevation, with greater specificity at \u22651 mm and \u22651 mm recommended in men younger than 40. Record V7\u2013V9 at the fifth intercostal space at posterior axillary, mid-scapular, and paraspinal lines respectively. Record supplemental leads and serial ECGs with a low threshold when ischaemic chest pain accompanies a nondiagnostic ECG; V7\u2013V9 are especially recommended when circumflex occlusion is suspected or V1\u2013V3 show depression. These supplemental leads are not computed here.\n    description: Numeric and operational guidance for supplemental leads outside the computed lead set.\n    sources: ['Fourth_Definition_of_MI_2018/V2/40']\n    qualifies: suspected_inferobasal_ischaemia\nDiagnosis suspected_lad_between_first_septal_and_diagonal\n  - [always] lad_branch_vector_caveat\n    text: A dominant ischemic area high in the anterolateral LV associated with LAD occlusion between the first septal and first diagonal branches directs the ST vector toward aVL and away from III. ST vector localization is suggestive rather than definitive and depends on coronary anatomy.\n    description: Anatomical and interpretive context for LAD localization.\n    sources: ['ECG_Emergency_Decision_Making/V1/25']\n    qualifies: suspected_lad_between_first_septal_and_diagonal\nDiagnosis suspected_lad_early_diagonal_branch_occlusion\n  - [always] early_diagonal_lad_anatomy_caveat\n    text: When a diagonal or intermediate branch arises from the LAD before the first septal branch, the ST vector points toward aVR and III and away from aVL. The branch-origin anatomy is not measurable from the standard ECG alone; use this pattern as a localization clue, not proof.\n    description: Anatomic branch variant caveat for vector localization.\n    sources: ['ECG_Emergency_Decision_Making/V1/26']\n    qualifies: suspected_lad_early_diagonal_branch_occlusion\nDiagnosis suspected_left_main_occlusion\n  - [always] left_main_conduction_caveat\n    text: Right-bundle conduction disturbances, with or without hemiblock, are often present in the acute phase of left-main coronary occlusion.\n    description: Conduction context associated with acute left-main occlusion.\n    sources: ['ECG_Emergency_Decision_Making/V1/28']\n    qualifies: suspected_left_main_occlusion\n  - [always] posterior_lead_left_main_caveat\n    text: The source describes ST depression in precordial leads to the left of V2 associated with posterior-wall ischaemia, but the relevant posterior-lead criteria cannot be computed from this standard-lead formula.\n    description: Posterior wall localization context.\n    sources: ['ECG_Emergency_Decision_Making/V1/28']\n    qualifies: suspected_left_main_occlusion\nDiagnosis suspected_rca_occlusion\n  - [always] rca_territory_context\n    text: The RCA usually supplies the inferior and posteromedial LV, RV, and AV node. Inferoposterior injury may be due to RCA or circumflex occlusion; ECG vector patterns suggest rather than prove the culprit. In proximal RCA occlusion with RV involvement, ST elevation >1 mm and positive T wave in V4R suggests proximal occlusion; distal RCA may show isoelectric V4R ST with positive T wave. V4R is not computed here.\n    description: Anatomic context and limitation of ECG culprit localization.\n    sources: ['ECG_Emergency_Decision_Making/V1/9', 'AHA_Ischemia_Infarction_2009_PartVI/V1/8', 'ECG_Emergency_Decision_Making/V1/8']\n    qualifies: suspected_rca_occlusion\n  - (see above) sinus_node_blood_supply_context\n  - [always] v4r_distal_rca_context\n    text: RCA occlusion distal to the right-ventricular branch spares the right ventricle; V4R is expected to show a positive T wave without ST elevation. V4R is not computed by this system.\n    description: Supplemental-lead clue for distal RCA occlusion.\n    sources: ['ECG_Emergency_Decision_Making/V1/13']\n    qualifies: suspected_rca_occlusion\n  - (see above) v4r_localization_caveat\nDiagnosis suspected_very_proximal_lad_occlusion\n  - [always] very_proximal_lad_conduction_caveat\n    text: The first septal branch supplies the subnodal conduction system; very proximal LAD occlusion may therefore be accompanied by His-bundle or right-bundle disturbances, with or without left fascicular delay or block. This anatomical association is not encoded as a tracing threshold here.\n    description: Anatomic conduction-system association with very proximal LAD occlusion.\n    sources: ['ECG_Emergency_Decision_Making/V1/24']\n    qualifies: suspected_very_proximal_lad_occlusion\n  - (see above) very_proximal_lad_infranodal_block_context\nDiagnosis takotsubo_syndrome\n  - [always] takotsubo_context\n    text: Takotsubo syndrome (TTS) has characteristic but not exclusive ECG and imaging findings and can mimic acute MI. The admission ECG may be normal; subsequent ECG may show ST elevation in chest leads (especially V3\u2013V6) and lead I, occasionally mimicking anterior MI. Transient Q waves may occur; ST elevation can evolve into deep negative T waves in precordial leads and I, II, and aVL, with QT/QTc prolongation peaking around day 3 and potentially normalizing later. Q waves may disappear. Imaging in the cited cases showed apical and mid-LV akinesia, apical ballooning with basal hypercontraction on ventriculography, and no significant coronary obstruction. More generally, ventricular dysfunction extends beyond one coronary territory. These findings support clinical consideration of TTS but are not individually diagnostic; integrate symptoms, biomarkers, imaging and angiography.\n    description: Clinical and multimodality context for considering TTS and excluding MI.\n    sources: ['ECG_Emergency_Decision_Making/V1/93']\n    qualifies: takotsubo_syndrome\nDiagnosis type_1_myocardial_infarction\n  - [always] type_1_mi_context\n    text: Type 1 MI is caused by atherothrombotic coronary disease, usually plaque rupture or erosion. In acute decompensated heart failure, a significant cTn rise/fall warrants suspicion for type 1 MI, particularly with ischaemic symptoms, new ischaemic ECG changes, or new loss of function. Dyspnoea may be an ischaemic equivalent, but without corroborating coronary evidence interpret cautiously. HF-associated cTn elevation may arise through multiple non-ischaemic or supply-demand mechanisms; anatomy and additional evaluation may be needed.\n    description: Type 1 MI causal context.\n    sources: ['Fourth_Definition_of_MI_2018/V2/33']\n    qualifies: type_1_myocardial_infarction\n  - [always] type_1_mi_ecg_classification\n    text: Integrate ECG findings to classify type 1 MI as STEMI or NSTEMI so treatment can follow current guidelines. ECG is one part of classification and does not replace the clinical MI criteria.\n    description: ECG classification informs treatment after type 1 MI diagnosis.\n    sources: ['Fourth_Definition_of_MI_2018/V2/10']\n    qualifies: type_1_myocardial_infarction\nDiagnosis type_2_myocardial_infarction\n  - (see above) atrial_fibrillation_troponin_st_change_caveat\n  - [always] type_2_mi_context\n    text: Type 2 MI is acute ischaemic myocardial injury from oxygen supply-demand imbalance, without acute atherothrombotic plaque disruption. Causes can be coronary or systemic reduced perfusion or increased demand (for example sustained tachyarrhythmia, severe hypertension, blood loss). Distinguish type 1 from type 2 using full clinical context; angiography may help but is not required or definitive. In acute care, address the imbalance (volume, blood pressure, blood products, heart rate, respiratory support) and consider coronary evaluation as clinically appropriate.\n    description: Clinical mechanisms and interpretation context for type 2 MI.\n    sources: ['Fourth_Definition_of_MI_2018/V2/33']\n    qualifies: type_2_myocardial_infarction\nDiagnosis type_3_mi\n  - [always] type_3_autopsy_reclassification\n    text: If autopsy later identifies recent MI and a fresh or recent thrombus in the infarct-related artery, reclassify the event as type 1 MI. Type 3 MI separates suspected fatal ischemic events from sudden deaths that may be non-ischaemic cardiac or non-cardiac.\n    description: Postmortem reclassification and rationale for type 3 MI.\n    sources: ['Fourth_Definition_of_MI_2018/V2/14']\n    qualifies: type_3_mi\nDiagnosis type_4a_mi\n  - [always] type4a_assay_caveat\n    text: High-sensitivity troponin thresholds remain assay-dependent and an active research area; the cited definition retains the five-fold URL threshold as no superior criteria have been established. A post-procedural cTn increase alone is procedural myocardial injury, not type 4a MI. When PCI is performed during acute MI, it may be impossible to distinguish the biomarker contribution of the index MI from the procedure.\n    description: Assay and procedural attribution limitations.\n    sources: ['Fourth_Definition_of_MI_2018/V2/18', 'Fourth_Definition_of_MI_2018/V2/16']\n    qualifies: type_4a_mi\nDiagnosis type_4b_mi\n  - [always] type4b_timing_qualifier\n    text: Classify timing from stent/scaffold implantation: acute 0\u201324 h, subacute >24 h to 30 days, late >30 days to 1 year, and very late >1 year.\n    description: Timing categories for stent/scaffold thrombosis.\n    sources: ['Fourth_Definition_of_MI_2018/V2/20']\n    qualifies: type_4b_mi\nDiagnosis type_4c_mi\n  - [always] type4c_excerpt_caveat\n    text: The available passage states that restenosis is the only angiographic explanation, with no other culprit lesion or thrombus, but refers to a further criterion not shown in this excerpt. Do not treat this excerpt alone as a complete type 4c definition.\n    description: Warns that the available type 4c text is incomplete.\n    sources: ['Fourth_Definition_of_MI_2018/V2/21']\n    qualifies: type_4c_mi\nDiagnosis type_5_mi\n  - [always] cabg_ecg_caveat\n    text: ST-segment deviation and T-wave changes are common after CABG from epicardial injury and are unreliable alone as markers of myocardial ischaemia. ST elevation with reciprocal depression or other specific ECG patterns may provide more reliable evidence. cTn is expected to rise after CABG, so interpret postoperative values in procedural context; very high values are more often associated with coronary events.\n    description: Postoperative ECG and biomarker context.\n    sources: ['Fourth_Definition_of_MI_2018/V2/22']\n    qualifies: type_5_mi\n  - [always] cabg_injury_followup_caveat\n    text: cTn typically rises after CABG, and postoperative ST/T changes are common from epicardial injury and are unreliable indicators of ischaemia. Marked isolated cTn elevation within 48 hours is prognostically significant procedural injury even without ECG, angiographic, or imaging evidence of MI. With significant procedural injury and operative problems, review the procedure and consider further diagnostic testing for possible type 5 MI.\n    description: Context for interpreting post-CABG biomarkers and ECG.\n    sources: ['Fourth_Definition_of_MI_2018/V2/23']\n    qualifies: type_5_mi\n  - [always] cabg_troponin_injury_mass_context\n    text: Routine cTn sampling and cTn area under the curve correlate linearly with new injury mass measured by LGE-CMR; CK-MB AUC also correlates, but less well than cTnI.\n    description: Relationship of biomarkers to procedural injury mass.\n    sources: ['Fourth_Definition_of_MI_2018/V2/22']\n    qualifies: type_5_mi\n- [always] aVL_vector_localization_qualifier\n  text: A vector toward aVL corresponds to the described branch-level LAD localization pattern. ST-vector localization is an association, not proof of the culprit lesion or exact anatomy.\n  description: Interpretation of aVL-directed ST pattern.\n  sources: ['ECG_Emergency_Decision_Making/V1/21']\n  qualifies: aVL_directed_st_vector_pattern\n- [always] inferior_st_vector_anatomy_caveat\n  text: A vector directed away from aVL and toward lead III is associated with ST depression in aVL, inferior-lead ST elevation greatest in III, and ST elevation in V1\u2013V4. This vector pattern describes an ECG orientation and is not by itself a definitive culprit-artery diagnosis.\n  description: Vector-pattern interpretation.\n  sources: ['ECG_Emergency_Decision_Making/V1/22']\n  qualifies: inferior_st_vector_discordant_pattern",
+  "graph": "data/graph_building/runs/run_20261028_175641/Graph.graphml",
+  "incoming_math_trees": {
+    "abnormal_j_point_st_depression": [
+      "abnormal_j_point_st_depression",
+      "rule_abnormal_j_point_st_depression",
+      "st_depression_threshold_pattern"
+    ],
+    "acute_myocardial_infarction": [
+      "acute_myocardial_infarction",
+      "dynamic_troponin_rise_or_fall",
+      "evidence_of_acute_myocardial_ischaemia",
+      "rule_acute_myocardial_infarction",
+      "troponin_above_99th_percentile_url"
+    ],
+    "acute_myocardial_injury": [
+      "acute_myocardial_injury",
+      "dynamic_troponin_rise_or_fall",
+      "rule_acute_myocardial_injury",
+      "troponin_above_99th_percentile_url"
+    ],
+    "acute_pericarditis": [
+      "acute_pericarditis"
+    ],
+    "acute_st_elevation_pattern": [
+      "ST_deviation_J_point_lead_I",
+      "ST_deviation_J_point_lead_II",
+      "ST_deviation_J_point_lead_III",
+      "ST_deviation_J_point_lead_V1",
+      "ST_deviation_J_point_lead_V2",
+      "ST_deviation_J_point_lead_V3",
+      "ST_deviation_J_point_lead_V4",
+      "ST_deviation_J_point_lead_V5",
+      "ST_deviation_J_point_lead_V6",
+      "ST_deviation_J_point_lead_aVF",
+      "ST_deviation_J_point_lead_aVL",
+      "acute_st_elevation_pattern",
+      "contiguous_st_elevation_pattern",
+      "female_patient",
+      "male_40_or_older",
+      "male_under_40",
+      "rule_acute_st_elevation_pattern",
+      "v2_v3_elevation_threshold"
+    ],
+    "aivr_reperfusion_arrhythmia": [
+      "aivr_rate_range",
+      "aivr_reperfusion_arrhythmia",
+      "aivr_rhythm_present",
+      "rule_aivr_reperfusion_arrhythmia"
+    ],
+    "anterior_wall_ischemia_infarction": [
+      "anterior_lad_st_elevation",
+      "anterior_wall_ischemia_infarction",
+      "rule_anterior_wall_ischemia_infarction"
+    ],
+    "arc2_periprocedural_mi": [
+      "arc2_ancillary_criterion",
+      "arc2_periprocedural_mi",
+      "arc2_procedural_mi_troponin_threshold",
+      "rule_arc2_periprocedural_mi"
+    ],
+    "arc2_significant_procedural_injury": [
+      "arc2_procedural_injury_troponin_threshold",
+      "arc2_significant_procedural_injury",
+      "rule_arc2_significant_procedural_injury"
+    ],
+    "atrial_tachyarrhythmia": [
+      "atrial_tachyarrhythmia",
+      "atrial_tachyarrhythmia_present",
+      "rule_atrial_tachyarrhythmia"
+    ],
+    "cardiac_procedural_myocardial_injury": [
+      "cardiac_procedural_myocardial_injury",
+      "elevated_baseline_stable_or_falling",
+      "normal_baseline_procedure_troponin",
+      "procedural_troponin_above_url",
+      "procedural_troponin_rise_gt_20_percent",
+      "rule_cardiac_procedural_myocardial_injury"
+    ],
+    "incident_mi": [
+      "incident_mi",
+      "prior_incident_or_recurrent_mi",
+      "rule_incident_mi"
+    ],
+    "increased_ventricular_premature_beats": [
+      "increased_ventricular_premature_beats",
+      "rule_increased_vpbs",
+      "vpbs_twofold_increase"
+    ],
+    "large_salvageable_ischemic_area": [
+      "large_salvageable_ischemic_area",
+      "rule_large_salvageable_ischemic_area",
+      "st_segment_deviation_score"
+    ],
+    "minoca": [
+      "ischaemic_mechanism_for_myocardial_injury",
+      "mi_without_obstructive_cad",
+      "minoca",
+      "rule_minoca"
+    ],
+    "multivessel_or_left_main_ischemia": [
+      "diffuse_st_depression_pattern",
+      "multivessel_or_left_main_ischemia",
+      "rule_multivessel_or_left_main_ischemia"
+    ],
+    "myocardial_injury": [
+      "myocardial_injury",
+      "rule_myocardial_injury",
+      "troponin_above_99th_percentile_url"
+    ],
+    "nonsustained_ventricular_tachycardia": [
+      "nonsustained_ventricular_tachycardia",
+      "nonsustained_vt_present",
+      "nonsustained_vt_rate_range",
+      "rule_nonsustained_vt"
+    ],
+    "postischemic_t_wave_inversion": [
+      "T_amplitude_lead_V2",
+      "T_amplitude_lead_V3",
+      "T_amplitude_lead_V4",
+      "postischemic_t_wave_inversion",
+      "postischemic_t_wave_inversion_rule"
+    ],
+    "prior_myocardial_infarction": [
+      "prior_mi_ischaemic_imaging_evidence",
+      "prior_mi_pathological_or_q_wave_evidence",
+      "prior_mi_pathology_confirmation",
+      "prior_myocardial_infarction",
+      "rule_prior_myocardial_infarction"
+    ],
+    "prolonged_pr_interval": [
+      "pr_interval_over_200ms",
+      "prolonged_pr_interval",
+      "rule_prolonged_pr_interval"
+    ],
+    "proximal_lad_occlusion_suspected": [
+      "proximal_lad_occlusion_suspected",
+      "proximal_lad_pattern",
+      "rule_proximal_lad_occlusion"
+    ],
+    "proximal_lad_stenosis_or_cva_pattern": [
+      "deep_anterior_t_inversion_pattern",
+      "proximal_lad_stenosis_or_cva_pattern",
+      "rule_deep_anterior_t_inversion_pattern"
+    ],
+    "recurrent_mi": [
+      "days_since_prior_mi",
+      "prior_incident_or_recurrent_mi",
+      "recurrent_mi",
+      "rule_recurrent_mi_epidemiological"
+    ],
+    "reinfarction": [
+      "acute_mi_after_prior_mi",
+      "days_since_prior_mi",
+      "prior_incident_or_recurrent_mi",
+      "reinfarction",
+      "rule_reinfarction",
+      "stable_or_falling_troponin_after_prior_mi",
+      "troponin_rise_gt_20_after_prior_mi"
+    ],
+    "stemi_presentation_pattern": [
+      "chest_pain",
+      "ischemic_symptoms",
+      "new_bbb_with_ischaemic_repolarization",
+      "rule_stemi_chest_pain_contiguous_elevation",
+      "rule_stemi_presentation_pattern",
+      "stemi_presentation_pattern"
+    ],
+    "stemi_risk_index_assessment": [
+      "age_years",
+      "heart_rate",
+      "rule_stemi_risk_index_assessment",
+      "stemi_risk_index",
+      "stemi_risk_index_assessment",
+      "systolic_blood_pressure"
+    ],
+    "suspected_circumflex_occlusion": [
+      "circumflex_occlusion_ratio_pattern",
+      "cx_occlusion_pattern",
+      "rule_ratio_suggests_circumflex",
+      "rule_suspected_circumflex_occlusion",
+      "suspected_circumflex_occlusion"
+    ],
+    "suspected_distal_lad_occlusion": [
+      "distal_lad_apical_vector_pattern",
+      "rule_suspected_distal_lad_occlusion",
+      "suspected_distal_lad_occlusion"
+    ],
+    "suspected_inferobasal_ischaemia": [
+      "inferobasal_st_depression_pattern",
+      "rule_suspected_inferobasal_ischaemia",
+      "suspected_inferobasal_ischaemia"
+    ],
+    "suspected_lad_between_first_septal_and_diagonal": [
+      "anterolateral_lad_between_branches_pattern",
+      "rule_suspected_lad_between_first_septal_and_diagonal",
+      "suspected_lad_between_first_septal_and_diagonal"
+    ],
+    "suspected_lad_early_diagonal_branch_occlusion": [
+      "early_diagonal_lad_vector_pattern",
+      "rule_suspected_lad_early_diagonal_branch_occlusion",
+      "suspected_lad_early_diagonal_branch_occlusion"
+    ],
+    "suspected_left_main_occlusion": [
+      "left_main_occlusion_st_pattern",
+      "rule_suspected_left_main_occlusion",
+      "suspected_left_main_occlusion"
+    ],
+    "suspected_rca_occlusion": [
+      "ratio_suggests_rca_pattern",
+      "rca_inferior_vector_pattern",
+      "rule_ratio_suggests_rca",
+      "rule_suspected_rca_occlusion",
+      "suspected_rca_occlusion"
+    ],
+    "suspected_very_proximal_lad_occlusion": [
+      "basal_st_vector_pattern",
+      "rule_suspected_very_proximal_lad_occlusion",
+      "suspected_very_proximal_lad_occlusion"
+    ],
+    "takotsubo_syndrome": [
+      "rule_takotsubo_ecg_pattern",
+      "takotsubo_syndrome",
+      "tts_st_elevation_pattern",
+      "tts_t_wave_qtc_pattern"
+    ],
+    "type_1_myocardial_infarction": [
+      "rule_type_1_myocardial_infarction",
+      "type_1_mi_causal_evidence",
+      "type_1_myocardial_infarction",
+      "type_1_postmortem_criteria"
+    ],
+    "type_2_myocardial_infarction": [
+      "acute_atherothrombotic_plaque_disruption",
+      "rule_type_2_mi",
+      "type_2_mi_ecg_or_clinical_ischemia",
+      "type_2_myocardial_infarction",
+      "type_2_supply_demand_imbalance"
+    ],
+    "type_3_mi": [
+      "biomarkers_unavailable_or_not_elevated",
+      "cardiac_death",
+      "ischemic_symptoms",
+      "presumed_new_ischaemic_ecg_or_vf",
+      "rule_type_3_mi",
+      "type_3_mi"
+    ],
+    "type_4a_mi": [
+      "elevated_baseline_stable_or_falling",
+      "normal_baseline_procedure_troponin",
+      "procedural_troponin_rise_gt_20_percent",
+      "rule_type_4a_mi",
+      "type4a_ischaemic_criterion",
+      "type4a_postprocedure_troponin_gt_5_url",
+      "type4a_q_wave_or_autopsy_thrombus",
+      "type_4a_mi"
+    ],
+    "type_4b_mi": [
+      "rule_type_4b_mi",
+      "type4b_stent_thrombosis_evidence",
+      "type_1_mi_causal_evidence",
+      "type_4b_mi"
+    ],
+    "type_4c_mi": [
+      "rule_type_4c_mi",
+      "type4c_restenosis_evidence",
+      "type_4c_mi"
+    ],
+    "type_5_mi": [
+      "cabg_baseline_elevated_stable_or_falling",
+      "cabg_isolated_new_pathological_q_waves",
+      "cabg_procedure_within_48_hours",
+      "cabg_troponin_gt_10_url",
+      "cabg_troponin_rise_gt_20_percent",
+      "cabg_troponin_rising_below_10_url",
+      "new_ischaemia_or_viability_loss_after_cabg",
+      "normal_baseline_cabg_troponin",
+      "rule_type_5_mi",
+      "type_5_mi"
+    ]
+  },
+  "payloads": {
+    "aVL_vector_localization_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretation of aVL-directed ST pattern.",
+      "effect": {},
+      "id": "aVL_vector_localization_qualifier",
+      "qualifies": [
+        "aVL_directed_st_vector_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/21']",
+      "targets": [
+        "aVL_directed_st_vector_pattern"
+      ],
+      "text": "A vector toward aVL corresponds to the described branch-level LAD localization pattern. ST-vector localization is an association, not proof of the culprit lesion or exact anatomy.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acquired_rbbb_in_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Prognostic and morphological distinction between acquired and preexisting RBBB.",
+      "effect": {},
+      "id": "acquired_rbbb_in_mi_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/53', 'ECG_Emergency_Decision_Making/V1/54']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Distinguish acquired from pre-existing RBBB in MI for prognosis: acquired RBBB is commonly associated with very proximal LAD occlusion and poor prognosis; QR/qR in V1 suggests acquired RBBB, while RsR\u2032 suggests pre-existing RBBB. Pre-existing RBBB does not carry the same excess in-hospital mortality; comparison with prior ECG is important. Acquired bundle-branch block in anterior MI is typically RBBB \u00b1 left hemiblock; complete LBBB is rare in acute anterior MI and may occur with inferoposterior MI during AV nodal block and slow rate. Delayed LBBB after a long interval can reflect phase-4 block. These findings depend on beat morphology and timing unavailable to the current feature engine.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_advanced_av_block_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Territory-specific AV block associations and prognosis.",
+      "effect": {},
+      "id": "acute_mi_advanced_av_block_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/51']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "For second-degree-or-worse AV conduction disturbances in acute MI, inferoposterior infarction is associated with proximal RCA and anterior infarction with proximal LAD. Escape rhythms are narrow or wide QRS in inferoposterior MI and wide QRS in anterior MI; reported rates are 40\u201360 bpm in inferoposterior MI and <40 bpm in anterior MI. Incidence is reported at 12\u201320% and 5%, respectively, with excess in-hospital mortality 2\u20133\u00d7 and 4\u00d7, respectively. These are clinical associations, not diagnostic criteria.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_av_nodal_block_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Localization, prognostic, ECG-pattern and management context for AV nodal block during MI.",
+      "effect": {},
+      "id": "acute_mi_av_nodal_block_context",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "prolonged_pr_interval"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/50']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "prolonged_pr_interval"
+      ],
+      "text": "Acute MI-related AV nodal block is usually associated with RCA occlusion proximal to the RV branch and may appear as PR prolongation >200 ms, Wenckebach, 2:1, or complete AV nodal block; cited examples involve inferoposterior MI. High-degree AV nodal block has 2\u20133-fold excess mortality. In 2:1 AV nodal block the conducted P wave typically has a markedly prolonged PR, whereas subnodal 2:1 block usually has a normal conducted PR. Inferior-MI AV nodal block is rarely permanent; long-term pacing is indicated only for symptomatic second-degree or complete block persisting >2 weeks. Early reperfusion, preferably primary PCI, is emphasized.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_classification_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical context for ECG presentation labels and MI categories.",
+      "effect": {},
+      "id": "acute_mi_classification_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/59']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "STEMI, NSTEMI, and unstable angina are customarily included in ACS. Clinical ECG classification and MI type should be determined from the full clinical presentation and current universal-definition criteria. ECG patterns and laboratory, imaging, and sometimes pathological findings must be interpreted in the context of the event time course. A computable MI phenotype requires careful informatics translation; in research use, verify acute MI in the record rather than inferring it from billing codes.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_conduction_disturbance_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical significance of conduction block in acute MI.",
+      "effect": {},
+      "id": "acute_mi_conduction_disturbance_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/43']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Conduction disturbances between sinus node and right atrium, and between atrium and ventricles, have prognostic and therapeutic significance and should be recognized immediately. The block site is related to the occluded coronary artery.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_ecg_timing_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Acquisition timing and clinical integration guidance.",
+      "effect": {},
+      "id": "acute_mi_ecg_timing_qualifier",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/57']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "For suspected MI, obtain ECG promptly (within 10 minutes of first medical contact). Repeat ECG every 15\u201330 minutes during the first 1\u20132 hours or use continuous computer-assisted recording for persistent/recurrent symptoms or nondiagnostic initial ECG. For biomarkers, obtain cTn at first assessment (0 h) and repeat at 3\u20136 h, or earlier with hs-cTn; sample beyond 6 h for recurrent ischaemia or high-risk presentation. Timing changes the relevant cutoff and whether a rise/fall can be observed. hs-cTn allows diagnosis within 3 h in many patients, but some rule in later. Late presenters on the downslope may need prolonged monitoring. Single-sample very-low hs-cTn rule-out strategies have high sensitivity/NPV in appropriately selected patients, but should not be used within 2 h of symptom onset; rapid 1\u20132 h rule-in has limited specificity and does not eliminate non-MI differential diagnosis.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "acute_mi_mimic_differential": {
+      "activation": "always",
+      "condition": {},
+      "description": "Reviewer context for noncoronary MI mimics, especially pulmonary embolism.",
+      "effect": {},
+      "id": "acute_mi_mimic_differential",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/71', 'ECG_Emergency_Decision_Making/V1/72', 'ECG_Emergency_Decision_Making/V1/78', 'ECG_Emergency_Decision_Making/V1/79', 'ECG_Emergency_Decision_Making/V1/80']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "acute_st_elevation_pattern"
+      ],
+      "text": "Acute MI mimics in the cited source include pulmonary embolism, acute pericarditis, aortic dissection, pancreatitis, cholecystitis, myocarditis, and Takotsubo syndrome. Aortic dissection can have a normal ECG or ST changes, including pericarditis-like changes with aortic-root involvement/pericardial hemorrhage; suspect from clinical context and confirm with CT, transesophageal echocardiography, or MRI (aortography rarely needed). Dissection pain may radiate posteriorly and be pulsatile/systolic, unlike typical MI. Myocarditis may mimic MI and is diagnosed by excluding MI and assessing clinical course, with biopsy if needed. Pancreatitis/cholecystitis may cause chest pain and are distinguished using abdominal ultrasound and appropriate blood tests. ECG findings alone do not establish these alternatives.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "aha_ecg_lexicon_convention": {
+      "activation": "always",
+      "condition": {},
+      "description": "Source-wide convention for reading standardized ECG diagnostic statements.",
+      "effect": {},
+      "id": "aha_ecg_lexicon_convention",
+      "qualifies": [
+        "stemi_presentation_pattern"
+      ],
+      "quote": {},
+      "sources": "['AHA_Standard_Statements_2007_PartII/V1/12']",
+      "targets": [
+        "stemi_presentation_pattern"
+      ],
+      "text": "The standardized ECG lexicon organizes primary and secondary diagnostic statements, modifiers, and comparison statements. Primary statements may stand alone; secondary statements and modifiers refine their interpretation. \u201cSuggests\u201d denotes a likely clinical diagnosis responsible for an ECG observation, while \u201cconsider\u201d indicates potentially associated disorders. The lexicon aims for a limited, clinically useful, non-vague set and should be reviewed periodically.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "aivr_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical performance and interpretation context for AIVR.",
+      "effect": {},
+      "id": "aivr_context",
+      "qualifies": [
+        "aivr_reperfusion_arrhythmia"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/66']",
+      "targets": [
+        "aivr_reperfusion_arrhythmia"
+      ],
+      "text": "AIVR is described as a highly specific reperfusion arrhythmia (>80% specificity and >90% positive predictive value), less common after PCI than fibrinolytic reperfusion, transient and self-terminating, generally requiring no treatment and rarely causing major haemodynamic consequences or malignant ventricular arrhythmia. AIVR incidence/severity is associated with later LV wall-motion abnormality and worsening LV function. ECG engine lacks sequence morphology and late-diastolic onset data; confirm the recorded rhythm rather than treating rate alone as sufficient.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "arc2_procedural_definition_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Identifies ARC-2 as a proposal, not universal consensus.",
+      "effect": {},
+      "id": "arc2_procedural_definition_qualifier",
+      "qualifies": [
+        "arc2_periprocedural_mi",
+        "arc2_significant_procedural_injury"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/24']",
+      "targets": [
+        "arc2_periprocedural_mi",
+        "arc2_significant_procedural_injury"
+      ],
+      "text": "There is no universal consensus on cTn or hs-cTn cut-points distinguishing procedural myocardial injury from MI. ARC-2 suggests \u226535\u00d7 URL plus an ancillary criterion for peri-procedural MI and \u226570\u00d7 URL alone for significant procedural injury, subject to specified baseline conditions. Assay heterogeneity can make URL multiples assay-dependent; use a standard assay where possible.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "atrial_fibrillation_troponin_st_change_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical differential for ST-T abnormalities and troponin elevation during atrial fibrillation.",
+      "effect": {},
+      "id": "atrial_fibrillation_troponin_st_change_caveat",
+      "qualifies": [
+        "type_2_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/47']",
+      "targets": [
+        "type_2_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "text": "Atrial fibrillation with rapid ventricular rate or paroxysmal supraventricular tachycardia can cause ST depression or T-wave inversion without CAD. Cardiac memory after abnormal ventricular activation, including transient rate-related conduction disturbance or pacing, can explain diffuse T-wave inversions. Tachycardia may cause supply-demand hypoxia and abnormal repolarization, but new-onset AF, elevated baseline cTn, and new ST depression alone do not justify type 2 MI. Consider ischemic symptoms, timing relative to AF onset, serial cTn pattern, and imaging or angiography; without evidence of myocardial ischaemia, classify elevated cTn as myocardial injury.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "atrial_infarction_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Atrial infarction is suggested by PR/PTa and P-wave changes in context.",
+      "effect": {},
+      "id": "atrial_infarction_qualifier",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/39']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "With ventricular infarction, particularly right-ventricular involvement, small transient PR (PTa) segment elevation and reciprocal depression with P-wave configuration changes should raise suspicion for atrial infarction.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "av_conduction_blood_supply_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomic blood-supply context for conduction findings.",
+      "effect": {},
+      "id": "av_conduction_blood_supply_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/46']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "The AV conduction system comprises the AV node, bundle of His, and bundle branches. RCA supply reaches the AV node and proximal His; LAD septal branches supply distal His, right bundle, and anterior left fascicle; posterior left fascicle has septal supply from both LAD and RCA.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "basal_st_vector_pattern_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Lead pattern and possible conduction disturbance with basal-directed vector.",
+      "effect": {},
+      "id": "basal_st_vector_pattern_caveat",
+      "qualifies": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/20']",
+      "targets": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "text": "A ST-deviation vector toward the heart base is associated with ST elevation in aVR, aVL, V1 (>2 mm), and V2\u2013V4; depression in II, III, and aVF; and isoelectric or depressed ST in V5\u2013V6. Acquired intra-Hissal block or RBBB may occur in this pattern.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "cabg_ecg_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Postoperative ECG and biomarker context.",
+      "effect": {},
+      "id": "cabg_ecg_caveat",
+      "qualifies": [
+        "type_5_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/22']",
+      "targets": [
+        "type_5_mi"
+      ],
+      "text": "ST-segment deviation and T-wave changes are common after CABG from epicardial injury and are unreliable alone as markers of myocardial ischaemia. ST elevation with reciprocal depression or other specific ECG patterns may provide more reliable evidence. cTn is expected to rise after CABG, so interpret postoperative values in procedural context; very high values are more often associated with coronary events.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "cabg_injury_followup_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Context for interpreting post-CABG biomarkers and ECG.",
+      "effect": {},
+      "id": "cabg_injury_followup_caveat",
+      "qualifies": [
+        "type_5_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/23']",
+      "targets": [
+        "type_5_mi"
+      ],
+      "text": "cTn typically rises after CABG, and postoperative ST/T changes are common from epicardial injury and are unreliable indicators of ischaemia. Marked isolated cTn elevation within 48 hours is prognostically significant procedural injury even without ECG, angiographic, or imaging evidence of MI. With significant procedural injury and operative problems, review the procedure and consider further diagnostic testing for possible type 5 MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "cabg_troponin_injury_mass_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Relationship of biomarkers to procedural injury mass.",
+      "effect": {},
+      "id": "cabg_troponin_injury_mass_context",
+      "qualifies": [
+        "type_5_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/22']",
+      "targets": [
+        "type_5_mi"
+      ],
+      "text": "Routine cTn sampling and cTn area under the curve correlate linearly with new injury mass measured by LGE-CMR; CK-MB AUC also correlates, but less well than cTnI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "chronic_kidney_disease_troponin_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "CKD-specific context for serial cTn interpretation.",
+      "effect": {},
+      "id": "chronic_kidney_disease_troponin_context",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/32']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "text": "Baseline cTn elevation is common in CKD, especially with hs-cTnT in end-stage disease. Use serial changes as in patients with normal renal function; do not use different cTn decision thresholds solely for CKD. An unchanged elevated value is likely chronic injury when event timing makes a rise/fall unlikely. A short-term absent change in a late presenter with strong clinical evidence should not rule out MI. Rising/falling cTn may reflect volume overload or heart failure as well as MI; integrate symptoms, new ischaemic ECG changes, and imaging. CKD-related elevation reflects myocardial injury and is prognostic; renal clearance has only a minor effect at low cTn levels and not during acute injury.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "circumflex_localization_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Noncomputed lead and regional extension context.",
+      "effect": {},
+      "id": "circumflex_localization_caveat",
+      "qualifies": [
+        "suspected_circumflex_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/14']",
+      "targets": [
+        "suspected_circumflex_occlusion"
+      ],
+      "text": "Circumflex occlusion can cause inferoposterior/posterolateral injury. A V4R ST depression and negative T wave, or equal II/III ST elevations with V4R findings, may aid distinction; V4R is not computed. Posterior-wall extension may cause precordial ST depression, and lateral/posterolateral extension may cause elevation in I, aVL, V5, V6. ECG does not definitively identify culprit anatomy.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "deep_anterior_pattern_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpret deep anterior T-wave inversion in clinical context.",
+      "effect": {},
+      "id": "deep_anterior_pattern_caveat",
+      "qualifies": [
+        "proximal_lad_stenosis_or_cva_pattern"
+      ],
+      "quote": {},
+      "sources": "['AHA_Ischemia_Infarction_2009_PartVI/V1/12', 'AHA_Ischemia_Infarction_2009_PartVI/V1/13']",
+      "targets": [
+        "proximal_lad_stenosis_or_cva_pattern"
+      ],
+      "text": "After chest pain, deep T-wave inversion in V2\u2013V4 (sometimes V5) with significant QT prolongation and no ongoing ischemia is associated with severe proximal LAD stenosis with collateral circulation, but may resemble intracranial hemorrhage and occur in cardiomyopathy. The text provides no computable QT prolongation threshold; do not treat the formula as a complete diagnostic test.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "early_diagonal_lad_anatomy_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomic branch variant caveat for vector localization.",
+      "effect": {},
+      "id": "early_diagonal_lad_anatomy_caveat",
+      "qualifies": [
+        "suspected_lad_early_diagonal_branch_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/26']",
+      "targets": [
+        "suspected_lad_early_diagonal_branch_occlusion"
+      ],
+      "text": "When a diagonal or intermediate branch arises from the LAD before the first septal branch, the ST vector points toward aVR and III and away from aVL. The branch-origin anatomy is not measurable from the standard ECG alone; use this pattern as a localization clue, not proof.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "epidemiological_ecg_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Historical purpose of the ECG-based definition.",
+      "effect": {},
+      "id": "epidemiological_ecg_mi_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/1']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "The WHO ECG-based definition of MI was established primarily for epidemiological use; the original description, with minor modifications, remains in use in epidemiological surveys.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "inferior_artery_pattern_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Inferior MI culprit-localization caveat and right-sided lead advice.",
+      "effect": {},
+      "id": "inferior_artery_pattern_caveat",
+      "qualifies": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "quote": {},
+      "sources": "['AHA_Ischemia_Infarction_2009_PartVI/V1/8']",
+      "targets": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "text": "Inferior-lead ST elevation alone may result from either RCA or LCx occlusion; culprit identity depends on which artery supplies the posterior descending branch. RCA generally shifts the vector farther right, with III elevation greater than II and often depression in I/aVL. Right-sided leads V3R/V4R can help, but their criteria are not measured by this system and their elevation may resolve early; record promptly.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "inferior_st_vector_anatomy_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Vector-pattern interpretation.",
+      "effect": {},
+      "id": "inferior_st_vector_anatomy_caveat",
+      "qualifies": [
+        "inferior_st_vector_discordant_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/22']",
+      "targets": [
+        "inferior_st_vector_discordant_pattern"
+      ],
+      "text": "A vector directed away from aVL and toward lead III is associated with ST depression in aVL, inferior-lead ST elevation greatest in III, and ST elevation in V1\u2013V4. This vector pattern describes an ECG orientation and is not by itself a definitive culprit-artery diagnosis.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "inferoposterior_localization_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomical and supplemental-lead context for inferoposterior ischemia.",
+      "effect": {},
+      "id": "inferoposterior_localization_caveat",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/7']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "Inferoposterior ischaemia may result from either RCA or circumflex occlusion. Limb leads and V4R can help distinguish the culprit; precordial leads help assess RV and posterior LV involvement. V4R is not computed by this system, so do not infer its ST criterion from standard V4.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "injury_vs_ischaemia_ecg_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretive limitation of ECG evidence in myocardial injury.",
+      "effect": {},
+      "id": "injury_vs_ischaemia_ecg_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/41']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "ECG manifestations of acute or chronic myocardial injury cannot initially be distinguished from acute myocardial ischaemia. Rapidly developing dynamic ECG changes that temporally match the clinical presentation may support acute ischaemia/MI in a symptomatic patient with elevated cTn. ECG abnormalities also occur with myocarditis and takotsubo syndrome.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "ischemia_grade_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Morphology-based ischemia grade descriptions and prognostic context.",
+      "effect": {},
+      "id": "ischemia_grade_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/38']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "After coronary occlusion, the source describes three grades: grade 1, peaked symmetrical T waves without ST elevation; grade 2, ST elevation without terminal QRS distortion; grade 3, terminal QRS distortion with ST elevation and J-point/R-wave ratio >0.5. Grade III is associated with more high-degree AV block and reinfarction. Reperfusion within 2 hours yields similar benefit for grades II and III; later reperfusion has less benefit, with grade III linked to higher in-hospital mortality. These morphology criteria are not fully computable from the available ECG leaves.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "ischemic_st_changes_temporal_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Temporal and physiologic interpretation of ST changes.",
+      "effect": {},
+      "id": "ischemic_st_changes_temporal_caveat",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/0']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "Following acute coronary occlusion, ST deviation is described as the earliest ECG change of cardiac ischaemia; its amount and direction indicate location and severity. Reperfusion may salvage or limit jeopardized myocardium; failure to restore flow is followed by necrosis/MI and QRS and T-wave changes.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "lad_branch_vector_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomical and interpretive context for LAD localization.",
+      "effect": {},
+      "id": "lad_branch_vector_caveat",
+      "qualifies": [
+        "suspected_lad_between_first_septal_and_diagonal"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/25']",
+      "targets": [
+        "suspected_lad_between_first_septal_and_diagonal"
+      ],
+      "text": "A dominant ischemic area high in the anterolateral LV associated with LAD occlusion between the first septal and first diagonal branches directs the ST vector toward aVL and away from III. ST vector localization is suggestive rather than definitive and depends on coronary anatomy.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "lad_localization_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Caveat for ECG-based artery localization.",
+      "effect": {},
+      "id": "lad_localization_caveat",
+      "qualifies": [
+        "proximal_lad_occlusion_suspected",
+        "anterior_wall_ischemia_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/23']",
+      "targets": [
+        "proximal_lad_occlusion_suspected",
+        "anterior_wall_ischemia_infarction"
+      ],
+      "text": "These ST distributions suggest but do not establish the culprit artery or exact occlusion site. The described patterns depend on coronary anatomy and were observational localization findings.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "lad_occlusion_pattern_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "LAD pattern recognition requires clinical interpretation.",
+      "effect": {},
+      "id": "lad_occlusion_pattern_qualifier",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/39']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "Pattern clues for significant LAD occlusion include absent precordial ST elevation with tall symmetric precordial T waves, upsloping precordial ST depression >1 mm at J-point, usually aVR elevation >1 mm, or deep symmetric anterior T-wave inversion. These patterns are suggestive, not a definitive diagnosis; context and other causes matter.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "lbbb_diagnostic_reliability_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical and guideline context for MI assessment in LBBB.",
+      "effect": {},
+      "id": "lbbb_diagnostic_reliability_qualifier",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/58']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "In patients with LBBB and chest pain, the ECG is not a reliable source of information for diagnosing ischaemia or MI; the source authors favor reperfusion when the clinical presentation suggests MI, whereas ACC/AHA guidance cited here suggests reperfusion only for new or presumed-new bundle branch block. LBBB is seldom caused by acute ischaemia and most patients with LBBB and chest pain have preexisting LBBB. Apply clinical context and determine whether LBBB is new; do not regard the ECG criteria as sensitive exclusion criteria.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "lbbb_infarction_criteria_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Published ECG criteria and limitations in LBBB.",
+      "effect": {},
+      "id": "lbbb_infarction_criteria_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/57']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Published LBBB MI criteria include: (1) ST elevation >1 mm concordant with QRS and positive T waves in I, aVL, V5, and V6 (score 5; OR 25.2, 95% CI 11.6\u201354.7); (2) ST depression >1 mm in any of V1\u2013V3 (score 3; OR 6.0, 95% CI 1.9\u201319.3); and (3) ST elevation >5 mm discordant with QRS in V2\u2013V4 (score 2; OR 4.3, 95% CI 1.8\u201310.6). A minimum total score of 3 gives 78% sensitivity and 90% specificity. Other possible criteria include Q waves in I, aVL, V5 or V6 for anteroseptal MI and persistent ST elevation in II, III, aVF for inferoposterior MI, but their sensitivity and specificity have not been analyzed. The system cannot calculate QRS concordance/polarity or the full score, so these criteria require expert review.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "left_main_conduction_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Conduction context associated with acute left-main occlusion.",
+      "effect": {},
+      "id": "left_main_conduction_caveat",
+      "qualifies": [
+        "suspected_left_main_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/28']",
+      "targets": [
+        "suspected_left_main_occlusion"
+      ],
+      "text": "Right-bundle conduction disturbances, with or without hemiblock, are often present in the acute phase of left-main coronary occlusion.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "mi_imaging_modalities_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Overview of non-invasive imaging in MI assessment.",
+      "effect": {},
+      "id": "mi_imaging_modalities_context",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/48', 'Fourth_Definition_of_MI_2018/V2/54', 'Fourth_Definition_of_MI_2018/V2/53', 'Fourth_Definition_of_MI_2018/V2/51']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "myocardial_injury"
+      ],
+      "text": "Common modalities for acute and prior MI include echocardiography, SPECT/PET, CMR and possibly CT; they assess perfusion, viability, wall thickness/thickening/motion, and scar/fibrosis with differing capabilities. CMR scar patterns distinguish ischaemic from non-ischaemic injury; in late presentation, regional motion/thickening/thinning abnormality or scar supports past MI if no non-ischaemic cause. Imaging can aid diagnosis and risk stratification but findings are not uniquely specific for acute MI, and normal function does not exclude small infarction. CTCA alone does not diagnose MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "mi_intraventricular_conduction_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "LBBB/RBBB and paced-rhythm criteria require clinical context and QRS morphology.",
+      "effect": {},
+      "id": "mi_intraventricular_conduction_qualifier",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "stemi_presentation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/55', 'ECG_Emergency_Decision_Making/V1/59', 'ECG_Emergency_Decision_Making/V1/60', 'Fourth_Definition_of_MI_2018/V2/46']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "stemi_presentation_pattern"
+      ],
+      "text": "MI ECG localization and diagnosis depend on expected ventricular activation in sinus rhythm with intact bundle-branch conduction. LBBB, right-ventricular pacing and some pre-excitation patterns markedly alter activation; RBBB has relatively little effect on LV activation. Pacing may produce LBBB-like QRS/ST changes, and ventricular pre-excitation can create pseudo-infarct Q waves (including inferior initial negativity from an inferoposterior pathway). Whether pre-excitation masks infarction depends on accessory-pathway location. ST elevation \u22651 mm concordant with QRS in LBBB, or new RBBB-associated ST/T abnormalities outside V1\u2013V4, may indicate acute ischaemia; interpret cautiously against baseline ECG. Electrical alternans of paced QRS may occur in severe extensive ischaemia.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "minoca_workup_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Work-up caveat and epidemiologic context for MINOCA.",
+      "effect": {},
+      "id": "minoca_workup_qualifier",
+      "qualifies": [
+        "minoca"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/31']",
+      "targets": [
+        "minoca"
+      ],
+      "text": "Ensure obstructive CAD was not missed, including spontaneous coronary artery dissection. Possible mechanisms include plaque disruption/thrombosis, coronary spasm, and spontaneous coronary dissection. Additional coronary imaging and functional testing may clarify the mechanism. The source estimates MINOCA at 6\u20138% of MI diagnoses, more common in women and NSTEMI presentations.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "myocardial_injury_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Distinguishes injury from infarction and notes alternative causes.",
+      "effect": {},
+      "id": "myocardial_injury_context",
+      "qualifies": [
+        "myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/37']",
+      "targets": [
+        "myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "text": "Abnormal cardiac biomarkers alone do not establish MI. A rising/falling cTn pattern with at least one value above the assay-specific 99th-percentile URL defines acute myocardial injury; a stable elevation suggests chronic injury. Acute MI requires evidence of acute myocardial ischaemia alongside myocardial injury. If ischaemia is absent, diagnose myocardial injury rather than MI; non-ischaemic injury has cardiac and non-cardiac causes. A cTn elevation alone does not identify its mechanism. Investigate other causes when cTn is elevated without ischaemic evidence, and reassess if later evaluation establishes MI criteria.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "nonstandard_st_lead_thresholds": {
+      "activation": "always",
+      "condition": {},
+      "description": "Noncomputed supplemental-lead criteria.",
+      "effect": {},
+      "id": "nonstandard_st_lead_thresholds",
+      "qualifies": [
+        "abnormal_j_point_st_depression",
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['AHA_Ischemia_Infarction_2009_PartVI/V1/6']",
+      "targets": [
+        "abnormal_j_point_st_depression",
+        "acute_st_elevation_pattern"
+      ],
+      "text": "The cited abnormal J-point elevation cut-points are 0.5 mm in V7\u2013V9 and 0.5 mm in V3R/V4R, except 1 mm is more appropriate in males younger than 30 years. These right-sided and posterior leads are not computed by this system; do not substitute a standard V lead.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "nonsustained_vt_reperfusion_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Limits interpretation of nonsustained VT as reperfusion evidence.",
+      "effect": {},
+      "id": "nonsustained_vt_reperfusion_caveat",
+      "qualifies": [
+        "nonsustained_ventricular_tachycardia"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/68']",
+      "targets": [
+        "nonsustained_ventricular_tachycardia"
+      ],
+      "text": "Nonsustained VT has limited diagnostic value as a reperfusion sign because it often occurs without reperfusion.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "pericarditis_clinical_and_ecg_features": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical and qualitative ECG findings that distinguish pericarditis from acute MI.",
+      "effect": {},
+      "id": "pericarditis_clinical_and_ecg_features",
+      "qualifies": [
+        "acute_pericarditis",
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/73', 'ECG_Emergency_Decision_Making/V1/74', 'ECG_Emergency_Decision_Making/V1/75', 'ECG_Emergency_Decision_Making/V1/77']",
+      "targets": [
+        "acute_pericarditis",
+        "acute_myocardial_infarction"
+      ],
+      "text": "Acute pericarditis may mimic MI with chest pain and ST elevation. Diagnostic clues include sharp pleuritic pain worsened by inspiration or recumbency and relieved leaning forward, a pericardial friction rub at the left lower sternal border/precordium, and characteristic ECG evolution (not all four stages occur in every case). Diffuse concave ST elevation may occur in the first days and last up to two weeks, unlike usually convex MI elevation; ST returns to baseline and T waves flatten in a subsequent stage. Pericarditis ST elevation does not localize to a coronary territory; Q waves and reciprocal changes are absent among the helpful clues. Echocardiography may show pericardial effusion. The passage says no response to nitroglycerin is not among the features on which pericarditis diagnosis is based.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "posterior_ischaemia_extent_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretive description for posterior ischemia extent.",
+      "effect": {},
+      "id": "posterior_ischaemia_extent_caveat",
+      "qualifies": [
+        "suspected_inferobasal_ischaemia"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/36']",
+      "targets": [
+        "suspected_inferobasal_ischaemia"
+      ],
+      "text": "The extent of posterior-wall ischaemia is assessed by the number of precordial leads with ST depression and the depth of that depression.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "posterior_lead_left_main_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Posterior wall localization context.",
+      "effect": {},
+      "id": "posterior_lead_left_main_caveat",
+      "qualifies": [
+        "suspected_left_main_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/28']",
+      "targets": [
+        "suspected_left_main_occlusion"
+      ],
+      "text": "The source describes ST depression in precordial leads to the left of V2 associated with posterior-wall ischaemia, but the relevant posterior-lead criteria cannot be computed from this standard-lead formula.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "prior_mi_q_wave_coding_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Surveillance considerations for silent or unrecognized Q-wave MI.",
+      "effect": {},
+      "id": "prior_mi_q_wave_coding_caveat",
+      "qualifies": [
+        "prior_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/56']",
+      "targets": [
+        "prior_myocardial_infarction"
+      ],
+      "text": "There is no firm consensus on the frequency of ECG surveillance for silent Q-wave MI or whether routine surveillance should be implemented. Annual ECG monitoring is common in epidemiological studies and trials and is reasonable in trials expected to have accelerated atherosclerotic events. Review baseline and interim-event tracings and protocol-mandated annual ECGs, together with imaging when available. Q waves may regress after symptomatic Q-wave MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "prior_mi_qrs_scoring_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Context and limits of QRS scoring methods for remote infarction.",
+      "effect": {},
+      "id": "prior_mi_qrs_scoring_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/43']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "The ECG diagnosis of MI is most specific when Q waves occur in several leads or lead groupings, or when they are longer than 0.04 seconds. Minor Q waves 0.02 to <0.03 seconds and at least 1 mm deep suggest prior MI when accompanied by T-wave inversion in the same lead group. Imaging evidence of regional thinning, scar, or reduced motion supports prior MI without a non-ischaemic cause, but normal imaging does not exclude MI. New Q/QS complexes can result from lead placement, QRS abnormalities, or technical error; confirm suspected silent Q-wave MI with repeat correctly placed ECG, symptom review, or imaging.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "prior_q_wave_ecg_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Q-wave criteria are not directly scored by this graph.",
+      "effect": {},
+      "id": "prior_q_wave_ecg_caveat",
+      "qualifies": [
+        "prior_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/44']",
+      "targets": [
+        "prior_myocardial_infarction"
+      ],
+      "text": "The source refers to pathological Q waves as described in Table 3, but those lead-specific thresholds are not available as computed waveform features here. Apparent Q waves can have non-ischaemic or technical causes; confirm in context and exclude non-ischaemic causes.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "procedural_myocardial_injury_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Context for interpreting troponin after PCI or CABG.",
+      "effect": {},
+      "id": "procedural_myocardial_injury_context",
+      "qualifies": [
+        "myocardial_injury",
+        "cardiac_procedural_myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/28']",
+      "targets": [
+        "myocardial_injury",
+        "cardiac_procedural_myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "text": "After cardiac procedures, an increase in cTn is generally procedural myocardial injury, not MI, unless the applicable biomarker and ancillary ischaemia criteria are met. Perioperative MI similarly requires a cTn increase plus evidence of myocardial ischaemia; without acute ischaemia, diagnose acute myocardial injury. A preoperative baseline helps distinguish acute from chronic elevation. Rising postoperative hs-cTn signals evolving injury and larger rises carry greater risk; postoperative surveillance is recommended in high-risk individuals. Perioperative evidence of ischaemia may include ST changes, repeated hypoxia, hypotension or tachycardia, or imaging. Perioperative demand may cause MI in stable CAD; most perioperative MI may be asymptomatic. Injury without ancillary ischaemic evidence is common after non-cardiac surgery and remains prognostically important.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "proximal_lad_localization_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Vector localization guidance for anterior ischemia.",
+      "effect": {},
+      "id": "proximal_lad_localization_qualifier",
+      "qualifies": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/18', 'ECG_Emergency_Decision_Making/V1/34']",
+      "targets": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "text": "Determine LAD branch occlusion location from the direction of the ST-segment vector in frontal-plane leads. More proximal occlusion jeopardizes a larger area; lead-pattern inference is a localization clue rather than proof of coronary anatomy.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "proximal_sinoatrial_block_localization": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical localization and management implications of sinoatrial block.",
+      "effect": {},
+      "id": "proximal_sinoatrial_block_localization",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/49']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Grade 2 or complete sinoatrial block suggests proximal RCA or circumflex occlusion and is often accompanied by atrial infarction; this pattern suggests a large infarction and may prompt PCI. Pacing is indicated when slow heart rate causes low cardiac output or increased formation of ventricular ectopic impulses.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "q_wave_ischaemia_reperfusion_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretation of Q waves and reperfusion potential in acute MI.",
+      "effect": {},
+      "id": "q_wave_ischaemia_reperfusion_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/41']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Q waves do not necessarily indicate myocardial necrosis; extensive ischaemia may produce transient Q waves through conduction delay beneath the electrode. Reperfusion can achieve significant myocardial salvage in patients presenting with new pathological Q waves, limit infarct size with qR complexes in STEMI, and may still benefit patients with acquired RBBB and a large anterior MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "q_wave_prior_mi_coding_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Q-wave diagnostic criteria are referenced but not specified here.",
+      "effect": {},
+      "id": "q_wave_prior_mi_coding_caveat",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/45']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Q waves can support prior or silent MI, but apparent Q waves may be normal or arise without MI. A Q wave in aVL may be normal with frontal QRS axis 60\u201390\u00b0; QS in V1 may be normal. Septal Q waves may be non-pathological when <0.03 s and <0.25 of R amplitude in I, aVL, aVF, V4\u2013V6; Q in III may be normal when <0.03 s and <0.25 of R with axis \u221230\u00b0 to 0\u00b0. Q/QS complexes can occur with pre-excitation, cardiomyopathy/TTS, amyloidosis, LBBB, left anterior hemiblock, LVH, RVH, myocarditis, acute cor pulmonale and hyperkalaemia. Consider confounders including pre-excitation, pericarditis and cardiomyopathy. Lead-level Q-wave shape and frontal axis are not computed here; do not infer these exact normal variants from the formula graph.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "rca_territory_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomic context and limitation of ECG culprit localization.",
+      "effect": {},
+      "id": "rca_territory_context",
+      "qualifies": [
+        "suspected_rca_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/9', 'AHA_Ischemia_Infarction_2009_PartVI/V1/8', 'ECG_Emergency_Decision_Making/V1/8']",
+      "targets": [
+        "suspected_rca_occlusion"
+      ],
+      "text": "The RCA usually supplies the inferior and posteromedial LV, RV, and AV node. Inferoposterior injury may be due to RCA or circumflex occlusion; ECG vector patterns suggest rather than prove the culprit. In proximal RCA occlusion with RV involvement, ST elevation >1 mm and positive T wave in V4R suggests proximal occlusion; distal RCA may show isoelectric V4R ST with positive T wave. V4R is not computed here.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "reinfarction_ecg_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Limits and differential diagnosis for suspected reinfarction.",
+      "effect": {},
+      "id": "reinfarction_ecg_caveat",
+      "qualifies": [
+        "reinfarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/26']",
+      "targets": [
+        "reinfarction"
+      ],
+      "text": "After an initial MI, ECG evolution may confound assessment. Recurrent ST elevation can also indicate threatened myocardial rupture or pericarditis and warrants further evaluation. The source's criterion is \u22651 mm recurrent ST elevation or new pathognomonic Q waves in at least two contiguous leads, particularly with ischaemic symptoms; the latter Q-wave feature is not computed by this graph.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "reinfarction_sampling_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Biomarker sampling and trend criteria.",
+      "effect": {},
+      "id": "reinfarction_sampling_caveat",
+      "qualifies": [
+        "reinfarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/26']",
+      "targets": [
+        "reinfarction"
+      ],
+      "text": "Measure cTn immediately when reinfarction is suspected and obtain a second sample 3\u20136 hours later, or earlier with more sensitive assays. If cTn is elevated but stable/decreasing, a >20% rise in the second sample is required. If the initial cTn is normal, apply the criteria for a new acute MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "reperfusion_arrhythmia_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Arrhythmias associated with reperfusion.",
+      "effect": {},
+      "id": "reperfusion_arrhythmia_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/70']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Restoration of patency of an occluded coronary vessel is frequently accompanied by atrial or ventricular arrhythmias, with ventricular arrhythmias more common; AIVR, VPBs, nonsustained VT, atrial tachycardia and atrial fibrillation are described. Transient bradycardia during vessel reopening does not affect short- or long-term prognosis; it is usually sinus bradycardia, especially with inferior MI, but can reflect complete SA block. Atrial arrhythmia significance during reperfusion is unclear; AF later after MI may indicate pump failure and should be distinguished from reperfusion arrhythmia. Sustained monomorphic VT is not a reperfusion arrhythmia and in acute MI usually indicates prior-MI scar. AIVR is generally transient and self-terminating; nonsustained VT is not specific for reperfusion.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "reperfusion_early_large_area_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Risk and reperfusion context from ECG decision-making guidance.",
+      "effect": {},
+      "id": "reperfusion_early_large_area_qualifier",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/31']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Reperfusion therapy is most beneficial when acute MI patients are seen soon after chest-pain onset and have signs of a large infarction or extensive cardiac ischaemia; ST-segment behavior can identify this in most patients. Risk categorization at smaller hospitals also uses admission ECG, clinical findings, protein markers, and imaging.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "reperfusion_timing_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Treatment timing and myocardial salvage context.",
+      "effect": {},
+      "id": "reperfusion_timing_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/42']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Necrosis timing depends on collateral circulation and intermittent occlusion. Reperfusion should begin as soon as possible; the source states that definite universal time limits cannot be specified. For symptoms beginning >3 hours before presentation, PCI is preferred to fibrinolysis, especially when a large area is threatened; PCI's success in restoring patency and reducing cell loss is less dependent on symptom duration than fibrinolysis.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "resource_limited_q_wave_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Resource-dependent MI diagnostic and epidemiological context.",
+      "effect": {},
+      "id": "resource_limited_q_wave_mi_context",
+      "qualifies": [
+        "prior_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/58']",
+      "targets": [
+        "prior_myocardial_infarction"
+      ],
+      "text": "When cardiac biomarkers and imaging are unavailable and the available information is limited to clinical history and ECG, development of pathological Q waves may confirm MI in resource-constrained settings. The WHO recommends the Universal Definition in settings without resource constraints and more flexible standards where resources are constrained. Changing biomarkers and diagnostic methods, especially the introduction of cardiac troponin, complicate comparisons over time and increase the number of epidemiologically diagnosable MIs.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "rv_st_elevation_mimic_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Right ventricular infarction may mimic anterior STEMI on standard precordial leads.",
+      "effect": {},
+      "id": "rv_st_elevation_mimic_qualifier",
+      "qualifies": [
+        "stemi_presentation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/17']",
+      "targets": [
+        "stemi_presentation_pattern"
+      ],
+      "text": "In isolated right-ventricular ST-elevation MI, ST elevation can occur in both right- and left-precordial leads because the RV is anterior, potentially mimicking anterior-wall STEMI. Use the anterior STEMI pattern context to distinguish; right-sided leads such as V4R are not measured by this system.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "sinus_bradycardia_in_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Contextual implication of sinus bradycardia in acute MI.",
+      "effect": {},
+      "id": "sinus_bradycardia_in_mi_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/47']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "In general, sinus bradycardia in MI is usually vagally induced and indicates a smaller infarct; it is reported three times more often in inferoposterior MI than in anterior MI.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "sinus_bradycardia_mechanisms": {
+      "activation": "always",
+      "condition": {},
+      "description": "Possible reflex and ischemic mechanisms of sinus bradycardia after MI.",
+      "effect": {},
+      "id": "sinus_bradycardia_mechanisms",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/48']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Possible mechanisms include neurologic reflexes (Bezold\u2013Jarisch), vagally mediated coronary chemoreflexes, humoral non-neural reflexes (including pH, enzymes, adenosine, or potassium), an oxygen-conserving diving reflex, and ischaemia/infarction of the sinus node or adjacent atrium.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "sinus_node_blood_supply_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomical context for sinus-node ischemia.",
+      "effect": {},
+      "id": "sinus_node_blood_supply_context",
+      "qualifies": [
+        "suspected_rca_occlusion",
+        "suspected_circumflex_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/45']",
+      "targets": [
+        "suspected_rca_occlusion",
+        "suspected_circumflex_occlusion"
+      ],
+      "text": "The sinus-node/SA region is supplied by a proximal RCA atrial branch in about 55% of cases and by a proximal circumflex branch in about 45%; proximal occlusion of either may cause sinus-node and adjacent atrial ischaemia.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "st_deviation_score_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretation caveats for score and area-at-risk estimates.",
+      "effect": {},
+      "id": "st_deviation_score_context",
+      "qualifies": [
+        "large_salvageable_ischemic_area"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/33']",
+      "targets": [
+        "large_salvageable_ischemic_area"
+      ],
+      "text": "The ST-segment deviation score is historically used to estimate the site and size of the area at risk; greater score height was associated with thrombolytic benefit. ST deviation fluctuates with ischemia and may underestimate the threatened area if recorded during moderate deviation; the ST deviation vector may better determine area size. Extremity leads provide more global and precordial leads more local information.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "st_elevation_lead_threshold_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Threshold and context caveats accompanying the ST-elevation pattern.",
+      "effect": {},
+      "id": "st_elevation_lead_threshold_qualifier",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/38', 'Fourth_Definition_of_MI_2018/V2/39']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "Threshold criteria differ by lead and sex/age, and should be applied to J-point elevation in at least two contiguous leads. For males aged 40 years or more, V2\u2013V3 threshold is 2 mm; for males under 40 it is 2.5 mm; for women it is 1.5 mm. New J-point elevation of at least 1 mm is generally used in other leads. The cited tables include differing context-specific criteria; lesser ST displacement or T-wave inversion may still represent ischaemia, particularly with likely CAD and compatible clinical presentation. Consider ECG confounders and compare prior tracing. A new V2/V3 rise relative to prior tracing may be significant even when absolute cut-offs are not met.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "st_elevation_reperfusion_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Time course and measurement cautions for ST change.",
+      "effect": {},
+      "id": "st_elevation_reperfusion_caveat",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/63']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "A large prompt fall in ST elevation after reperfusion usually indicates reperfusion. Resolution >70% within 1 hour after fibrinolysis strongly suggests infarct-artery patency; location-specific thresholds may differ (>70% inferior, >50% anterior). Lack of resolution does not reliably prove occlusion but may indicate impaired perfusion/no-reflow; no/partial resolution is associated with worse prognosis. Continuous ST monitoring best evaluates reperfusion and can identify reocclusion. Small ST-shift variations during the first 4 hours may predict worse outcome. Falling ST deviation is usually accompanied by terminal T-wave inversion in affected leads: precordial leads in anterior MI and II, III, aVF in inferior MI. In posterior MI with precordial ST depression, terminal T wave may instead become positive. T-wave inversion >4 hours is not a reperfusion indicator but follows myocardial necrosis. Compare serial ECGs; for stable baseline use TP as a more accurate isoelectric reference, whereas QRS onset is recommended in acute settings with tachycardia or baseline shift. New convex ST elevation and reciprocal depression favor coronary occlusion but are not individually definitive.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "st_shift_not_specific_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Differential diagnosis caveat for an ST-elevation pattern.",
+      "effect": {},
+      "id": "st_shift_not_specific_caveat",
+      "qualifies": [
+        "acute_st_elevation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/2']",
+      "targets": [
+        "acute_st_elevation_pattern"
+      ],
+      "text": "ST-segment deviation alone is not specific to acute ischaemia or infarction. Consider the clinical setting and alternatives including hypertrophy, conduction disturbance, pericarditis, electrolyte abnormalities, myocarditis, Brugada pattern, and early repolarization; ECG findings alone may be insufficient.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "st_vector_localization_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Vector-based localization is qualitative interpretation rather than a simple threshold test.",
+      "effect": {},
+      "id": "st_vector_localization_caveat",
+      "qualifies": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/29']",
+      "targets": [
+        "proximal_lad_occlusion_suspected"
+      ],
+      "text": "The ST-segment vector approach was developed from single-coronary-occlusion observations; published performance is high specificity and positive predictive accuracy but low sensitivity. It has limited or no value with old infarction, baseline ST abnormalities, LBBB, pacing or pre-excitation, multivessel disease, coronary dominance/underdevelopment, or abnormal coronary origin. Regional and culprit-vessel localization is suggestive, not definitive.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "stemi_label_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Context and limitations of ECG presentation labels.",
+      "effect": {},
+      "id": "stemi_label_caveat",
+      "qualifies": [
+        "stemi_presentation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/1']",
+      "targets": [
+        "stemi_presentation_pattern"
+      ],
+      "text": "This ECG-based STEMI/non-STEMI grouping guides acute management and is not the complete biomarker-based clinical definition of MI. Widespread ST depression with left-main or circumflex occlusion should not be classified as non-STEMI. ST changes can estimate the threatened area and guide reperfusion; a large area at risk favors PCI-capable care.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "stemi_risk_index_mortality_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Published risk index to in-hospital mortality associations.",
+      "effect": {},
+      "id": "stemi_risk_index_mortality_context",
+      "qualifies": [
+        "stemi_risk_index_assessment"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/39']",
+      "targets": [
+        "stemi_risk_index_assessment"
+      ],
+      "text": "The source associates risk index <30 with in-hospital mortality <5%, a value of 60 with 5%\u201330%, and >60 with >30%. It gives no interval here for values 30\u2013<60.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "stemi_transfer_risk_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical factors informing transfer decisions.",
+      "effect": {},
+      "id": "stemi_transfer_risk_qualifier",
+      "qualifies": [
+        "stemi_presentation_pattern"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/32']",
+      "targets": [
+        "stemi_presentation_pattern"
+      ],
+      "text": "For STEMI, transfer to a primary PCI-capable center should consider ischemic-area size and severity, conduction disturbances, vital signs, and time from chest-pain onset to presentation.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "supplemental_lead_st_thresholds": {
+      "activation": "always",
+      "condition": {},
+      "description": "Numeric and operational guidance for supplemental leads outside the computed lead set.",
+      "effect": {},
+      "id": "supplemental_lead_st_thresholds",
+      "qualifies": [
+        "suspected_inferobasal_ischaemia"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/40']",
+      "targets": [
+        "suspected_inferobasal_ischaemia"
+      ],
+      "text": "In inferior infarction with suspected RV infarction, aVR or V1 may show \u22651 mm elevation. V3R/V4R should be recorded early; \u22650.5 mm elevation supports RV infarction, or \u22651 mm in men younger than 30. Right-precordial changes can be transient; their absence does not rule out RV infarction. V7\u2013V9 use \u22650.5 mm elevation, with greater specificity at \u22651 mm and \u22651 mm recommended in men younger than 40. Record V7\u2013V9 at the fifth intercostal space at posterior axillary, mid-scapular, and paraspinal lines respectively. Record supplemental leads and serial ECGs with a low threshold when ischaemic chest pain accompanies a nondiagnostic ECG; V7\u2013V9 are especially recommended when circumflex occlusion is suspected or V1\u2013V3 show depression. These supplemental leads are not computed here.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "sustained_monomorphic_vt_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Interpretive context for sustained monomorphic VT during acute MI.",
+      "effect": {},
+      "id": "sustained_monomorphic_vt_context",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/67']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "Sustained monomorphic VT is not a reperfusion arrhythmia; when it occurs during acute MI, a scar from prior MI is usually present.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "takotsubo_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical and multimodality context for considering TTS and excluding MI.",
+      "effect": {},
+      "id": "takotsubo_context",
+      "qualifies": [
+        "takotsubo_syndrome"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/93']",
+      "targets": [
+        "takotsubo_syndrome"
+      ],
+      "text": "Takotsubo syndrome (TTS) has characteristic but not exclusive ECG and imaging findings and can mimic acute MI. The admission ECG may be normal; subsequent ECG may show ST elevation in chest leads (especially V3\u2013V6) and lead I, occasionally mimicking anterior MI. Transient Q waves may occur; ST elevation can evolve into deep negative T waves in precordial leads and I, II, and aVL, with QT/QTc prolongation peaking around day 3 and potentially normalizing later. Q waves may disappear. Imaging in the cited cases showed apical and mid-LV akinesia, apical ballooning with basal hypercontraction on ventriculography, and no significant coronary obstruction. More generally, ventricular dysfunction extends beyond one coronary territory. These findings support clinical consideration of TTS but are not individually diagnostic; integrate symptoms, biomarkers, imaging and angiography.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "trial_mi_standardization_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical-trial reporting and biomarker standardization context.",
+      "effect": {},
+      "id": "trial_mi_standardization_qualifier",
+      "qualifies": [
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/55']",
+      "targets": [
+        "acute_myocardial_infarction"
+      ],
+      "text": "A universal MI definition and standardized event reporting support consistent interpretation and comparison of MI rates across trials and pooling of results to detect safety signals. Trial teams should determine assay-specific 99th-percentile URLs consistently. A single assay or central core laboratory may reduce variability when cTn is a key safety endpoint, although a single assay is generally infeasible for post-discharge testing across hospitals. MI may serve as an entry criterion, efficacy endpoint, or safety endpoint in drug and device development.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "troponin_assay_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Biomarker assay caveats relevant to injury diagnosis.",
+      "effect": {},
+      "id": "troponin_assay_caveat",
+      "qualifies": [
+        "myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/59']",
+      "targets": [
+        "myocardial_injury",
+        "acute_myocardial_infarction"
+      ],
+      "text": "Cardiac troponin I and T are preferred biomarkers; use the assay-specific 99th-percentile URL as the injury decision limit, with validated assay imprecision. Assays differ and URL multiples may be assay-dependent. A changing pattern must exceed expected analytical/biological variation. For hs-cTn, a \u226520% change is recommended when the initial value is above URL; when baseline is at or below URL, a 50\u201360% change has been suggested. Age-dependent cutoffs are not recommended; sex-specific hs-cTn URLs have been recommended but remain controversial across assays. In conventional assays, change should be at least three times assay standard deviation. Avoid comparing different assays or mixing contemporary and hs-cTn units. If cTn unavailable, CK-MB mass is an alternative; >99th-percentile URL defines increased CK-MB.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type4a_assay_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Assay and procedural attribution limitations.",
+      "effect": {},
+      "id": "type4a_assay_caveat",
+      "qualifies": [
+        "type_4a_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/18', 'Fourth_Definition_of_MI_2018/V2/16']",
+      "targets": [
+        "type_4a_mi"
+      ],
+      "text": "High-sensitivity troponin thresholds remain assay-dependent and an active research area; the cited definition retains the five-fold URL threshold as no superior criteria have been established. A post-procedural cTn increase alone is procedural myocardial injury, not type 4a MI. When PCI is performed during acute MI, it may be impossible to distinguish the biomarker contribution of the index MI from the procedure.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type4b_timing_qualifier": {
+      "activation": "always",
+      "condition": {},
+      "description": "Timing categories for stent/scaffold thrombosis.",
+      "effect": {},
+      "id": "type4b_timing_qualifier",
+      "qualifies": [
+        "type_4b_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/20']",
+      "targets": [
+        "type_4b_mi"
+      ],
+      "text": "Classify timing from stent/scaffold implantation: acute 0\u201324 h, subacute >24 h to 30 days, late >30 days to 1 year, and very late >1 year.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type4c_excerpt_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Warns that the available type 4c text is incomplete.",
+      "effect": {},
+      "id": "type4c_excerpt_caveat",
+      "qualifies": [
+        "type_4c_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/21']",
+      "targets": [
+        "type_4c_mi"
+      ],
+      "text": "The available passage states that restenosis is the only angiographic explanation, with no other culprit lesion or thrombus, but refers to a further criterion not shown in this excerpt. Do not treat this excerpt alone as a complete type 4c definition.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type_1_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Type 1 MI causal context.",
+      "effect": {},
+      "id": "type_1_mi_context",
+      "qualifies": [
+        "type_1_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/33']",
+      "targets": [
+        "type_1_myocardial_infarction"
+      ],
+      "text": "Type 1 MI is caused by atherothrombotic coronary disease, usually plaque rupture or erosion. In acute decompensated heart failure, a significant cTn rise/fall warrants suspicion for type 1 MI, particularly with ischaemic symptoms, new ischaemic ECG changes, or new loss of function. Dyspnoea may be an ischaemic equivalent, but without corroborating coronary evidence interpret cautiously. HF-associated cTn elevation may arise through multiple non-ischaemic or supply-demand mechanisms; anatomy and additional evaluation may be needed.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type_1_mi_ecg_classification": {
+      "activation": "always",
+      "condition": {},
+      "description": "ECG classification informs treatment after type 1 MI diagnosis.",
+      "effect": {},
+      "id": "type_1_mi_ecg_classification",
+      "qualifies": [
+        "type_1_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/10']",
+      "targets": [
+        "type_1_myocardial_infarction"
+      ],
+      "text": "Integrate ECG findings to classify type 1 MI as STEMI or NSTEMI so treatment can follow current guidelines. ECG is one part of classification and does not replace the clinical MI criteria.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type_2_mi_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Clinical mechanisms and interpretation context for type 2 MI.",
+      "effect": {},
+      "id": "type_2_mi_context",
+      "qualifies": [
+        "type_2_myocardial_infarction"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/33']",
+      "targets": [
+        "type_2_myocardial_infarction"
+      ],
+      "text": "Type 2 MI is acute ischaemic myocardial injury from oxygen supply-demand imbalance, without acute atherothrombotic plaque disruption. Causes can be coronary or systemic reduced perfusion or increased demand (for example sustained tachyarrhythmia, severe hypertension, blood loss). Distinguish type 1 from type 2 using full clinical context; angiography may help but is not required or definitive. In acute care, address the imbalance (volume, blood pressure, blood products, heart rate, respiratory support) and consider coronary evaluation as clinically appropriate.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "type_3_autopsy_reclassification": {
+      "activation": "always",
+      "condition": {},
+      "description": "Postmortem reclassification and rationale for type 3 MI.",
+      "effect": {},
+      "id": "type_3_autopsy_reclassification",
+      "qualifies": [
+        "type_3_mi"
+      ],
+      "quote": {},
+      "sources": "['Fourth_Definition_of_MI_2018/V2/14']",
+      "targets": [
+        "type_3_mi"
+      ],
+      "text": "If autopsy later identifies recent MI and a fresh or recent thrombus in the infarct-related artery, reclassify the event as type 1 MI. Type 3 MI separates suspected fatal ischemic events from sudden deaths that may be non-ischaemic cardiac or non-cardiac.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "v4r_distal_rca_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Supplemental-lead clue for distal RCA occlusion.",
+      "effect": {},
+      "id": "v4r_distal_rca_context",
+      "qualifies": [
+        "suspected_rca_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/13']",
+      "targets": [
+        "suspected_rca_occlusion"
+      ],
+      "text": "RCA occlusion distal to the right-ventricular branch spares the right ventricle; V4R is expected to show a positive T wave without ST elevation. V4R is not computed by this system.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "v4r_localization_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Supplemental-lead interpretation caveat.",
+      "effect": {},
+      "id": "v4r_localization_caveat",
+      "qualifies": [
+        "suspected_rca_occlusion",
+        "suspected_circumflex_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/35']",
+      "targets": [
+        "suspected_rca_occlusion",
+        "suspected_circumflex_occlusion"
+      ],
+      "text": "V4R aids localization in inferoposterior MI and can distinguish RCA from circumflex and proximal from distal RCA occlusion. ST elevation with a positive T wave in V4R suggests proximal RCA occlusion before the RV branch, RV involvement, and significant risk of advanced AV nodal block. Distal RCA occlusion beyond the RV branch spares the RV and may show positive T without ST elevation. V4R is not computed here; do not treat standard V4 as V4R.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "very_proximal_lad_conduction_caveat": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomic conduction-system association with very proximal LAD occlusion.",
+      "effect": {},
+      "id": "very_proximal_lad_conduction_caveat",
+      "qualifies": [
+        "suspected_very_proximal_lad_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/24']",
+      "targets": [
+        "suspected_very_proximal_lad_occlusion"
+      ],
+      "text": "The first septal branch supplies the subnodal conduction system; very proximal LAD occlusion may therefore be accompanied by His-bundle or right-bundle disturbances, with or without left fascicular delay or block. This anatomical association is not encoded as a tracing threshold here.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    },
+    "very_proximal_lad_infranodal_block_context": {
+      "activation": "always",
+      "condition": {},
+      "description": "Anatomic and prognostic context for acute MI conduction abnormalities.",
+      "effect": {},
+      "id": "very_proximal_lad_infranodal_block_context",
+      "qualifies": [
+        "acute_myocardial_infarction",
+        "suspected_very_proximal_lad_occlusion"
+      ],
+      "quote": {},
+      "sources": "['ECG_Emergency_Decision_Making/V1/52']",
+      "targets": [
+        "acute_myocardial_infarction",
+        "suspected_very_proximal_lad_occlusion"
+      ],
+      "text": "In acute MI, disturbances in or below the bundle of His indicate very proximal LAD occlusion and a large LV area at risk. The described patterns include Mobitz II second-degree AV block, 2:1 block, and RBBB with or without left anterior/posterior fascicular block. MI-related RBBB, especially with left fascicular block, has an ominous prognosis: early death may result from pump failure, and survivors of the first days have a reported 30% risk of sustained VT/VF 1\u20132 weeks later. RBBB with or without left fascicular block is common with LAD occlusion proximal to the first septal branch and more common than complete LBBB.",
+      "triggered_by": [],
+      "triggers": [],
+      "type": "Qualifier"
+    }
+  },
+  "qualifier_ids": [
+    "aVL_vector_localization_qualifier",
+    "acquired_rbbb_in_mi_context",
+    "acute_mi_advanced_av_block_caveat",
+    "acute_mi_av_nodal_block_context",
+    "acute_mi_classification_context",
+    "acute_mi_conduction_disturbance_context",
+    "acute_mi_ecg_timing_qualifier",
+    "acute_mi_mimic_differential",
+    "aha_ecg_lexicon_convention",
+    "aivr_context",
+    "arc2_procedural_definition_qualifier",
+    "atrial_fibrillation_troponin_st_change_caveat",
+    "atrial_infarction_qualifier",
+    "av_conduction_blood_supply_caveat",
+    "basal_st_vector_pattern_caveat",
+    "cabg_ecg_caveat",
+    "cabg_injury_followup_caveat",
+    "cabg_troponin_injury_mass_context",
+    "chronic_kidney_disease_troponin_context",
+    "circumflex_localization_caveat",
+    "deep_anterior_pattern_caveat",
+    "early_diagonal_lad_anatomy_caveat",
+    "epidemiological_ecg_mi_context",
+    "inferior_artery_pattern_caveat",
+    "inferior_st_vector_anatomy_caveat",
+    "inferoposterior_localization_caveat",
+    "injury_vs_ischaemia_ecg_caveat",
+    "ischemia_grade_context",
+    "ischemic_st_changes_temporal_caveat",
+    "lad_branch_vector_caveat",
+    "lad_localization_caveat",
+    "lad_occlusion_pattern_qualifier",
+    "lbbb_diagnostic_reliability_qualifier",
+    "lbbb_infarction_criteria_caveat",
+    "left_main_conduction_caveat",
+    "mi_imaging_modalities_context",
+    "mi_intraventricular_conduction_qualifier",
+    "minoca_workup_qualifier",
+    "myocardial_injury_context",
+    "nonstandard_st_lead_thresholds",
+    "nonsustained_vt_reperfusion_caveat",
+    "pericarditis_clinical_and_ecg_features",
+    "posterior_ischaemia_extent_caveat",
+    "posterior_lead_left_main_caveat",
+    "prior_mi_q_wave_coding_caveat",
+    "prior_mi_qrs_scoring_context",
+    "prior_q_wave_ecg_caveat",
+    "procedural_myocardial_injury_context",
+    "proximal_lad_localization_qualifier",
+    "proximal_sinoatrial_block_localization",
+    "q_wave_ischaemia_reperfusion_caveat",
+    "q_wave_prior_mi_coding_caveat",
+    "rca_territory_context",
+    "reinfarction_ecg_caveat",
+    "reinfarction_sampling_caveat",
+    "reperfusion_arrhythmia_context",
+    "reperfusion_early_large_area_qualifier",
+    "reperfusion_timing_context",
+    "resource_limited_q_wave_mi_context",
+    "rv_st_elevation_mimic_qualifier",
+    "sinus_bradycardia_in_mi_context",
+    "sinus_bradycardia_mechanisms",
+    "sinus_node_blood_supply_context",
+    "st_deviation_score_context",
+    "st_elevation_lead_threshold_qualifier",
+    "st_elevation_reperfusion_caveat",
+    "st_shift_not_specific_caveat",
+    "st_vector_localization_caveat",
+    "stemi_label_caveat",
+    "stemi_risk_index_mortality_context",
+    "stemi_transfer_risk_qualifier",
+    "supplemental_lead_st_thresholds",
+    "sustained_monomorphic_vt_context",
+    "takotsubo_context",
+    "trial_mi_standardization_qualifier",
+    "troponin_assay_caveat",
+    "type4a_assay_caveat",
+    "type4b_timing_qualifier",
+    "type4c_excerpt_caveat",
+    "type_1_mi_context",
+    "type_1_mi_ecg_classification",
+    "type_2_mi_context",
+    "type_3_autopsy_reclassification",
+    "v4r_distal_rca_context",
+    "v4r_localization_caveat",
+    "very_proximal_lad_conduction_caveat",
+    "very_proximal_lad_infranodal_block_context"
+  ]
+}

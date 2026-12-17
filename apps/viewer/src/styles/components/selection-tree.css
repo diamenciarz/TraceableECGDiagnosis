@@ -1,0 +1,198 @@
+/* Foldered pickers: SelectionTree is the only widget. Class names keep
+   `.signal-browser-*` so existing tests and gold-toggle docs still match. */
+
+.selection-tree {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.selection-tree-tools {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 16px 0;
+  flex: 0 0 auto;
+}
+
+.selection-tree-list,
+.selection-tree .signal-browser-tree {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  overflow: auto;
+  padding: 0 16px 12px;
+  box-sizing: border-box;
+}
+
+.selection-tree .signal-browser-node {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: #182227;
+}
+
+.selection-tree .signal-browser-children .signal-browser-node {
+  background: #141c21;
+}
+
+.selection-tree .signal-browser-header-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+}
+
+.selection-tree .signal-browser-toggle {
+  width: 22px;
+  min-width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  background: #1f292d;
+  color: #f3cf79;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.selection-tree .signal-browser-toggle:hover,
+.selection-tree .signal-browser-toggle:focus-visible {
+  background: #2d3c42;
+  border-color: rgba(255, 255, 255, 0.42);
+  color: #ffe7a8;
+  outline: none;
+}
+
+.selection-tree .signal-browser-toggle:active {
+  background: #151c1f;
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #e6c56a;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.selection-tree .signal-browser-folder-title {
+  border: 0;
+  background: transparent;
+  color: #f3cf79;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+  line-height: 1.2;
+  white-space: nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.selection-tree .signal-browser-header-row.is-selected .signal-browser-folder-title {
+  font-weight: 700;
+}
+
+.selection-tree .signal-browser-folder-title:hover,
+.selection-tree .signal-browser-folder-title:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+.selection-tree .signal-browser-folder-title:active {
+  background: rgba(0, 0, 0, 0.28);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.selection-tree .signal-browser-children {
+  margin: 0;
+  padding: 0 2px 8px 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+}
+
+.selection-tree .signal-browser-empty,
+.selection-tree-empty {
+  margin: 0;
+  padding: 8px;
+  color: #9ab3c8;
+  font-size: 0.84rem;
+}
+
+.selection-tree .signal-browser-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 8px;
+}
+
+.selection-tree .signal-browser-row.is-selected .signal-browser-name {
+  color: #f3cf79;
+  font-weight: 700;
+}
+
+.selection-tree .signal-browser-name {
+  border: 0;
+  background: transparent;
+  color: #e8f1fa;
+  cursor: pointer;
+  text-align: left;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.selection-tree .signal-browser-name:not(.is-disabled):hover,
+.selection-tree .signal-browser-name:not(.is-disabled):focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+}
+
+.selection-tree .signal-browser-name:not(.is-disabled):active {
+  background: rgba(0, 0, 0, 0.28);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.selection-tree .signal-browser-name.is-disabled {
+  cursor: default;
+  color: #9ab3c8;
+}
+
+.selection-tree .signal-browser-row.is-corrupt em {
+  font-style: normal;
+  color: #ffb1b1;
+}
+
+.selection-tree .signal-browser-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.selection-tree .signal-browser-reset {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  padding: 5px 10px;
+  background: rgba(32, 67, 74, 0.85);
+  color: #fff4d9;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}

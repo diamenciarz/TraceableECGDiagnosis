@@ -1,0 +1,4 @@
+age: 78
+sex: male
+height: 165
+weight: 75

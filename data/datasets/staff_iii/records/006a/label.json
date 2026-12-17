@@ -1,0 +1,46 @@
+{
+  "dataset": "staff_iii",
+  "record_id": "006a",
+  "fs": 1000,
+  "n_samples": 100772,
+  "channels": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "diagnoses": [
+    {
+      "id": "no_ischaemia_balloon_baseline_or_post",
+      "label": "no myocardial ischaemia (balloon baseline or post-occlusion recording)",
+      "group": "must_not_call"
+    }
+  ],
+  "delineation": {},
+  "ground_truth": {
+    "patient_id": 6,
+    "phase": "baseline_cathlab",
+    "duration_s": 100.772,
+    "inflations": [
+      {
+        "phase_slot": "BC1",
+        "occluded_artery": null,
+        "occluded_artery_raw": null,
+        "d0_s": null,
+        "d1_s": null,
+        "d2_s": null,
+        "injection_times_s": []
+      }
+    ],
+    "phase_slot": "BC1",
+    "location_flag": "no"
+  }
+}

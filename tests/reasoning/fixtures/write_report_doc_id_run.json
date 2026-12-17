@@ -1,0 +1,48 @@
+{
+  "source": {
+    "description": "Trimmed from the demo 039c run of 1 Dec; the payload is the verbatim write_report call (turn 38, call_id call_df39f5563cc94d9aa02b4e2b7d2c78dd). Graph, ledger and evidence below are a minimal reconstruction, not the run's full state.",
+    "master_at_spec": "3a4fb75e",
+    "run_folder": "data/generated/evaluation_setups/by-digest/61/6147e36bed63e501876c3f40230bf22459d272addce9818146e857d9355bca8d/records/demo--e41e099c48e8d84019c53c6d7353e2a2be2ec84e49b01ab75682f99bdc1068ac/attempts/at-8cd7c52d7d4c40efaaa2cdb56e0faa16/work/reasoning",
+    "setup_digest": "6147e36bed63e501876c3f40230bf22459d272addce9818146e857d9355bca8d",
+    "record": "demo--e41e099c48e8d84019c53c6d7353e2a2be2ec84e49b01ab75682f99bdc1068ac",
+    "attempt_id": "at-8cd7c52d7d4c40efaaa2cdb56e0faa16",
+    "turn": 38,
+    "call_id": "call_df39f5563cc94d9aa02b4e2b7d2c78dd",
+    "agent": "V10",
+    "version": 1
+  },
+  "document": {
+    "document_id": "doc-b98210f10c3e70c167ae",
+    "name": "admission_note",
+    "link": "admission_note.txt",
+    "text": "Admission note: ongoing central chest pressure radiating to the arm and jaw, with diaphoresis and nausea."
+  },
+  "diagnoses": [
+    {
+      "name": "suspected_left_main_coronary_occlusion",
+      "rule": "rule_suspected_left_main_coronary_occlusion",
+      "feature": "st_elevation_lead_aVR",
+      "evidence": "E1"
+    },
+    {
+      "name": "suspected_r_c_a_occlusion_in_inferior_mi",
+      "rule": "rule_suspected_r_c_a_occlusion_in_inferior_mi",
+      "feature": "st_elevation_lead_III",
+      "evidence": "E3"
+    },
+    {
+      "name": "low_simple_risk_mortality",
+      "rule": "rule_low_simple_risk_mortality",
+      "feature": "qrs_duration_lead_V1",
+      "evidence": "E4"
+    }
+  ],
+  "document_evidence": {
+    "id": "E2",
+    "ref": "node:doc-b98210f10c3e70c167ae"
+  },
+  "payload": {
+    "section": "findings",
+    "markdown": "- Other: Suspected Left Main Coronary Artery Occlusion — the rule-triggered ECG pattern is suggestive, not proof of coronary anatomy [E1] {{evidence diagnosis=suspected_left_main_coronary_occlusion rule=rule_suspected_left_main_coronary_occlusion beats=all}}. The admission note records ongoing central chest pressure radiating to the arm and jaw with diaphoresis and nausea [E2] (see [patient document](node:doc-b98210f10c3e70c167ae)).\n- Other: Suspected RCA Occlusion in Inferior MI — a single beat met the ECG pattern rule; this suggests a possible localization, not confirmed culprit anatomy [E3] {{evidence diagnosis=suspected_r_c_a_occlusion_in_inferior_mi rule=rule_suspected_r_c_a_occlusion_in_inferior_mi beats=all}}.\n- Other: Low Simple Risk Index Mortality Category [E4] {{evidence diagnosis=low_simple_risk_mortality rule=rule_low_simple_risk_mortality beats=all}}."
+  }
+}

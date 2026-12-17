@@ -1,0 +1,69 @@
+{
+  "dataset": "staff_iii",
+  "record_id": "096c-t378-sig",
+  "fs": 1000,
+  "n_samples": 10000,
+  "channels": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "subject": {
+    "id": "96"
+  },
+  "diagnoses": [
+    {
+      "id": "balloon_occlusion_lcx",
+      "label": "myocardial ischaemia during balloon occlusion: LCX",
+      "group": "balloon occlusion"
+    }
+  ],
+  "delineation": {},
+  "ground_truth": {
+    "regions": [
+      {
+        "id": "bi1-inflation",
+        "label": "balloon inflation",
+        "start_sample": 0,
+        "end_sample": 10000,
+        "leads": null,
+        "group": "procedure"
+      }
+    ],
+    "territories": [
+      {
+        "id": "bi1-lcx",
+        "artery": "LCX",
+        "leads": [
+          "I",
+          "aVL",
+          "V5",
+          "V6"
+        ],
+        "start_sample": 0,
+        "end_sample": 10000,
+        "label": "dist circ"
+      }
+    ],
+    "patient_id": 96,
+    "phase": "inflation",
+    "duration_s": 10.0,
+    "location_flag": "no",
+    "demo_difficulty": "least_suggestive",
+    "crop": {
+      "source_record": "096c",
+      "start_sample": 378000,
+      "end_sample": 388000,
+      "source_n_samples": 740390
+    }
+  }
+}

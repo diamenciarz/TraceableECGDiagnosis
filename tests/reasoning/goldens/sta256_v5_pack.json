@@ -1,0 +1,268 @@
+{
+  "allowed_links": [
+    {
+      "href": "node:STEMI",
+      "id": "STEMI",
+      "label": "Anterior ST elevation",
+      "scheme": "node"
+    },
+    {
+      "href": "node:Long_QT",
+      "id": "Long_QT",
+      "label": "Long QT",
+      "scheme": "node"
+    },
+    {
+      "href": "node:Right_Bundle_Branch_Block",
+      "id": "Right_Bundle_Branch_Block",
+      "label": "Right bundle branch block",
+      "scheme": "node"
+    },
+    {
+      "href": "rule:stemi_rule",
+      "id": "stemi_rule",
+      "label": "STEMI Rule",
+      "scheme": "rule"
+    },
+    {
+      "href": "node:stemi_rule",
+      "id": "stemi_rule",
+      "label": "STEMI Rule",
+      "scheme": "node"
+    },
+    {
+      "href": "rule:long_qt_rule",
+      "id": "long_qt_rule",
+      "label": "Long Qt Rule",
+      "scheme": "rule"
+    },
+    {
+      "href": "node:long_qt_rule",
+      "id": "long_qt_rule",
+      "label": "Long Qt Rule",
+      "scheme": "node"
+    },
+    {
+      "href": "rule:rbbb_rule",
+      "id": "rbbb_rule",
+      "label": "RBBB Rule",
+      "scheme": "rule"
+    },
+    {
+      "href": "node:rbbb_rule",
+      "id": "rbbb_rule",
+      "label": "RBBB Rule",
+      "scheme": "node"
+    },
+    {
+      "href": "feature:ST_deviation_J_point_lead_V3",
+      "id": "ST_deviation_J_point_lead_V3",
+      "label": "ST-deviation J-point lead-V3",
+      "scheme": "feature"
+    },
+    {
+      "href": "node:ST_deviation_J_point_lead_V3",
+      "id": "ST_deviation_J_point_lead_V3",
+      "label": "ST-deviation J-point lead-V3",
+      "scheme": "node"
+    },
+    {
+      "href": "feature:qt_interval_lead_V2",
+      "id": "qt_interval_lead_V2",
+      "label": "Qt Interval Lead V2",
+      "scheme": "feature"
+    },
+    {
+      "href": "node:qt_interval_lead_V2",
+      "id": "qt_interval_lead_V2",
+      "label": "Qt Interval Lead V2",
+      "scheme": "node"
+    },
+    {
+      "href": "feature:qrs_duration_lead_V1",
+      "id": "qrs_duration_lead_V1",
+      "label": "QRS Duration Lead V1",
+      "scheme": "feature"
+    },
+    {
+      "href": "node:qrs_duration_lead_V1",
+      "id": "qrs_duration_lead_V1",
+      "label": "QRS Duration Lead V1",
+      "scheme": "node"
+    },
+    {
+      "href": "beat:0",
+      "id": "0",
+      "label": "Beat 0",
+      "scheme": "beat"
+    },
+    {
+      "href": "beat:1",
+      "id": "1",
+      "label": "Beat 1",
+      "scheme": "beat"
+    },
+    {
+      "href": "beat:2",
+      "id": "2",
+      "label": "Beat 2",
+      "scheme": "beat"
+    }
+  ],
+  "case_file": "# Case\nRecording: uploaded:demo/beats_window\nWindow: slots 0 · 1.0-3.0 s · 3 beats (ordinals 0-2)\nPatient: (none)\nDocuments: (none)\n\n# Other diagnoses\n\n## STEMI\nLabel: Anterior ST elevation\nMath: active on beats 0-2\nRules: stemi_rule satisfied; true 0-2; false (none); index 1.00; concurrent 1\n(no active qualifiers)\nFeatures:\n- ST-deviation J-point lead-V3: true beats 0-2 → 2 mm (mean 2)\n\n## Long_QT\nLabel: Long QT\nMath: inactive\nRules: long_qt_rule unsatisfied; true (none); false 0-2; index 0.00\n(no active qualifiers)\nFeatures:\n- Qt Interval Lead V2: false beats 0-2 → 400 ms (mean 400)\n\n## Right_Bundle_Branch_Block\nLabel: Right bundle branch block\nMath: inactive\nRules: rbbb_rule unsatisfied; true (none); false 0-2; index 0.00\n(no active qualifiers)\nFeatures:\n- QRS Duration Lead V1: false beats 0-2 → 80 ms (mean 80)\n",
+  "citation_rule": "Any modification of the diagnosis list must cite the exact items from this pack that justified it: qualifier id, its text/quote/sources, the diagnosis/rule/symptom it was attached to, and any patient_context span that was used. Wrap each cited name or value in {curly braces} in the motivation text so the UI can turn it into a hyperlink. Do not invent literature.",
+  "diagnoses": [
+    {
+      "active_ordinals": [
+        0,
+        1,
+        2
+      ],
+      "concurrent_support": 1,
+      "features": [
+        {
+          "false": null,
+          "false_ordinals": [],
+          "id": "ST_deviation_J_point_lead_V3",
+          "label": "ST-deviation J-point lead-V3",
+          "rule_id": "stemi_rule",
+          "true": {
+            "max": 2.0,
+            "mean": 2.0,
+            "min": 2.0
+          },
+          "true_ordinals": [
+            0,
+            1,
+            2
+          ],
+          "unit": "mm"
+        }
+      ],
+      "id": "STEMI",
+      "inactive_ordinals": [],
+      "inactive_qualifiers": [],
+      "index_fraction": 1.0,
+      "label": "Anterior ST elevation",
+      "qualifiers": [],
+      "rules": [
+        {
+          "false_ordinals": [],
+          "id": "stemi_rule",
+          "index_fraction": 1.0,
+          "label": "STEMI Rule",
+          "satisfied": true,
+          "true_ordinals": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "active_ordinals": [],
+      "concurrent_support": 0,
+      "features": [
+        {
+          "false": {
+            "max": 400.0,
+            "mean": 400.0,
+            "min": 400.0
+          },
+          "false_ordinals": [
+            0,
+            1,
+            2
+          ],
+          "id": "qt_interval_lead_V2",
+          "label": "Qt Interval Lead V2",
+          "rule_id": "long_qt_rule",
+          "true": null,
+          "true_ordinals": [],
+          "unit": "ms"
+        }
+      ],
+      "id": "Long_QT",
+      "inactive_ordinals": [
+        0,
+        1,
+        2
+      ],
+      "inactive_qualifiers": [],
+      "index_fraction": 0.0,
+      "label": "Long QT",
+      "qualifiers": [],
+      "rules": [
+        {
+          "false_ordinals": [
+            0,
+            1,
+            2
+          ],
+          "id": "long_qt_rule",
+          "index_fraction": 0.0,
+          "label": "Long Qt Rule",
+          "satisfied": false,
+          "true_ordinals": []
+        }
+      ]
+    },
+    {
+      "active_ordinals": [],
+      "concurrent_support": 0,
+      "features": [
+        {
+          "false": {
+            "max": 80.0,
+            "mean": 80.0,
+            "min": 80.0
+          },
+          "false_ordinals": [
+            0,
+            1,
+            2
+          ],
+          "id": "qrs_duration_lead_V1",
+          "label": "QRS Duration Lead V1",
+          "rule_id": "rbbb_rule",
+          "true": null,
+          "true_ordinals": [],
+          "unit": "ms"
+        }
+      ],
+      "id": "Right_Bundle_Branch_Block",
+      "inactive_ordinals": [
+        0,
+        1,
+        2
+      ],
+      "inactive_qualifiers": [],
+      "index_fraction": 0.0,
+      "label": "Right bundle branch block",
+      "qualifiers": [],
+      "rules": [
+        {
+          "false_ordinals": [
+            0,
+            1,
+            2
+          ],
+          "id": "rbbb_rule",
+          "index_fraction": 0.0,
+          "label": "RBBB Rule",
+          "satisfied": false,
+          "true_ordinals": []
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "excerpts": {},
+  "families": [],
+  "has_diagnoses": true,
+  "patient": {},
+  "patient_context": "",
+  "qualifier_graph": "Diagnosis STEMI\nRule stemi_rule\nECG ST_deviation_J_point_lead_V3",
+  "qualifiers": []
+}

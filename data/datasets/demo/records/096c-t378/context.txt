@@ -1,0 +1,7 @@
+age: 76
+sex: M
+
+Admission note
+He comes in because he has felt unusually tired for several days and a little short of breath on the walk to the shop.
+He mentions a mild unsettled stomach yesterday and has no pain in the chest, arm, or jaw.
+He has high cholesterol and is otherwise well. Blood pressure is 132/76 mmHg and the pulse is 100 per minute.

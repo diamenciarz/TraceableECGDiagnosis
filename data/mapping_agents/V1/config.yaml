@@ -1,0 +1,26 @@
+agent_name: V1
+agent_description: |
+  One paging worker per document extracts Patient-node values, typed records,
+  and last-resort context notes. Code starts the workers as a fixed batch.
+  A lead then resolves conflicts and reviews context notes.
+
+# Hashed into the mapping config digest. Not the spend cap: V1's budget
+# factory calls mapping_run_budget and does not read this number.
+cost_limit_usd: 2.0
+
+worker_pool:
+  start_width: 4
+  max_width: 16
+
+worker_error_policy: true
+
+# LangGraph step ceiling so a paging worker can finish. Not a quality parameter.
+recursion_limit: 80
+
+context_editing:
+  clear_high_tokens: 220000
+  clear_low_tokens: 120000
+  keep_pairs: 3
+  exclude_tools: []
+  cache_read_ratio: 0.1
+  cache_write_ratio: 1.25

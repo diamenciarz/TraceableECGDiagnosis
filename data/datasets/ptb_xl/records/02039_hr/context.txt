@@ -1,0 +1,4 @@
+age: 59
+sex: female
+height: 171
+weight: 75

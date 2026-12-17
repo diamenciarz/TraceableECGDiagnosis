@@ -1,0 +1,7 @@
+age: 61
+sex: M
+
+Admission note
+He describes several hours of discomfort high in the abdomen and a dull ache across the chest, with one short spell of sweating.
+He takes medicine for high blood pressure and stopped smoking years ago.
+He is comfortable while sitting. Blood pressure is 138/82 mmHg and the pulse is 66 per minute.

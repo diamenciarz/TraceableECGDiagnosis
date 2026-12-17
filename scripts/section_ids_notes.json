@@ -1,0 +1,34 @@
+{
+  "Updated_ECG_Classification_of_ACS_Nikus_2014": [
+    "Two-column journal layout; the column-aware pass (`scripts/pdf_columns.py`) restores reading order (the plain `extract_text` dump in `raw_source.docx` interleaves left/right columns). Abstract and title block are full width.",
+    "Headings are the ALL-CAPS section titles; `ST-ELEVATION ACUTE CORONARY SYNDROME` and `NON-ST ELEVATION ACUTE CORONARY SYNDROME` are sub-headings (level 3) under `NEED FOR RE-CLASSFICATION ...` (typo is in the source). Figure captions are body text, not headings.",
+    "Index 0 is the synthetic title heading (carries the title block and abstract). Running headers (`Current Cardiology Reviews, 2014 , Vol. 10, No. 3`, also the jammed `<running title> ... 231` form) are dropped whatever the spacing."
+  ],
+  "SBC_Chest_Pain_Emergency_Guideline_2025": [
+    "Portuguese. Two-column body pages, mixed with full-width tables/boxes. Headings are promoted only when they match the document's own table of contents (pages 9-10), so every numbered heading below is a real TOC entry (every numbered TOC entry was found in the body, plus `Suplemento` and `Referências`; `Figura S1`-`S8` supplement captions are not headings). One body heading differs from its TOC wording (`4.4.2. Papel da Ecocardiografia na Avaliação da Dor Torácica`); the body wording is used.",
+    "Index 0 is the synthetic title heading (cover, authors, declarations and TOC pages sit in it).",
+    "Superscript citation numbers are emitted as `[n]` markers (`percentil [114]`), never glued to neighbouring digits or words. Full-width floats are their own sections (`Tabela 10`, `Figura 4`, `Tabela 11`); `4.4.5.2` is split into a head and a CMR tail section (`Ressonância Magnética Cardiovascular no TINOCA / MINOCA (cauda de 4.4.5.2)`). Boxed algorithms and tables can still interleave with column text."
+  ],
+  "ECG_Critical_Care_Do_Not_Miss_MI_2022": [
+    "Cramped text layer (words run together at pdfplumber's default tolerance); extraction uses `x_tolerance=1.2`, which restores word spacing. Subscript digits (`V1`-`V4`) are rejoined to their lead letter. Symbol-font glyphs are decoded per font (`(cid:1)` = minus sign, `¼` = `=`, `$`/`#` in the Sgarbossa box = `≥`/`≤`; see README).",
+    "Two-column layout with side boxes: the LEARNING OBJECTIVES and ABBREVIATIONS AND ACRONYMS boxes are cut out geometrically and are sections of their own (ids 2 and 3), so their lines no longer interleave with the case text. `DISCUSSION` is a heading-only parent (no body of its own). Running page headers (`JACC: CASE REPORTS, VOL. 4, NO. 19, 2022 ...`, `Chyu and Shah`, `OCTOBER 5, 2022:...`) are dropped whatever the spacing.",
+    "`CASE 1`-`CASE 4` before the discussion are the short case summaries; `CASE n: ...` after `DISCUSSION` are the discussion paragraphs (run-in bold headings, split from the following text). Figure and table captions are not promoted; there is no formal hierarchy beyond these."
+  ],
+  "SBC_ECG_Reporting_Guidelines_2022": [
+    "**A4 and B1 share this package.** A4 is section 8 (`8. Análise do ECG nas Coronariopatias`, indices of the `8.x` rows below); B1 is the rest of the guideline.",
+    "Portuguese. Two-column pages. Headings are promoted only when they match the document's TOC (pages 5-7); all 272 TOC entries were found in the body. The TOC itself (two-column, dot leaders) sits inside the title section (index 0) and is not split into headings.",
+    "`14.1`, `14.1.1` (269) and `14.1.2` (270) are in document order; `14.1.1` differs from its TOC wording (`Termos Básicos dos DCEI` in the body); the body wording is used with trailing superscript citation digits stripped.",
+    "`Introdução` and `Referências` are unnumbered headings promoted by exact match."
+  ],
+  "J_Wave_Syndromes_Expert_Consensus_2016": [
+    "Cramped text layer (no spaces at default tolerance); extraction uses `x_tolerance=1.2`. Two-column body from page 2; page 1 (title, 17 authors, affiliations, keywords) is a mix of full-width and column text.",
+    "Numbered sections `1.` ... `19.` and the subsections that exist (`12.1`, `14.1`-`14.5`, `19.1`, `19.2`); accepted only when the number follows the previous one. `References` is the last heading. Running page headers (`C. Antzelevitch et al. / Journal of Arrhythmia 32 (2016) 315 – 339`, with or without page number) are dropped. Symbol fonts are decoded per font, not guessed: `Z` = `≥`, `o` = `<`, `r` = `≤`, `4` (Pi font) = `>`, `¼` = `=`, `(cid:1)` = minus (`V1 − V3`), `(cid:3)` = bullet, `(cid:4)` = `~`; subscript digits are rejoined (`V1`). Table values are decoded the same way.",
+    "The consensus has no abstract heading; the abstract/keywords are in the title section (index 0)."
+  ],
+  "JCS_JHRS_Arrhythmia_Diagnosis_Guideline_2022": [
+    "Two-column. The default `extract_text` interleaves the columns; `source.md` is built from the column-aware pass. `raw_source.docx` is the plain dump (kept as provenance only).",
+    "Titles carry the guideline's own numbering with the part prefix: `I.` (Arrhythmia Symptoms and Test Methods) and `II.` (Methods for the Diagnosis of Arrhythmias and Related Pathologies), e.g. `II.1.1.4`. Chapters 1-3 before Part I are unprefixed (`1`, `2`, `3`). Source markers are `N | TITLE` / `N.M | Title`.",
+    "Heading artifacts are cleaned at extraction (split words such as `Pre-E xcitation`, hyphen-space breaks such as `Non- Sustained`, and stray trailing page numbers). Citation superscripts (set at 0.70-0.75 of the body size, so this source uses a size ratio of 0.78 instead of the default 0.65) are emitted as `[n]` / `[n,m–k]` markers (`Figure 9 [372]`); body and heading digits at body size are untouched. Running headers (`TAKASE et al .`, `TAKASE . | 695`, `656 | TAKASE .`) are dropped whatever the spacing. Front matter (affiliations, abbreviations) sits in index 0 / before section 1. `REFERENCES` and `APPENDIX 1/2` are promoted; the reference list and tables are long single sections.",
+    "Page 2 table of contents is not split into headings. Figure 30 is kept with `II.4.6.8`. Tables and figures can still interleave with column text."
+  ]
+}

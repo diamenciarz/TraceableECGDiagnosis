@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "staff_iii",
+  "title": "STAFF III",
+  "source_url": "https://physionet.org/content/staffiii/1.0.0/",
+  "license": "Open Data Commons Attribution License v1.0",
+  "version": "1.0.0",
+  "patient_id_column": "patient_id",
+  "split": null,
+  "derived_from": null
+}

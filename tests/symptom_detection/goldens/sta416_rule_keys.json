@@ -1,0 +1,44 @@
+{
+  "build_rule_inputs_with_scripts": {
+    "delineation_key": "delin",
+    "kb_hash": "kb",
+    "rule_logic_version": "2",
+    "scripts_hash": "scripts",
+    "strategy": "NeurokitDwt",
+    "values_key": "values"
+  },
+  "build_rule_inputs_without_scripts": {
+    "values_key": "values",
+    "kb_hash": "kb",
+    "scripts_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "delineation_key": "delin",
+    "strategy": "NeurokitDwt",
+    "rule_logic_version": "2"
+  },
+  "rule_cache_key_with_scripts": "ck1:37d4bf0d14bed41b",
+  "rule_cache_key_without_scripts": "ck1:f613ef8f0fa9bf62",
+  "rule_key_hash_with_scripts": "ck1:fc826d5c3d307916",
+  "rule_key_hash_without_scripts": "ck1:0c8591af318d64bc",
+  "rules_dependencies_with_scripts": {
+    "stage": "rules",
+    "delineation_output_digest": "d",
+    "mapping_projection_digest": "m",
+    "kb_hash": "kb",
+    "scripts_hash": "scripts",
+    "rule_config_digest": "",
+    "rule_logic_version": "2",
+    "revision": "kleene-unknown-2-no-app-cache"
+  },
+  "rules_dependencies_without_scripts": {
+    "stage": "rules",
+    "delineation_output_digest": "d",
+    "mapping_projection_digest": "m",
+    "kb_hash": "kb",
+    "scripts_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rule_config_digest": "",
+    "rule_logic_version": "2",
+    "revision": "kleene-unknown-2-no-app-cache"
+  },
+  "stage_key_with_scripts": "ck2:ddeb972fd7e096837888bf120080a0ba059245d3a30863f1305b2f21b8a289c4",
+  "stage_key_without_scripts": "ck2:5adb399beb9fe6ddb3de6b559e5837295ab557a18d4add496bc1b996d846a66a"
+}

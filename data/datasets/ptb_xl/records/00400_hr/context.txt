@@ -1,0 +1,3 @@
+age: 38
+sex: female
+weight: 60

@@ -1,0 +1,467 @@
+{
+  "code_sections": {
+    "changes_during_review": {
+      "body": "No changes during review.",
+      "folds": [],
+      "items": [],
+      "owner": "code",
+      "result_groups": [],
+      "title": "Changes made during review"
+    },
+    "considered_excluded": {
+      "body": "1 ruled out",
+      "folds": [
+        {
+          "body": "QRS\n- Right bundle branch block — qrs_duration_lead_V1 >= 120; beat 0; qrs_duration_lead_V1 = 80 vs cut-off 120",
+          "id": "ruled_out_by_category",
+          "open": false,
+          "title": "Ruled-out diagnoses"
+        }
+      ],
+      "owner": "code",
+      "title": "Considered and excluded"
+    },
+    "header_note": {
+      "body": "Automated ECG interpretation for physician review. Confirm clinically before acting on this report.",
+      "folds": [
+        {
+          "body": "This system applies graph rules and measured features to candidate diagnoses. It can miss context outside the recording window, patient fields, or stored sources.",
+          "id": "system_limits",
+          "open": false,
+          "title": "System limits"
+        }
+      ],
+      "owner": "code",
+      "title": "Header note"
+    },
+    "measurements": {
+      "body": "| Measurement | Lead | Value | Unit | n |\n|---|---|---|---|---:|\n| rate |  | delineation not recorded | bpm |  |\n| rhythm |  | delineation not recorded |  |  |\n| PR |  | delineation not recorded | ms |  |\n| QRS |  | delineation not recorded | ms |  |\n| QT |  | delineation not recorded | ms |  |\n| QTc |  | delineation not recorded | ms |  |\n| axis |  | delineation not recorded | deg |  |",
+      "folds": [],
+      "items": [
+        {
+          "display": "delineation not recorded",
+          "id": "rate",
+          "label": "rate",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "bpm",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "rhythm",
+          "label": "rhythm",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "PR",
+          "label": "PR",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QRS",
+          "label": "QRS",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QT",
+          "label": "QT",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QTc",
+          "label": "QTc",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "axis",
+          "label": "axis",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "deg",
+          "value": null
+        }
+      ],
+      "open": false,
+      "owner": "code",
+      "title": "Measurements"
+    },
+    "not_assessed": {
+      "body": "None.",
+      "folds": [],
+      "items": [],
+      "owner": "code",
+      "title": "Not assessed"
+    },
+    "technical_quality": {
+      "body": "3 analysable beats in the window.",
+      "folds": [
+        {
+          "body": "Per-lead quality detail is taken from delineation flags on each beat.",
+          "id": "lead_quality",
+          "open": false,
+          "title": "Lead quality"
+        }
+      ],
+      "owner": "code",
+      "skip_to_not_assessed": false,
+      "title": "Technical quality"
+    },
+    "within_normal_limits": {
+      "body": "Within normal limits: none. Not computed by the pipeline: rate, rhythm, PR, QRS, QT, QTc, axis.",
+      "fold_target": "measurements",
+      "items": [
+        {
+          "display": "delineation not recorded",
+          "id": "rate",
+          "label": "rate",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "rhythm",
+          "label": "rhythm",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "PR",
+          "label": "PR",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QRS",
+          "label": "QRS",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QT",
+          "label": "QT",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QTc",
+          "label": "QTc",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "axis",
+          "label": "axis",
+          "status": "not_computed"
+        }
+      ],
+      "open": false,
+      "owner": "code",
+      "title": "Within normal limits"
+    }
+  },
+  "decision_changes": [],
+  "incomplete": false,
+  "layout": [
+    {
+      "id": "header_note",
+      "title": "Header note"
+    },
+    {
+      "id": "technical_quality",
+      "title": "Technical quality"
+    },
+    {
+      "id": "changes_during_review",
+      "title": "Changes made during review"
+    },
+    {
+      "id": "findings",
+      "title": "Findings"
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion"
+    },
+    {
+      "id": "within_normal_limits",
+      "title": "Within normal limits"
+    },
+    {
+      "id": "measurements",
+      "title": "Measurements"
+    },
+    {
+      "id": "not_assessed",
+      "title": "Not assessed"
+    },
+    {
+      "id": "considered_excluded",
+      "title": "Considered and excluded"
+    }
+  ],
+  "markdown": "## Header note\n\nAutomated ECG interpretation for physician review. Confirm clinically before acting on this report.\n\n## Technical quality\n\n3 analysable beats in the window.\n\n## Changes made during review\n\nNo changes during review.\n\n## Within normal limits\n\nWithin normal limits: none. Not computed by the pipeline: rate, rhythm, PR, QRS, QT, QTc, axis.\n\n## Measurements\n\n| Measurement | Lead | Value | Unit | n |\n|---|---|---|---|---:|\n| rate |  | delineation not recorded | bpm |  |\n| rhythm |  | delineation not recorded |  |  |\n| PR |  | delineation not recorded | ms |  |\n| QRS |  | delineation not recorded | ms |  |\n| QT |  | delineation not recorded | ms |  |\n| QTc |  | delineation not recorded | ms |  |\n| axis |  | delineation not recorded | deg |  |\n\n## Not assessed\n\nNone.\n\n## Considered and excluded\n\n1 ruled out\n",
+  "model_sections": {},
+  "schema_version": 1,
+  "sections": [
+    {
+      "body": "Automated ECG interpretation for physician review. Confirm clinically before acting on this report.",
+      "folds": [
+        {
+          "body": "This system applies graph rules and measured features to candidate diagnoses. It can miss context outside the recording window, patient fields, or stored sources.",
+          "id": "system_limits",
+          "open": false,
+          "title": "System limits",
+          "wiki": {
+            "id": "system_limits",
+            "type": "section"
+          }
+        }
+      ],
+      "id": "header_note",
+      "owner": "code",
+      "title": "Header note",
+      "wiki": {
+        "id": "header_note",
+        "type": "section"
+      }
+    },
+    {
+      "body": "3 analysable beats in the window.",
+      "folds": [
+        {
+          "body": "Per-lead quality detail is taken from delineation flags on each beat.",
+          "id": "lead_quality",
+          "open": false,
+          "title": "Lead quality",
+          "wiki": {
+            "id": "lead_quality",
+            "type": "section"
+          }
+        }
+      ],
+      "id": "technical_quality",
+      "owner": "code",
+      "skip_to_not_assessed": false,
+      "title": "Technical quality",
+      "wiki": {
+        "id": "technical_quality",
+        "type": "section"
+      }
+    },
+    {
+      "body": "No changes during review.",
+      "folds": [],
+      "id": "changes_during_review",
+      "items": [],
+      "owner": "code",
+      "result_groups": [],
+      "title": "Changes made during review",
+      "wiki": {
+        "id": "changes_during_review",
+        "type": "section"
+      }
+    },
+    {
+      "body": "Within normal limits: none. Not computed by the pipeline: rate, rhythm, PR, QRS, QT, QTc, axis.",
+      "fold_target": "measurements",
+      "id": "within_normal_limits",
+      "items": [
+        {
+          "display": "delineation not recorded",
+          "id": "rate",
+          "label": "rate",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "rhythm",
+          "label": "rhythm",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "PR",
+          "label": "PR",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QRS",
+          "label": "QRS",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QT",
+          "label": "QT",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QTc",
+          "label": "QTc",
+          "status": "not_computed"
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "axis",
+          "label": "axis",
+          "status": "not_computed"
+        }
+      ],
+      "open": false,
+      "owner": "code",
+      "title": "Within normal limits",
+      "wiki": {
+        "id": "within_normal_limits",
+        "type": "section"
+      }
+    },
+    {
+      "body": "| Measurement | Lead | Value | Unit | n |\n|---|---|---|---|---:|\n| rate |  | delineation not recorded | bpm |  |\n| rhythm |  | delineation not recorded |  |  |\n| PR |  | delineation not recorded | ms |  |\n| QRS |  | delineation not recorded | ms |  |\n| QT |  | delineation not recorded | ms |  |\n| QTc |  | delineation not recorded | ms |  |\n| axis |  | delineation not recorded | deg |  |",
+      "folds": [],
+      "id": "measurements",
+      "items": [
+        {
+          "display": "delineation not recorded",
+          "id": "rate",
+          "label": "rate",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "bpm",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "rhythm",
+          "label": "rhythm",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "PR",
+          "label": "PR",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QRS",
+          "label": "QRS",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QT",
+          "label": "QT",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "QTc",
+          "label": "QTc",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "ms",
+          "value": null
+        },
+        {
+          "display": "delineation not recorded",
+          "id": "axis",
+          "label": "axis",
+          "leads": [],
+          "n": 0,
+          "status": "not_computed",
+          "unit": "deg",
+          "value": null
+        }
+      ],
+      "open": false,
+      "owner": "code",
+      "title": "Measurements",
+      "wiki": {
+        "id": "measurements",
+        "type": "section"
+      }
+    },
+    {
+      "body": "None.",
+      "folds": [],
+      "id": "not_assessed",
+      "items": [],
+      "owner": "code",
+      "title": "Not assessed",
+      "wiki": {
+        "id": "not_assessed",
+        "type": "section"
+      }
+    },
+    {
+      "body": "1 ruled out",
+      "folds": [
+        {
+          "body": "QRS\n- Right bundle branch block — qrs_duration_lead_V1 >= 120; beat 0; qrs_duration_lead_V1 = 80 vs cut-off 120",
+          "id": "ruled_out_by_category",
+          "open": false,
+          "title": "Ruled-out diagnoses",
+          "wiki": {
+            "id": "ruled_out_by_category",
+            "type": "section"
+          }
+        }
+      ],
+      "id": "considered_excluded",
+      "owner": "code",
+      "title": "Considered and excluded",
+      "wiki": {
+        "id": "considered_excluded",
+        "type": "section"
+      }
+    }
+  ],
+  "submitted": false
+}

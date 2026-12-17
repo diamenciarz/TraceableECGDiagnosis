@@ -1,0 +1,75 @@
+.search-combobox {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 0.25rem;
+}
+
+.search-combobox-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.search-combobox-input-row {
+  min-width: 0;
+}
+
+.search-combobox-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  position: relative;
+}
+
+.search-combobox-input-wrap input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.search-combobox-status {
+  flex: 0 0 auto;
+  min-width: 0;
+  color: #d6dfca;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.search-combobox-input-wrap .search-clear-inline {
+  position: static;
+  transform: none;
+  flex: 0 0 auto;
+}
+
+.search-combobox-listbox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+
+.search-combobox-option {
+  cursor: pointer;
+}
+
+.search-combobox-option.is-active {
+  outline: 1px solid rgba(122, 199, 255, 0.7);
+}
+
+.search-combobox-option.is-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.search-combobox.is-popup .search-combobox-listbox {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  z-index: 40;
+}

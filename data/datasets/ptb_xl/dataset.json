@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "ptb_xl",
+  "title": "PTB-XL",
+  "source_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+  "license": "Creative Commons Attribution 4.0 International",
+  "version": "1.0.3",
+  "patient_id_column": "patient_id",
+  "split": {
+    "field": "strat_fold"
+  },
+  "derived_from": null
+}

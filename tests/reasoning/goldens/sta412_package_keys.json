@@ -1,0 +1,29 @@
+{
+  "V9_key_fields": [
+    "signal_content",
+    "documents_hash",
+    "kb_hash",
+    "model_id",
+    "prompt_version",
+    "delineation_key",
+    "values_key",
+    "rules_key",
+    "labels_digest"
+  ],
+  "V10_key_fields": [
+    "signal_content",
+    "delineation_key",
+    "strategy",
+    "values_rendered",
+    "items_rendered",
+    "clinician_block",
+    "kb_hash",
+    "model_id",
+    "prompt_version",
+    "rules_key",
+    "labels_digest"
+  ],
+  "V9_tree_sha256": "bf938a89e78c63e1213cf020dff564c748835cb1eb3ba08323e497492119b3ee",
+  "V10_tree_sha256": "a687cfa770b596c1df0d4b40838d51706008654c25193f0e386060c7578c3b05",
+  "V2_tree_sha256": "cc43be28cd230b118b24b661635a5a82710f8e2ef44b2e03c9d1ac088832b421"
+}

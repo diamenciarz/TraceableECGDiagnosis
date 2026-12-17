@@ -1,0 +1,34 @@
+{
+  "query": "myocardial",
+  "source": "demo-e-06-cardiology-admission-clerking.txt",
+  "marks": [
+    {
+      "offset": 1106,
+      "text": "myocardial"
+    },
+    {
+      "offset": 1155,
+      "text": "myocardial"
+    },
+    {
+      "offset": 1188,
+      "text": "myocardial"
+    },
+    {
+      "offset": 1781,
+      "text": "Myocardial"
+    },
+    {
+      "offset": 2481,
+      "text": "myocardial"
+    },
+    {
+      "offset": 4461,
+      "text": "myocardial"
+    },
+    {
+      "offset": 4497,
+      "text": "myocardial"
+    }
+  ]
+}

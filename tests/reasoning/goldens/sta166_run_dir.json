@@ -1,0 +1,931 @@
+{
+  "workers": {
+    "signal_check:signal_check": {
+      "events": [
+        {
+          "kind": "started",
+          "wave": null,
+          "diagnosis": "signal_check:signal_check",
+          "agent_reason": "flags"
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "result",
+          "summary": "No suspicious features."
+        }
+      ],
+      "messages": [
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "Code flagged 6 input(s). Review only these. Fix a fiducial when the waveform shows the label is on the wrong sample; override a feature value when the signal path cannot recompute it; flag a beat as artifact when the delineation put a beat where there is no QRS. Then finish_signal_check.\n\n{\"analysable_beats\": [], \"features\": [], \"flags\": [{\"beats\": null, \"check\": \"delin.lead_status\", \"feature\": \"lead_status\", \"id\": \"delin.lead_status:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead.\"}, {\"beats\": null, \"check\": \"delin.no_qrs\", \"feature\": \"no_qrs_ranges\", \"id\": \"delin.no_qrs:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead.\"}, {\"beats\": null, \"check\": \"delin.rr\", \"feature\": \"RR\", \"id\": \"delin.rr:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.rr could not run: no sampling rate on the case. The agent looks instead.\"}, {\"beats\": \"0-2\", \"check\": \"range.qrs\", \"feature\": \"QRS\", \"id\": \"range.qrs:V1\", \"inputs\": {\"median\": 0.0, \"n_flagged\": 3}, \"kind\": \"range\", \"lead\": \"V1\", \"limit\": {\"high\": 200.0, \"low\": 40.0, \"source\": \"MEASUREMENT_SPECS[QRS] plaus_low/plaus_high (imported, not restated)\", \"status\": \"engineering\", \"unit\": \"ms\"}, \"message\": \"QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged)\", \"observed\": {\"beat\": 0, \"by_beat\": {\"0\": 0.0, \"1\": 0.0, \"2\": 0.0}, \"unit\": \"ms\", \"value\": 0.0}}, {\"beats\": \"0-2\", \"check\": \"range.qt\", \"feature\": \"QT\", \"id\": \"range.qt:V2\", \"inputs\": {\"median\": 0.0, \"n_flagged\": 3}, \"kind\": \"range\", \"lead\": \"V2\", \"limit\": {\"high\": 600.0, \"low\": 200.0, \"source\": \"MEASUREMENT_SPECS[QT] plaus_low/plaus_high (imported, not restated)\", \"status\": \"engineering\", \"unit\": \"ms\"}, \"message\": \"QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged)\", \"observed\": {\"beat\": 0, \"by_beat\": {\"0\": 0.0, \"1\": 0.0, \"2\": 0.0}, \"unit\": \"ms\", \"value\": 0.0}}, {\"beats\": null, \"check\": \"xlead.limb\", \"feature\": \"II-(I+III)\", \"id\": \"xlead.limb:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"xlead.limb could not run: no cleaned signal window for this run. The agent looks instead.\"}]}",
+            "type": "human",
+            "id": "reasoning-signal-check-flags"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Features look consistent across leads.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [
+              {
+                "name": "finish_signal_check",
+                "args": {
+                  "summary": "No suspicious features."
+                },
+                "id": "sc-finish",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": []
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "ToolMessage"
+          ],
+          "kwargs": {
+            "content": "{\"summary\": \"No suspicious features.\"}",
+            "type": "tool",
+            "name": "finish_signal_check",
+            "tool_call_id": "sc-finish",
+            "status": "success"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Signal check finished.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [],
+            "invalid_tool_calls": []
+          }
+        }
+      ],
+      "thread": [
+        {
+          "type": "human",
+          "name": "",
+          "content": "Code flagged 6 input(s). Review only these. Fix a fiducial when the waveform shows the label is on the wrong sample; override a feature value when the signal path cannot recompute it; flag a beat as artifact when the delineation put a beat where there is no QRS. Then finish_signal_check.\n\n{\"analysable_beats\": [], \"features\": [], \"flags\": [{\"beats\": null, \"check\": \"delin.lead_status\", \"feature\": \"lead_status\", \"id\": \"delin.lead_status:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead.\"}, {\"beats\": null, \"check\": \"delin.no_qrs\", \"feature\": \"no_qrs_ranges\", \"id\": \"delin.no_qrs:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead.\"}, {\"beats\": null, \"check\": \"delin.rr\", \"feature\": \"RR\", \"id\": \"delin.rr:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"delin.rr could not run: no sampling rate on the case. The agent looks instead.\"}, {\"beats\": \"0-2\", \"check\": \"range.qrs\", \"feature\": \"QRS\", \"id\": \"range.qrs:V1\", \"inputs\": {\"median\": 0.0, \"n_flagged\": 3}, \"kind\": \"range\", \"lead\": \"V1\", \"limit\": {\"high\": 200.0, \"low\": 40.0, \"source\": \"MEASUREMENT_SPECS[QRS] plaus_low/plaus_high (imported, not restated)\", \"status\": \"engineering\", \"unit\": \"ms\"}, \"message\": \"QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged)\", \"observed\": {\"beat\": 0, \"by_beat\": {\"0\": 0.0, \"1\": 0.0, \"2\": 0.0}, \"unit\": \"ms\", \"value\": 0.0}}, {\"beats\": \"0-2\", \"check\": \"range.qt\", \"feature\": \"QT\", \"id\": \"range.qt:V2\", \"inputs\": {\"median\": 0.0, \"n_flagged\": 3}, \"kind\": \"range\", \"lead\": \"V2\", \"limit\": {\"high\": 600.0, \"low\": 200.0, \"source\": \"MEASUREMENT_SPECS[QT] plaus_low/plaus_high (imported, not restated)\", \"status\": \"engineering\", \"unit\": \"ms\"}, \"message\": \"QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged)\", \"observed\": {\"beat\": 0, \"by_beat\": {\"0\": 0.0, \"1\": 0.0, \"2\": 0.0}, \"unit\": \"ms\", \"value\": 0.0}}, {\"beats\": null, \"check\": \"xlead.limb\", \"feature\": \"II-(I+III)\", \"id\": \"xlead.limb:unavailable\", \"kind\": \"check_unavailable\", \"lead\": null, \"message\": \"xlead.limb could not run: no cleaned signal window for this run. The agent looks instead.\"}]}"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Features look consistent across leads.",
+          "tool_calls": [
+            {
+              "name": "finish_signal_check",
+              "args": {
+                "summary": "No suspicious features."
+              },
+              "id": "sc-finish"
+            }
+          ]
+        },
+        {
+          "type": "tool",
+          "name": "finish_signal_check",
+          "content": "{\"summary\": \"No suspicious features.\"}"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Signal check finished."
+        }
+      ]
+    },
+    "tree:Long_QT": {
+      "events": [
+        {
+          "kind": "started",
+          "wave": 0,
+          "diagnosis": "Long_QT",
+          "math_tree": {
+            "Long_QT": {
+              "math_status": "unknown",
+              "active_ordinals": []
+            },
+            "long_qt_rule": {
+              "satisfied": false,
+              "outputs": {
+                "0": false,
+                "1": false,
+                "2": false
+              },
+              "recording_output": null
+            },
+            "qt_interval_lead_V2": {
+              "values": {
+                "0": 0.0,
+                "1": 0.0,
+                "2": 0.0
+              }
+            }
+          }
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "result",
+          "verdict": "undetermined",
+          "reasoning": "Long_QT stays open because age is missing.",
+          "concerns": [],
+          "report_snippet": "QT cannot be settled on this window.",
+          "beats": "all",
+          "overrides": [],
+          "qualifiers_applied": [
+            {
+              "kind": "qualifier",
+              "qualifier": "q_habitus",
+              "applies": true,
+              "outcome": "applies",
+              "reason": "Referral note names obesity.",
+              "by": "Long_QT",
+              "before": null,
+              "id": "e1"
+            }
+          ],
+          "qualifiers_undetermined": [],
+          "math_changed": [],
+          "refs": [],
+          "argument": "Long_QT stays open because age is missing."
+        }
+      ],
+      "messages": [
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+            "type": "human",
+            "id": "reasoning-worker-case"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "{\"rule\": \"long_qt_rule\", \"feature\": \"qt_interval\", \"threshold\": 480.0, \"op\": \">=\", \"unit\": \"ms\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"qt_interval >= 480\"}\n\nYour diagnosis is Long_QT.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:long_qt_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}], \"qualifiers\": [{\"id\": \"q_habitus\", \"text\": \"Body habitus changes voltage.\", \"targets\": [\"Long_QT\"], \"effect\": {\"kind\": \"interpret\", \"how\": \"treat low voltage as expected\"}, \"condition\": {\"type\": \"text\", \"text\": \"Context names obesity.\"}, \"applies\": true, \"outcome\": \"applies\", \"reason\": \"Referral note names obesity.\", \"source\": \"judged\"}], \"missing_patient\": [\"patient:age\"]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+            "type": "human",
+            "id": "reasoning-worker-own"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Return the open tree.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [
+              {
+                "name": "return_result",
+                "args": {
+                  "verdict": "undetermined",
+                  "reasoning": "Long_QT stays open because age is missing.",
+                  "concerns": [],
+                  "report_snippet": "QT cannot be settled on this window."
+                },
+                "id": "ret-Long_QT",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": []
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "ToolMessage"
+          ],
+          "kwargs": {
+            "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"Long_QT stays open because age is missing.\", \"concerns\": [], \"report_snippet\": \"QT cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [{\"kind\": \"qualifier\", \"qualifier\": \"q_habitus\", \"applies\": true, \"outcome\": \"applies\", \"reason\": \"Referral note names obesity.\", \"by\": \"Long_QT\", \"before\": null, \"id\": \"e1\"}], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"Long_QT stays open because age is missing.\"}",
+            "type": "tool",
+            "name": "return_result",
+            "tool_call_id": "ret-Long_QT",
+            "status": "success"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Returned.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [],
+            "invalid_tool_calls": []
+          }
+        }
+      ],
+      "thread": [
+        {
+          "type": "human",
+          "name": "",
+          "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+          "id": "reasoning-worker-case"
+        },
+        {
+          "type": "human",
+          "name": "",
+          "content": "{\"rule\": \"long_qt_rule\", \"feature\": \"qt_interval\", \"threshold\": 480.0, \"op\": \">=\", \"unit\": \"ms\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"qt_interval >= 480\"}\n\nYour diagnosis is Long_QT.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:long_qt_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}], \"qualifiers\": [{\"id\": \"q_habitus\", \"text\": \"Body habitus changes voltage.\", \"targets\": [\"Long_QT\"], \"effect\": {\"kind\": \"interpret\", \"how\": \"treat low voltage as expected\"}, \"condition\": {\"type\": \"text\", \"text\": \"Context names obesity.\"}, \"applies\": true, \"outcome\": \"applies\", \"reason\": \"Referral note names obesity.\", \"source\": \"judged\"}], \"missing_patient\": [\"patient:age\"]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+          "id": "reasoning-worker-own"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Return the open tree.",
+          "tool_calls": [
+            {
+              "name": "return_result",
+              "args": {
+                "verdict": "undetermined",
+                "reasoning": "Long_QT stays open because age is missing.",
+                "concerns": [],
+                "report_snippet": "QT cannot be settled on this window."
+              },
+              "id": "ret-Long_QT"
+            }
+          ]
+        },
+        {
+          "type": "tool",
+          "name": "return_result",
+          "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"Long_QT stays open because age is missing.\", \"concerns\": [], \"report_snippet\": \"QT cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [{\"kind\": \"qualifier\", \"qualifier\": \"q_habitus\", \"applies\": true, \"outcome\": \"applies\", \"reason\": \"Referral note names obesity.\", \"by\": \"Long_QT\", \"before\": null, \"id\": \"e1\"}], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"Long_QT stays open because age is missing.\"}"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Returned."
+        }
+      ]
+    },
+    "tree:Right_Bundle_Branch_Block": {
+      "events": [
+        {
+          "kind": "started",
+          "wave": 0,
+          "diagnosis": "Right_Bundle_Branch_Block",
+          "math_tree": {
+            "Right_Bundle_Branch_Block": {
+              "math_status": "unknown",
+              "active_ordinals": []
+            },
+            "qrs_duration_lead_V1": {
+              "values": {
+                "0": 0.0,
+                "1": 0.0,
+                "2": 0.0
+              }
+            },
+            "rbbb_rule": {
+              "satisfied": false,
+              "outputs": {
+                "0": false,
+                "1": false,
+                "2": false
+              },
+              "recording_output": null
+            }
+          }
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "result",
+          "verdict": "undetermined",
+          "reasoning": "Right bundle branch block stays open because the rule value is unknown.",
+          "concerns": [],
+          "report_snippet": "The conduction finding cannot be settled on this window.",
+          "beats": "all",
+          "overrides": [],
+          "qualifiers_applied": [],
+          "qualifiers_undetermined": [],
+          "math_changed": [],
+          "refs": [],
+          "argument": "Right bundle branch block stays open because the rule value is unknown."
+        }
+      ],
+      "messages": [
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+            "type": "human",
+            "id": "reasoning-worker-case"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "{\"rule\": \"rbbb_rule\", \"feature\": \"qrs_duration\", \"threshold\": 120.0, \"op\": \">=\", \"unit\": \"ms\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"qrs_duration >= 120\"}\n\nYour diagnosis is Right_Bundle_Branch_Block.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:rbbb_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+            "type": "human",
+            "id": "reasoning-worker-own"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Return the open tree.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [
+              {
+                "name": "return_result",
+                "args": {
+                  "verdict": "undetermined",
+                  "reasoning": "Right bundle branch block stays open because the rule value is unknown.",
+                  "concerns": [],
+                  "report_snippet": "The conduction finding cannot be settled on this window."
+                },
+                "id": "ret-Right_Bundle_Branch_Block",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": []
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "ToolMessage"
+          ],
+          "kwargs": {
+            "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"Right bundle branch block stays open because the rule value is unknown.\", \"concerns\": [], \"report_snippet\": \"The conduction finding cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"Right bundle branch block stays open because the rule value is unknown.\"}",
+            "type": "tool",
+            "name": "return_result",
+            "tool_call_id": "ret-Right_Bundle_Branch_Block",
+            "status": "success"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Returned.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [],
+            "invalid_tool_calls": []
+          }
+        }
+      ],
+      "thread": [
+        {
+          "type": "human",
+          "name": "",
+          "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+          "id": "reasoning-worker-case"
+        },
+        {
+          "type": "human",
+          "name": "",
+          "content": "{\"rule\": \"rbbb_rule\", \"feature\": \"qrs_duration\", \"threshold\": 120.0, \"op\": \">=\", \"unit\": \"ms\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"qrs_duration >= 120\"}\n\nYour diagnosis is Right_Bundle_Branch_Block.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:rbbb_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+          "id": "reasoning-worker-own"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Return the open tree.",
+          "tool_calls": [
+            {
+              "name": "return_result",
+              "args": {
+                "verdict": "undetermined",
+                "reasoning": "Right bundle branch block stays open because the rule value is unknown.",
+                "concerns": [],
+                "report_snippet": "The conduction finding cannot be settled on this window."
+              },
+              "id": "ret-Right_Bundle_Branch_Block"
+            }
+          ]
+        },
+        {
+          "type": "tool",
+          "name": "return_result",
+          "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"Right bundle branch block stays open because the rule value is unknown.\", \"concerns\": [], \"report_snippet\": \"The conduction finding cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"Right bundle branch block stays open because the rule value is unknown.\"}"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Returned."
+        }
+      ]
+    },
+    "tree:STEMI": {
+      "events": [
+        {
+          "kind": "started",
+          "wave": 0,
+          "diagnosis": "STEMI",
+          "math_tree": {
+            "STEMI": {
+              "math_status": "unknown",
+              "active_ordinals": []
+            },
+            "ST_deviation_J_point_lead_V3": {
+              "values": {
+                "0": 0.0,
+                "1": 0.0,
+                "2": 0.0
+              }
+            },
+            "stemi_rule": {
+              "satisfied": false,
+              "outputs": {
+                "0": false,
+                "1": false,
+                "2": false
+              },
+              "recording_output": null
+            }
+          }
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "turn",
+          "context_tokens": 120
+        },
+        {
+          "kind": "result",
+          "verdict": "undetermined",
+          "reasoning": "The ST-elevation diagnosis stays open because the rule value is unknown.",
+          "concerns": [],
+          "report_snippet": "The ST-elevation finding cannot be settled on this window.",
+          "beats": "all",
+          "overrides": [],
+          "qualifiers_applied": [],
+          "qualifiers_undetermined": [],
+          "math_changed": [],
+          "refs": [],
+          "argument": "The ST-elevation diagnosis stays open because the rule value is unknown."
+        }
+      ],
+      "messages": [
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+            "type": "human",
+            "id": "reasoning-worker-case"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "HumanMessage"
+          ],
+          "kwargs": {
+            "content": "{\"rule\": \"stemi_rule\", \"feature\": \"ST_deviation_J_point_lead_V3\", \"threshold\": 1.0, \"op\": \">=\", \"unit\": \"mm\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"ST_deviation_J_point_lead_V3 >= 1\"}\n\nYour diagnosis is STEMI.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:stemi_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+            "type": "human",
+            "id": "reasoning-worker-own"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Return the open tree.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [
+              {
+                "name": "return_result",
+                "args": {
+                  "verdict": "undetermined",
+                  "reasoning": "The ST-elevation diagnosis stays open because the rule value is unknown.",
+                  "concerns": [],
+                  "report_snippet": "The ST-elevation finding cannot be settled on this window."
+                },
+                "id": "ret-STEMI",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": []
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "ToolMessage"
+          ],
+          "kwargs": {
+            "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"The ST-elevation diagnosis stays open because the rule value is unknown.\", \"concerns\": [], \"report_snippet\": \"The ST-elevation finding cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"The ST-elevation diagnosis stays open because the rule value is unknown.\"}",
+            "type": "tool",
+            "name": "return_result",
+            "tool_call_id": "ret-STEMI",
+            "status": "success"
+          }
+        },
+        {
+          "lc": 1,
+          "type": "constructor",
+          "id": [
+            "langchain",
+            "schema",
+            "messages",
+            "AIMessage"
+          ],
+          "kwargs": {
+            "content": "Returned.",
+            "response_metadata": {
+              "token_usage": {
+                "prompt_tokens": 120,
+                "completion_tokens": 12,
+                "cost": 0
+              }
+            },
+            "type": "ai",
+            "tool_calls": [],
+            "invalid_tool_calls": []
+          }
+        }
+      ],
+      "thread": [
+        {
+          "type": "human",
+          "name": "",
+          "content": "Recording: case-<id>\nGraph: <graph>\nSlot: all\n\nCase facts:\nAnalysable beats in window: 0\n0 analysable beats in the window\nmissing patient fields: age\nSignal check: code flagged 6 input(s) (11 checks).\n- QRS lead V1 beat 0 is 0 ms, below the 40 ms limit (3 beats flagged) [limit 40 to 200 ms; median 0] — still open after the agent's rerun\n- QT lead V2 beat 0 is 0 ms, below the 200 ms limit (3 beats flagged) [limit 200 to 600 ms; median 0] — still open after the agent's rerun\n- xlead.limb could not run: no cleaned signal window for this run. The agent looks instead. — still open after the agent's rerun\n- delin.rr could not run: no sampling rate on the case. The agent looks instead. — still open after the agent's rerun\n- delin.lead_status could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\n- delin.no_qrs could not run: the delineation artifact named by case.selected_delineation.digest is not available. The agent looks instead. — still open after the agent's rerun\nSignal-check agent: No suspicious features.",
+          "id": "reasoning-worker-case"
+        },
+        {
+          "type": "human",
+          "name": "",
+          "content": "{\"rule\": \"stemi_rule\", \"feature\": \"ST_deviation_J_point_lead_V3\", \"threshold\": 1.0, \"op\": \">=\", \"unit\": \"mm\", \"n\": 3, \"spread\": 0.0, \"merge_length_beats\": 0, \"kind\": \"steady\", \"start\": 0, \"end\": 2, \"side\": \"below\", \"median\": 0.0, \"formula\": \"ST_deviation_J_point_lead_V3 >= 1\"}\n\nYour diagnosis is STEMI.\n\n{\"diagnoses\": [{\"math_status\": \"unknown\", \"scope\": \"active beats none (0/0 analysable)\", \"rules\": [{\"ref\": \"rule:stemi_rule@all\", \"scope\": \"beat\", \"status\": \"not evaluable\", \"output_runs\": \"beats 0-2 false\"}]}]}\n\nLinked diagnoses (math_status, fired rules, verdicts so far):\n[]",
+          "id": "reasoning-worker-own"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Return the open tree.",
+          "tool_calls": [
+            {
+              "name": "return_result",
+              "args": {
+                "verdict": "undetermined",
+                "reasoning": "The ST-elevation diagnosis stays open because the rule value is unknown.",
+                "concerns": [],
+                "report_snippet": "The ST-elevation finding cannot be settled on this window."
+              },
+              "id": "ret-STEMI"
+            }
+          ]
+        },
+        {
+          "type": "tool",
+          "name": "return_result",
+          "content": "{\"verdict\": \"undetermined\", \"reasoning\": \"The ST-elevation diagnosis stays open because the rule value is unknown.\", \"concerns\": [], \"report_snippet\": \"The ST-elevation finding cannot be settled on this window.\", \"beats\": \"all\", \"overrides\": [], \"qualifiers_applied\": [], \"qualifiers_undetermined\": [], \"math_changed\": [], \"refs\": [], \"argument\": \"The ST-elevation diagnosis stays open because the rule value is unknown.\"}"
+        },
+        {
+          "type": "ai",
+          "name": "",
+          "content": "Returned."
+        }
+      ]
+    }
+  },
+  "index": {
+    "workers": [
+      {
+        "id": "signal_check:signal_check",
+        "diagnosis": "signal_check:signal_check",
+        "wave": null,
+        "state": "finished",
+        "prompt_tokens": 240,
+        "completion_tokens": 24,
+        "cached_tokens": 0,
+        "usd": 0.0,
+        "cost_known": true,
+        "context_length": null,
+        "last_context_tokens": 120,
+        "usd_source": "provider"
+      },
+      {
+        "id": "tree:Long_QT",
+        "diagnosis": "Long_QT",
+        "wave": 0,
+        "state": "finished",
+        "prompt_tokens": 240,
+        "completion_tokens": 24,
+        "cached_tokens": 0,
+        "usd": 0.0,
+        "cost_known": true,
+        "context_length": null,
+        "last_context_tokens": 120,
+        "usd_source": "provider"
+      },
+      {
+        "id": "tree:Right_Bundle_Branch_Block",
+        "diagnosis": "Right_Bundle_Branch_Block",
+        "wave": 0,
+        "state": "finished",
+        "prompt_tokens": 240,
+        "completion_tokens": 24,
+        "cached_tokens": 0,
+        "usd": 0.0,
+        "cost_known": true,
+        "context_length": null,
+        "last_context_tokens": 120,
+        "usd_source": "provider"
+      },
+      {
+        "id": "tree:STEMI",
+        "diagnosis": "STEMI",
+        "wave": 0,
+        "state": "finished",
+        "prompt_tokens": 240,
+        "completion_tokens": 24,
+        "cached_tokens": 0,
+        "usd": 0.0,
+        "cost_known": true,
+        "context_length": null,
+        "last_context_tokens": 120,
+        "usd_source": "provider"
+      }
+    ],
+    "wait_edges": [],
+    "totals": {
+      "prompt_tokens": 960,
+      "completion_tokens": 96,
+      "cached_tokens": 0,
+      "usd": 0.0,
+      "cost_known": true
+    }
+  },
+  "ledger_rows": {
+    "Long_QT": {
+      "status": "open",
+      "decided_by": null
+    },
+    "Right_Bundle_Branch_Block": {
+      "status": "open",
+      "decided_by": null
+    },
+    "STEMI": {
+      "status": "open",
+      "decided_by": null
+    }
+  },
+  "qualifier_facts": {
+    "schema_version": 1,
+    "facts": {
+      "q_habitus": {
+        "qualifier": "q_habitus",
+        "outcome": "applies",
+        "applies": true,
+        "source": "judged",
+        "reads": [
+          "doc:referral_note"
+        ],
+        "passages": [],
+        "reason": "Referral note names obesity.",
+        "targets": [
+          "Long_QT"
+        ]
+      }
+    },
+    "status": {
+      "judges_total": 1,
+      "judges_failed": 0,
+      "judges_undetermined": 0
+    }
+  },
+  "cost": [
+    {
+      "agent_id": "qualifier_eval:q_habitus",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "signal_check:signal_check",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "signal_check:signal_check",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:Long_QT",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:Long_QT",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:Right_Bundle_Branch_Block",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:Right_Bundle_Branch_Block",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:STEMI",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    },
+    {
+      "agent_id": "tree:STEMI",
+      "role": null,
+      "model": "scripted-fake",
+      "prompt_tokens": 120,
+      "completion_tokens": 12
+    }
+  ]
+}

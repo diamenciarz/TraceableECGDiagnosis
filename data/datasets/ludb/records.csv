@@ -1,0 +1,9 @@
+record_id,fs,n_samples,age,sex,rhythm,axis,conduction,extrasystoles,hypertrophy,pacing,ischemia,nonspecific_repol,other,n_qrs_annotations_all_leads
+1,500,5000,51,F,Sinus bradycardia,left axis deviation,,,Left ventricular hypertrophy; Left ventricular overload,,,posterior wall,,
+7,500,5000,50,M,Sinus rhythm,horizontal,,"Atrial extrasystole: SA-nodal extrasystole; Atrial extrasystole, type: single PAC",Left atrial hypertrophy; Right atrial overload; Left ventricular hypertrophy,,STEMI: anterior wall; STEMI: lateral wall; STEMI: septal; STEMI: apical,,,
+10,500,5000,79,F,Sinus rhythm,left axis deviation,Complete right bundle branch block,,Left atrial hypertrophy,,Scar formation: inferior wall,,,
+33,500,5000,53,M,Sinus rhythm,normal,,,Left atrial hypertrophy; Left ventricular hypertrophy,,STEMI: anterior wall; STEMI: lateral wall; STEMI: septal; STEMI: apical,,,
+55,500,5000,54,F,Sinus rhythm,left axis deviation,Left anterior hemiblock,,Right atrial overload; Left ventricular hypertrophy,,STEMI: anterior wall; STEMI: lateral wall; STEMI: septal; posterior wall; Scar formation: anterior wall; Scar formation: septal,,,
+96,500,5000,60,F,Atrial fibrillation,normal,,,Left ventricular hypertrophy,,,inferior wall,,
+97,500,5000,58,M,Sinus rhythm,left axis deviation,Incomplete right bundle branch block; Left anterior hemiblock,,Left atrial hypertrophy,,,inferior wall,,
+99,500,5000,28,M,Sinus arrhythmia,right axis deviation,Incomplete right bundle branch block,,,,,anterior wall; septal,,144.0

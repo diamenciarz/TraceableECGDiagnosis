@@ -1,0 +1,16 @@
+{
+  "distribution": "openecg",
+  "package": "0.11.0",
+  "upstream": "vitaldb/openecg",
+  "tag": "v0.11.0",
+  "commit": "60ac8887ab0d640fbab6ef094d023b72a9f630c5",
+  "source": "vitaldb/openecg tag v0.11.0 commit 60ac8887ab0d640fbab6ef094d023b72a9f630c5",
+  "wheel_sha256": "a6476301fc4064c92fbfe38377463d7db1bf4b04e5fdc87b71bd3fb32f7b83b0",
+  "sdist_sha256": "4a3a8b8e755946192a2ea8796fb98f59c07c81fb11a801885e079c1adc41baa7",
+  "resource": "openecg/models/codec_v6_int8.onnx",
+  "model_sha256": "640d2d13fbf71065b38cd999177ec294fafd532d608662f705cfb8c485e951f8",
+  "model_bytes": 3778653,
+  "licence": "Apache-2.0",
+  "weights_licence": "not separately licensed; training data incl. ISP CC BY-ND 4.0 and SNUH lydus (terms unknown)",
+  "evidence": "STA-366 pin evidence 9 Nov 2026, Researcher, verified against the wheel bytes"
+}

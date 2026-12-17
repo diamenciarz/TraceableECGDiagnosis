@@ -1,0 +1,32 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "plugins": ["@stryker-mutator/vitest-runner"],
+  "mutate": [
+    "src/utils/citationGrammar.ts",
+    "src/utils/reportLinks.ts",
+    "src/utils/wikiIndex.ts",
+    "src/utils/caseSession.ts",
+    "src/utils/windowGeometry.ts",
+    "src/utils/motivationLinks.ts",
+    "src/components/wiki/wikiTabs.ts",
+    "src/components/wiki/wikiDockLayout.ts",
+    "src/components/wiki/wikiGraphTab.ts",
+    "src/components/wiki/wikiGraphTypeMap.ts",
+    "src/components/reasoning/reasoningReportParse.ts"
+  ],
+  "vitest": {
+    "configFile": "vitest.mutate.config.ts"
+  },
+  "reporters": ["clear-text", "json", "html"],
+  "jsonReporter": {
+    "fileName": "reports/mutation/stryker.json"
+  },
+  "htmlReporter": {
+    "fileName": "reports/mutation/index.html"
+  },
+  "concurrency": 2,
+  "timeoutMS": 60000,
+  "disableTypeChecks": true,
+  "ignoreStatic": true
+}

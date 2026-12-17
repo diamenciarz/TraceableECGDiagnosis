@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "demo",
+  "title": "Demo scenarios",
+  "source_url": null,
+  "license": null,
+  "version": null,
+  "patient_id_column": "patient_id",
+  "split": null,
+  "derived_from": [
+    "staff_iii"
+  ]
+}

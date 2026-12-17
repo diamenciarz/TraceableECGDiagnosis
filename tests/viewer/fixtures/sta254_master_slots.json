@@ -1,0 +1,161 @@
+{
+  "signal_id": "uploaded:ptb_xl/00400_hr",
+  "fs": 500,
+  "n_samples": 5000,
+  "source_kind": "uploaded",
+  "lead_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF"
+  ],
+  "strategy": "NeurokitDwt",
+  "window_start": 0,
+  "window_end": 1000,
+  "slot_indexes": [
+    0
+  ],
+  "union_start": 0,
+  "union_end": 5000,
+  "owned_r_peaks": [
+    460,
+    831,
+    1264,
+    1718,
+    2170,
+    2602,
+    3030,
+    3455,
+    3878,
+    4307,
+    4715
+  ],
+  "beats_for_slot_peaks": [
+    {
+      "ordinal": 0,
+      "r_peak_sample": 460,
+      "time_s": 0.92,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 1,
+      "r_peak_sample": 831,
+      "time_s": 1.662,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 2,
+      "r_peak_sample": 1264,
+      "time_s": 2.528,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 3,
+      "r_peak_sample": 1718,
+      "time_s": 3.436,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 4,
+      "r_peak_sample": 2170,
+      "time_s": 4.34,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 5,
+      "r_peak_sample": 2602,
+      "time_s": 5.204,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 6,
+      "r_peak_sample": 3030,
+      "time_s": 6.06,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 7,
+      "r_peak_sample": 3455,
+      "time_s": 6.91,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 8,
+      "r_peak_sample": 3878,
+      "time_s": 7.756,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 9,
+      "r_peak_sample": 4307,
+      "time_s": 8.614,
+      "slot_index": 0
+    },
+    {
+      "ordinal": 10,
+      "r_peak_sample": 4715,
+      "time_s": 9.43,
+      "slot_index": 0
+    }
+  ],
+  "window_delineation_status": "ok",
+  "slice_checksum": {
+    "V1": [
+      0.055,
+      0.055,
+      0.055,
+      0.055,
+      0.055,
+      0.055,
+      0.055,
+      0.056
+    ],
+    "V2": [
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.121
+    ],
+    "V3": [
+      0.085,
+      0.085,
+      0.085,
+      0.085,
+      0.086,
+      0.085,
+      0.074,
+      0.093
+    ]
+  },
+  "beat_r_peaks_in_union": [
+    460,
+    831,
+    1264,
+    1718,
+    2170,
+    2602,
+    3030,
+    3455,
+    3878,
+    4307,
+    4715
+  ],
+  "covered_ranges": [
+    [
+      0,
+      5000
+    ]
+  ]
+}

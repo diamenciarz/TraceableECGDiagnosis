@@ -1,0 +1,70 @@
+.graph-label-size {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: min(120px, calc(100vw - 32px));
+  pointer-events: auto;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
+  padding: 8px 10px 10px;
+  border-radius: 12px;
+  background: rgba(13, 20, 24, 0.92);
+  color: #d7e7f6;
+  cursor: default;
+}
+
+.graph-label-size-title {
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.graph-label-size input[type="range"] {
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.legend-panel {
+  width: min(120px, calc(100vw - 32px));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
+  padding: 10px;
+  border-radius: 12px;
+  pointer-events: none;
+  background: rgba(13, 20, 24, 0.92);
+}
+
+.legend-panel h3 {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+}
+
+.legend-panel .legend-item {
+  margin-bottom: 3px;
+  font-size: 0.85rem;
+}
+
+.legend-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.edge-swatch {
+  width: 42px;
+  letter-spacing: 1px;
+}
+
+.legend-note {
+  color: #ced8bd;
+  margin-bottom: 0;
+}

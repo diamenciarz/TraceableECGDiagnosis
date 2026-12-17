@@ -1,0 +1,431 @@
+{
+ "dwt_complete": {
+  "beat_count": 1,
+  "beat_policy": "qrs-anchor-1",
+  "beats": [
+   {
+    "anchor": 10,
+    "baseline_fallback": "",
+    "beat_id": 0,
+    "end": 20,
+    "leads": {
+     "II": {
+      "R_peaks": 10
+     }
+    },
+    "missing": {
+     "I": [
+      "R_peaks"
+     ],
+     "II": [],
+     "III": [
+      "R_peaks"
+     ],
+     "V1": [
+      "R_peaks"
+     ],
+     "V2": [
+      "R_peaks"
+     ],
+     "V3": [
+      "R_peaks"
+     ],
+     "V4": [
+      "R_peaks"
+     ],
+     "V5": [
+      "R_peaks"
+     ],
+     "V6": [
+      "R_peaks"
+     ],
+     "aVF": [
+      "R_peaks"
+     ],
+     "aVL": [
+      "R_peaks"
+     ],
+     "aVR": [
+      "R_peaks"
+     ]
+    },
+    "start": 0
+   }
+  ],
+  "coverage": [
+   [
+    0,
+    500
+   ]
+  ],
+  "delineation_status": "",
+  "fs": 500,
+  "lead_order": [
+   "I",
+   "II",
+   "III",
+   "aVR",
+   "aVL",
+   "aVF",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V5",
+   "V6"
+  ],
+  "lead_status": {
+   "I": "delineated",
+   "II": "delineated",
+   "III": "delineated",
+   "V1": "delineated",
+   "V2": "delineated",
+   "V3": "delineated",
+   "V4": "delineated",
+   "V5": "delineated",
+   "V6": "delineated",
+   "aVF": "delineated",
+   "aVL": "delineated",
+   "aVR": "delineated"
+  },
+  "no_qrs_ranges": [],
+  "produced_fiducials": [
+   "R_peaks"
+  ],
+  "signal_id": "dataset:synth/beat",
+  "status": "complete",
+  "strategy": "NeurokitDwt",
+  "usage": {
+   "calls": 0,
+   "usd": 0.0,
+   "usd_known": true
+  },
+  "used_strategy": "NeurokitDwt",
+  "waveform_digest": "sh1:2129db8ef7616d33bde94fb30847c772dc932119688d370994b3ab2b5539e04e"
+ },
+ "dwt_no_qrs": {
+  "beat_count": 0,
+  "beat_policy": "qrs-anchor-1",
+  "beats": [],
+  "coverage": [
+   [
+    0,
+    500
+   ]
+  ],
+  "delineation_status": "no_qrs",
+  "fs": 500,
+  "lead_order": [
+   "I",
+   "II",
+   "III",
+   "aVR",
+   "aVL",
+   "aVF",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V5",
+   "V6"
+  ],
+  "lead_status": {
+   "I": "delineated",
+   "II": "delineated",
+   "III": "delineated",
+   "V1": "delineated",
+   "V2": "delineated",
+   "V3": "delineated",
+   "V4": "delineated",
+   "V5": "delineated",
+   "V6": "delineated",
+   "aVF": "delineated",
+   "aVL": "delineated",
+   "aVR": "delineated"
+  },
+  "no_qrs_ranges": [
+   [
+    0,
+    500
+   ]
+  ],
+  "produced_fiducials": [
+   "R_peaks"
+  ],
+  "signal_id": "dataset:synth/noqrs",
+  "status": "not_evaluable",
+  "strategy": "NeurokitDwt",
+  "usage": {
+   "calls": 0,
+   "usd": 0.0,
+   "usd_known": true
+  },
+  "used_strategy": "NeurokitDwt",
+  "waveform_digest": "sh1:8aca72bdb8ec934849e0c021265d1c41befccb241229ef6bd5c24d9e6f73141a"
+ },
+ "dwt_uncovered_span": {
+  "coverage": [],
+  "fs": 500,
+  "incomplete": true,
+  "lead_order": [
+   "I",
+   "II",
+   "III",
+   "aVR",
+   "aVL",
+   "aVF",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V5",
+   "V6"
+  ],
+  "reason": "delineator left a non-flat span uncovered",
+  "status": "incomplete",
+  "strategy": "NeurokitDwt",
+  "usage": {
+   "calls": 0,
+   "usd": 0.0,
+   "usd_known": true
+  },
+  "waveform_digest": "sh1:2129db8ef7616d33bde94fb30847c772dc932119688d370994b3ab2b5539e04e"
+ },
+ "gt_complete": {
+  "beat_count": 1,
+  "beat_policy": "qrs-anchor-1",
+  "beats": [
+   {
+    "anchor": 80,
+    "baseline_fallback": "",
+    "beat_id": 0,
+    "end": 799,
+    "leads": {
+     "II": {
+      "Q_peaks": 70,
+      "R_offsets": 90,
+      "R_onsets": 70,
+      "R_peaks": 80,
+      "S_peaks": 90,
+      "T_offsets": 160,
+      "T_onsets": 120,
+      "T_peaks": 140
+     },
+     "V1": {
+      "Q_peaks": 70,
+      "R_offsets": 90,
+      "R_onsets": 70,
+      "R_peaks": 80,
+      "S_peaks": 90,
+      "T_offsets": 160,
+      "T_onsets": 120,
+      "T_peaks": 140
+     }
+    },
+    "missing": {
+     "I": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "II": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets"
+     ],
+     "III": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "V1": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets"
+     ],
+     "V2": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "V3": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "V4": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "V5": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "V6": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "aVF": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "aVL": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ],
+     "aVR": [
+      "P_onsets",
+      "P_peaks",
+      "P_offsets",
+      "R_onsets",
+      "R_peaks",
+      "R_offsets",
+      "T_onsets",
+      "T_peaks",
+      "T_offsets",
+      "Q_peaks",
+      "S_peaks"
+     ]
+    },
+    "start": 0
+   }
+  ],
+  "coverage": [
+   [
+    0,
+    800
+   ]
+  ],
+  "delineation_status": "",
+  "fs": 500,
+  "lead_order": [
+   "I",
+   "II",
+   "III",
+   "aVR",
+   "aVL",
+   "aVF",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V5",
+   "V6"
+  ],
+  "lead_status": {
+   "I": "delineated",
+   "II": "delineated",
+   "III": "delineated",
+   "V1": "delineated",
+   "V2": "delineated",
+   "V3": "delineated",
+   "V4": "delineated",
+   "V5": "delineated",
+   "V6": "delineated",
+   "aVF": "delineated",
+   "aVL": "delineated",
+   "aVR": "delineated"
+  },
+  "no_qrs_ranges": [],
+  "produced_fiducials": [
+   "P_onsets",
+   "P_peaks",
+   "P_offsets",
+   "R_onsets",
+   "R_peaks",
+   "R_offsets",
+   "T_onsets",
+   "T_peaks",
+   "T_offsets",
+   "Q_peaks",
+   "S_peaks"
+  ],
+  "signal_id": "dataset:ludb/96",
+  "status": "complete",
+  "strategy": "GroundTruthLudb",
+  "usage": {
+   "calls": 0,
+   "usd": 0.0,
+   "usd_known": true
+  },
+  "used_strategy": "GroundTruthLudb",
+  "waveform_digest": "sh1:7ce859d6fd4f819d911d939a5a843deccb4f5e3bfa30193a95f775e38b77631b"
+ }
+}

@@ -1,0 +1,148 @@
+{
+  "allowed_schemes": [
+    "beat",
+    "category",
+    "ecg",
+    "feature",
+    "node",
+    "patient",
+    "note",
+    "quote",
+    "rule",
+    "source"
+  ],
+  "empty_beats": "all",
+  "signal_schemes": ["beat", "ecg"],
+  "identity_ref_schemes": ["doc", "node", "note", "patient", "quote"],
+  "scheme_to_wiki_type": {
+    "category": "category",
+    "feature": "feature",
+    "node": "diagnosis",
+    "patient": "patient",
+    "quote": "document",
+    "rule": "rule",
+    "source": "source"
+  },
+  "wiki_type_to_scheme": {
+    "beat": "beat",
+    "category": "category",
+    "diagnosis": "node",
+    "document": "quote",
+    "feature": "feature",
+    "patient": "patient",
+    "rule": "rule",
+    "source": "source"
+  },
+  "cases": [
+    {
+      "name": "diagnosis node, omitted beats mean all",
+      "href": "node:STEMI",
+      "parsed": { "scheme": "node", "id": "STEMI", "beats": "all", "leads": [] },
+      "formatted": "node:STEMI",
+      "wiki": { "type": "diagnosis", "id": "STEMI" }
+    },
+    {
+      "name": "diagnosis node with evidence block",
+      "href": "node:STEMI?block=STEMI",
+      "parsed": { "scheme": "node", "id": "STEMI", "beats": "all", "leads": [] },
+      "formatted": "node:STEMI?block=STEMI",
+      "wiki": { "type": "diagnosis", "id": "STEMI" }
+    },
+    {
+      "name": "rule with a closed beat range",
+      "href": "rule:wide_qrs?beats=2-4",
+      "parsed": { "scheme": "rule", "id": "wide_qrs", "beats": [2, 3, 4], "leads": [] },
+      "formatted": "rule:wide_qrs?beats=2-4",
+      "wiki": { "type": "rule", "id": "wide_qrs" }
+    },
+    {
+      "name": "feature query the agent writes",
+      "href": "feature:ST_deviation_J_point_lead_V3?beats=2-8",
+      "parsed": {
+        "scheme": "feature",
+        "id": "ST_deviation_J_point_lead_V3",
+        "beats": [2, 3, 4, 5, 6, 7, 8],
+        "leads": []
+      },
+      "formatted": "feature:ST_deviation_J_point_lead_V3?beats=2-8",
+      "wiki": { "type": "feature", "id": "ST_deviation_J_point_lead_V3" }
+    },
+    {
+      "name": "feature with a gapped beat list",
+      "href": "feature:qrs_duration?beats=0,2-4",
+      "parsed": { "scheme": "feature", "id": "qrs_duration", "beats": [0, 2, 3, 4], "leads": [] },
+      "formatted": "feature:qrs_duration?beats=0,2-4",
+      "wiki": { "type": "feature", "id": "qrs_duration" }
+    },
+    {
+      "name": "reversed range compact to low-high",
+      "href": "feature:qrs_duration?beats=8-2",
+      "parsed": { "scheme": "feature", "id": "qrs_duration", "beats": [2, 3, 4, 5, 6, 7, 8], "leads": [] },
+      "formatted": "feature:qrs_duration?beats=2-8",
+      "wiki": { "type": "feature", "id": "qrs_duration" }
+    },
+    {
+      "name": "explicit beats=all formats as omitted beats",
+      "href": "feature:qrs_duration?beats=all",
+      "parsed": { "scheme": "feature", "id": "qrs_duration", "beats": "all", "leads": [] },
+      "formatted": "feature:qrs_duration",
+      "wiki": { "type": "feature", "id": "qrs_duration" }
+    },
+    {
+      "name": "ecg query-only href opens signal, not wiki",
+      "href": "ecg:lead=V3&beats=2-8",
+      "parsed": { "scheme": "ecg", "id": "", "beats": [2, 3, 4, 5, 6, 7, 8], "leads": ["V3"] },
+      "formatted": "ecg:lead=V3&beats=2-8",
+      "wiki": null
+    },
+    {
+      "name": "ecg beats without lead",
+      "href": "ecg:beats=0,2",
+      "parsed": { "scheme": "ecg", "id": "", "beats": [0, 2], "leads": [] },
+      "formatted": "ecg:beats=0,2",
+      "wiki": null
+    },
+    {
+      "name": "quote citation opens the document page",
+      "href": "quote:referral_note",
+      "parsed": { "scheme": "quote", "id": "referral_note", "beats": "all", "leads": [] },
+      "formatted": "quote:referral_note",
+      "wiki": { "type": "document", "id": "referral_note" }
+    },
+    {
+      "name": "context note",
+      "href": "note:note_abc",
+      "parsed": { "scheme": "note", "id": "note_abc", "beats": "all", "leads": [] },
+      "formatted": "note:note_abc",
+      "wiki": null
+    },
+    {
+      "name": "patient field",
+      "href": "patient:age",
+      "parsed": { "scheme": "patient", "id": "age", "beats": "all", "leads": [] },
+      "formatted": "patient:age",
+      "wiki": { "type": "patient", "id": "age" }
+    },
+    {
+      "name": "source citation",
+      "href": "source:Book/V2/8",
+      "parsed": { "scheme": "source", "id": "Book/V2/8", "beats": "all", "leads": [] },
+      "formatted": "source:Book/V2/8",
+      "wiki": { "type": "source", "id": "Book/V2/8" }
+    },
+    {
+      "name": "wiki category parent tab",
+      "href": "category:feature",
+      "parsed": { "scheme": "category", "id": "feature", "beats": "all", "leads": [] },
+      "formatted": "category:feature",
+      "wiki": { "type": "category", "id": "feature" }
+    },
+    {
+      "name": "beat ordinal opens signal",
+      "href": "beat:2",
+      "parsed": { "scheme": "beat", "id": "2", "beats": "all", "leads": [] },
+      "formatted": "beat:2",
+      "wiki": null
+    }
+  ]
+}

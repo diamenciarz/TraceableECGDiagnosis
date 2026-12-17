@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "ludb",
+  "title": "LUDB",
+  "source_url": "https://physionet.org/content/ludb/1.0.1/",
+  "license": "Open Data Commons Attribution License v1.0",
+  "version": "1.0.1",
+  "patient_id_column": null,
+  "split": null,
+  "derived_from": null
+}

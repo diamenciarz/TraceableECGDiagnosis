@@ -1,0 +1,84 @@
+agent_name: V8
+agent_description: |
+  One lead reads one recording's evidence and writes a diagnostic ECG report.
+  Code pre-closes uncontested diagnoses. The model works the open rows,
+  decides present / absent / undetermined with evidence, and writes Findings
+  and Conclusion. Findings prefer a standard statement when one clearly
+  describes the finding.
+
+# Shared worker pool (STA-316). start_width is the current V6 value (4):
+# provider/machine rate-limit width, not a tuned quality parameter.
+# max_width is the thread / file-handle safety ceiling; also a
+# provider/machine limit, not a quality parameter.
+worker_pool:
+  start_width: 4
+  max_width: 16
+
+# Honor Diagnosis Reasoning "Stop End of Turn" at the next turn boundary.
+# Old "checkpoint" stop files are the same cooperative stop.
+checkpoint_stop_at_turn: true
+
+# Honor the Diagnosis Reasoning Max context slider.
+honor_operator_context_cap: true
+
+# Shared worker error policy (STA-314): retry 429s; ModelUnreachable always aborts.
+worker_error_policy: true
+
+# Per-worker wall-clock limit (STA-370). When this elapses the worker is
+# cancelled, marked timed_out, and counts as done. This is a safety bound
+# so a hung or dead worker cannot leave the lead polling forever; it is
+# not a quality parameter. The clock restarts when a worker is started again
+# or resumed.
+worker_wall_clock_timeout_s: 300
+
+# Hide dataset/record names from the model. The UI still has the real signal id.
+neutral_case_id: true
+
+prefix_skills:
+  - case_inputs
+  - workers
+  - ecg_report
+
+on_demand_skills:
+  - default_review
+  - comparison
+  - figures
+
+preclose:
+  min_beats: 3
+  margin_fraction: 0.10
+  margin_by_feature: {}
+
+# Seriousness and category come from whatever the KB node stores.
+# Field names live here so a later KB can rename them without a code change.
+# A missing field is omitted; nothing is guessed from the node id.
+kb_attributes:
+  seriousness_fields:
+    - severity
+    - urgency
+  category_fields:
+    - category
+    - group
+    - family
+
+# PTB-XL SCP-ECG statements (CC BY 4.0). Path is relative to this package.
+standard_statements:
+  path: data/standard_statements.json
+
+# Safety ceiling so the lead cannot spawn unbounded context-tab workers.
+# Not a quality parameter.
+context_tab_requests:
+  max: 2
+
+# Embed error examples use placeholders, not diagnosis names.
+generic_embed_examples: true
+
+context_editing:
+  clear_high_tokens: 220000
+  clear_low_tokens: 120000
+  keep_pairs: 3
+  exclude_tools: []
+  # Provider's published cache read multiplier for the 5-minute TTL in use.
+  cache_read_ratio: 0.1
+  # Provider's published cache write multiplier for the 5-minute TTL in use.
+  cache_write_ratio: 1.25

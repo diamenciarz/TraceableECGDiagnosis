@@ -1,0 +1,68 @@
+{
+  "dataset": "staff_iii",
+  "record_id": "077c-t243-sig",
+  "fs": 1000,
+  "n_samples": 10000,
+  "channels": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "subject": {
+    "id": "77"
+  },
+  "diagnoses": [
+    {
+      "id": "balloon_occlusion_rca",
+      "label": "myocardial ischaemia during balloon occlusion: RCA",
+      "group": "balloon occlusion"
+    }
+  ],
+  "delineation": {},
+  "ground_truth": {
+    "regions": [
+      {
+        "id": "bi2-inflation",
+        "label": "balloon inflation",
+        "start_sample": 0,
+        "end_sample": 10000,
+        "leads": null,
+        "group": "procedure"
+      }
+    ],
+    "territories": [
+      {
+        "id": "bi2-rca",
+        "artery": "RCA",
+        "leads": [
+          "II",
+          "III",
+          "aVF"
+        ],
+        "start_sample": 0,
+        "end_sample": 10000,
+        "label": "prox RCA"
+      }
+    ],
+    "patient_id": 77,
+    "phase": "inflation",
+    "duration_s": 10.0,
+    "location_flag": "no",
+    "demo_difficulty": "intermediate",
+    "crop": {
+      "source_record": "077c",
+      "start_sample": 243000,
+      "end_sample": 253000,
+      "source_n_samples": 430330
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "NeurokitDwt/pinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "id1:abcdef0123456789",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "package_version": "1.2.3",
+   "strategy": "NeurokitDwt",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:b44277df6cdec58e1bfc6ce4486b7da73db454b41fb1ab881ff3173618036907",
+  "master_key": "ck2:5712f2aea4fdf3dde197b8e59e949aff221a864ec20b4361e5e37f54fccc77da"
+ },
+ "NeurokitDwt/unpinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "",
+   "package_version": "1.2.3",
+   "strategy": "NeurokitDwt",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:e77b2c240399ed44e04b14aa454670a40b17b298b9c95ffb2d5b8c7eee63faef",
+  "master_key": "ck2:e77b2c240399ed44e04b14aa454670a40b17b298b9c95ffb2d5b8c7eee63faef"
+ },
+ "NeurokitProminence/pinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "id1:abcdef0123456789",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "package_version": "1.2.3",
+   "strategy": "NeurokitProminence",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:b3a3d69c2fc41c1c3ab79b013eb0a23a2211d7e16a1a76b26fca0efbf79daec2",
+  "master_key": "ck2:f0eccbf63d11e5c47ac0be2f379cd3996a3d5d50d389d85b159125519b644bee"
+ },
+ "NeurokitProminence/unpinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "",
+   "package_version": "1.2.3",
+   "strategy": "NeurokitProminence",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:8ec5b18822612354b9f80599799c4290beb42f91d0d6566b370fc8b8635e65fd",
+  "master_key": "ck2:8ec5b18822612354b9f80599799c4290beb42f91d0d6566b370fc8b8635e65fd"
+ },
+ "OpenEcg/pinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "id1:abcdef0123456789",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "package_version": "1.2.3",
+   "strategy": "OpenEcg",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:5f9699a73c64c747c037b7940a63d17fe1164a3bb5aa0ba058bce3758e79eb96",
+  "master_key": "ck2:0504b3cf1635119c6b41e2c5a87765a6c822f9243d457e3412ff319894ce44eb"
+ },
+ "OpenEcg/unpinned": {
+  "inputs": {
+   "adapter_revision": "r7",
+   "fs": 500,
+   "identity_digest": "",
+   "lead_order": [
+    "I",
+    "II",
+    "V1"
+   ],
+   "model_checksum": "",
+   "package_version": "1.2.3",
+   "strategy": "OpenEcg",
+   "units": "mV",
+   "waveform_digest": "sh1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "window_policy": "native"
+  },
+  "key": "ck2:96e0b34a4d58a51d939e15950a9922bef67e96cd5acbaaa99edfb01e01c04c81",
+  "master_key": "ck2:96e0b34a4d58a51d939e15950a9922bef67e96cd5acbaaa99edfb01e01c04c81"
+ }
+}

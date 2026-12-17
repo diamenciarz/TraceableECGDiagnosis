@@ -1,0 +1,36 @@
+agent_name: V5
+agent_description: |
+  One lead plans the graph, dispatches short-lived section workers, and
+  integrates their findings. Workers get the dispatched section in the first
+  message, call submit_finding per finding, and finalize. The lead does not
+  read section text. ECG formulas combine ECG nodes. Patient formulas combine
+  Patient nodes. Rules mix those parents. Diagnosis titles use book-title
+  capitals.
+
+checkpointing_instructions: |
+  Checkpoint after a coherent set of diagnoses (dx_<label>). You decide when
+  that set is coherent. Also before a risky merge. Final label: final, after audit.
+
+audit_instructions: |
+  validate_graph is hygiene. Before save_graph, read_skill("audit_quality")
+  and apply that checklist. Inspect, fix with the same write tools, then save.
+
+max_parallel_workers: 4
+max_ask_sections: 10
+
+prefix_skills:
+  - application
+  - node_types
+  - qualifiers
+
+on_demand_skills:
+  - default_build
+  - audit_quality
+  - revise_graph
+  - ecg_scripts
+
+context_editing:
+  clear_high_tokens: 220000
+  clear_low_tokens: 120000
+  keep_pairs: 3
+  exclude_tools: []

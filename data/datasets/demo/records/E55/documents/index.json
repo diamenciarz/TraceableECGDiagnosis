@@ -1,0 +1,26 @@
+[
+  {
+    "file": "demo-e-01-gp-referral-letter.txt",
+    "name": "GP referral letter"
+  },
+  {
+    "file": "demo-e-02-ed-triage-note.txt",
+    "name": "ED triage note"
+  },
+  {
+    "file": "demo-e-03-nursing-note-collateral-history-a.txt",
+    "name": "Nursing note: collateral history (1)"
+  },
+  {
+    "file": "demo-e-04-nursing-note-collateral-history-b.txt",
+    "name": "Nursing note: collateral history (2)"
+  },
+  {
+    "file": "demo-e-05-medication-reconciliation.txt",
+    "name": "Medication reconciliation"
+  },
+  {
+    "file": "demo-e-06-cardiology-admission-clerking.txt",
+    "name": "Cardiology admission note"
+  }
+]

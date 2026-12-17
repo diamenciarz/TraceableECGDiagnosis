@@ -1,0 +1,79 @@
+CARDIOLOGY ADMISSION NOTE
+
+City General Hospital, Department of Cardiology
+Date: 2 November 2026, 13:00 (written after handover to the cath lab team)
+Patient: Halina Malinowska, date of birth 12/03/1972 (54 years), female
+Referred by: Emergency Department
+Author: Cardiology registrar on call
+
+1. Presenting complaint
+Central chest pain since about 08:30 today.
+
+2. History of presenting complaint
+She was walking the dog at about 08:30 when she developed heavy, pressing central chest pain going into the left arm, with sweating and nausea. It did not ease with rest. Her GP gave aspirin 300 mg and called an ambulance. The ambulance crew gave one spray of GTN with little effect. On arrival in the ED at 11:40 the pain was 6/10. After intravenous morphine 2.5 mg it is now 2/10, but it has not gone completely.
+
+She says the pain feels "the same as the heart attack in Spain, only a bit less". She had no fever, cough or recent illness. The pain does not change with breathing, position or pressing on the chest. She has had no breathlessness at rest, palpitations, blackouts or leg swelling.
+
+3. Recent myocardial infarction abroad
+She has had a prior myocardial infarction. She had a myocardial infarction while on holiday in Malaga, Spain, treated with a coronary stent there. She cannot remember the exact date and says it was "a few weeks ago". We have no discharge letter, stent card or angiography report. Collateral history about the date was taken by nursing staff from her husband (30 September 2026) and from her son (9 October 2026); see the two nursing notes. These dates fall either side of 28 days. The date of the index infarction is therefore not confirmed. A request for records has been sent to the hospital in Malaga. No reply yet.
+
+4. Past medical history
+- Myocardial infarction treated with PCI and stent in Spain (see above)
+- Type 2 diabetes, on metformin
+- Hypertension
+- Hypercholesterolaemia
+- No previous coronary artery bypass surgery or other cardiac surgery
+- No known kidney disease
+- No previous stroke or bleeding disorder
+
+5. Medicines
+See the pharmacist's medication reconciliation of today. Important: she stopped ticagrelor herself five days ago because of nosebleeds and bleeding gums. She has continued aspirin.
+
+6. Social and family history
+Works as a school administrator. Lives with her husband. Independent in all activities. Ex-smoker of about 20 pack-years, stopped in 2015. Drinks about 6 units of alcohol a week. Her father had a myocardial infarction at 62.
+
+7. Examination
+Comfortable at rest, mildly clammy. Heart sounds normal, no murmur or rub. Chest clear. JVP not raised. No peripheral oedema. Radial and femoral pulses present and equal. No bruising or active bleeding. Nasal mucosa: small crusted area on the left, not bleeding.
+Observations on arrival (ED triage, 11:40): blood pressure 148/86 mmHg, pulse 62 per minute and regular, respiratory rate 18 per minute, SpO2 97% on room air, temperature 36.8 °C.
+
+8. Investigations
+12-lead ECG at 11:44, reviewed by me at 11:55: sinus rhythm 62/min. ST elevation of about 1 mm in V1 and V2 (anteroseptal), with ST depression in II, III, aVF, V5 and V6. Poor R-wave progression in V1 to V3. Leftward axis, about -30 degrees. Voltage criteria for left ventricular hypertrophy. Full tracing attached for formal reporting. No previous ECG available for comparison.
+
+High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):
+- 11:50: 58 ng/L
+- 12:50 (on arrival in the cath lab, before the procedure): 131 ng/L
+The troponin is rising, not stable or falling: a rise of 73 ng/L (about 126%, well above 20%) between the two samples.
+
+Other bloods (11:50):
+- Haemoglobin 141 g/L, white cells 9.8 x10^9/L, platelets 236 x10^9/L
+- Sodium 139 mmol/L, potassium 4.3 mmol/L
+- Creatinine 88 umol/L, eGFR above 60 mL/min/1.73m2
+- Glucose 9.2 mmol/L
+- CRP 6 mg/L
+- TSH normal
+
+Chest X-ray: heart size normal, lungs clear, no widened mediastinum.
+
+Cardiac monitoring since 11:45: sinus rhythm throughout. No ventricular tachycardia, no runs of ventricular ectopics, no atrial fibrillation or other atrial tachyarrhythmia.
+
+Bedside echocardiogram: limited views only. Formal echocardiogram requested.
+
+9. Assessment
+Anteroseptal STEMI (LAD territory). Ongoing ischaemic-type chest pain, ST elevation in V1 and V2 with reciprocal ST depression, and a high-sensitivity troponin above the 99th-percentile limit that is rising. This is an acute myocardial infarction after a prior myocardial infarction, in a woman with a recent stent in Spain, five days after she stopped ticagrelor. Suspected stent thrombosis.
+
+There is no anaemia, low blood pressure, low oxygen level or fast heart rhythm to suggest a supply-demand mismatch. Pericarditis is unlikely: the pain is not positional or pleuritic and there is no rub.
+
+Management does not depend on it, but whether this is within 28 days of the first infarction cannot be decided until the date of the infarction in Spain is confirmed.
+
+10. Plan
+- EMERGENCY: primary PCI pathway. Cath lab activated at 11:58, interventional cardiologist on site. Patient transferred to the cath lab at 12:45.
+- Ticagrelor 180 mg loading dose given at 12:05. Aspirin 75 mg continued.
+- Unfractionated heparin intravenously, weight-based bolus, given in the cath lab.
+- Procedure findings to follow in the separate procedure note.
+- Continuous cardiac monitoring. Repeat troponin and ECG after the procedure.
+- Formal echocardiogram.
+- Obtain records from Malaga (discharge letter, angiography report, stent details).
+- Advise ENT review if nosebleeds recur after ticagrelor is restarted.
+- Continue bisoprolol, ramipril and atorvastatin 80 mg. Hold metformin around contrast.
+
+Cardiology registrar on call

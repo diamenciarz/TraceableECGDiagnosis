@@ -1,0 +1,24 @@
+{
+  "graph": "data/graph_building/runs/run_20261011_211839_222-nodes_single-tools/Graph.graphml",
+  "recording": "data/uploaded/ludb/10/signal.npy",
+  "fs": 500,
+  "n_samples": 5000,
+  "n_beats": 10,
+  "repeats": 3,
+  "delineate_plus_first_evaluate_s": 0.8661,
+  "evaluate_rules_plain_s": [
+    0.0059,
+    0.0062,
+    0.0055
+  ],
+  "evaluate_rules_plain_median_s": 0.0059,
+  "evaluate_rules_with_scripts_s": [
+    0.0125,
+    0.009,
+    0.0245
+  ],
+  "evaluate_rules_with_scripts_median_s": 0.0125,
+  "timing_script_rule_satisfied": true,
+  "n_graph_nodes": 222,
+  "note": "Baseline before process-isolated ECG scripts (in-process exec + ThreadPoolExecutor timeout)."
+}

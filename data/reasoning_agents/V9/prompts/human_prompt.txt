@@ -1,0 +1,10 @@
+Recording: {{recording_id}}
+Graph: {{graph}}
+Slot: {{slot_range}}
+{{#operator_goal}}
+Operator goal: {{operator_goal}}
+{{/operator_goal}}
+{{#changes_since_last_run}}
+{{changes_since_last_run}}
+Call changes_since_last_run with {} for the same list. Code has already reopened the diagnoses the change touches.
+{{/changes_since_last_run}}

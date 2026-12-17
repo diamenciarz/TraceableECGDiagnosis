@@ -1,0 +1,285 @@
+{
+  "master": {
+    "complete": {
+      "satisfied_rules": [
+        "rule_age_num",
+        "rule_older_male",
+        "rule_score"
+      ],
+      "resulting_diagnoses": [
+        "dx_age",
+        "dx_older_male",
+        "dx_score"
+      ],
+      "rules": [
+        {
+          "rule_name": "rule_age_num",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        },
+        {
+          "rule_name": "rule_older_male",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        },
+        {
+          "rule_name": "rule_score",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        }
+      ],
+      "math_status": {
+        "dx_older_male": "present",
+        "dx_age": "present",
+        "dx_score": "present"
+      },
+      "rules_arm": {
+        "dx_older_male": "present",
+        "dx_age": "present",
+        "dx_score": "present"
+      }
+    },
+    "missing": {
+      "satisfied_rules": [],
+      "resulting_diagnoses": [],
+      "rules": [
+        {
+          "rule_name": "rule_age_num",
+          "satisfied": false,
+          "unavailable": true,
+          "value": null
+        },
+        {
+          "rule_name": "rule_age_only",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        },
+        {
+          "rule_name": "rule_not_script",
+          "satisfied": false,
+          "unavailable": true,
+          "value": null
+        },
+        {
+          "rule_name": "rule_older_male",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        },
+        {
+          "rule_name": "rule_or_script",
+          "satisfied": false,
+          "unavailable": true,
+          "value": null
+        },
+        {
+          "rule_name": "rule_score",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        }
+      ],
+      "math_status": {
+        "dx_older_male": "pending",
+        "dx_age": "pending",
+        "dx_score": "pending",
+        "dx_script": "absent",
+        "dx_or": "absent",
+        "dx_pending": "pending",
+        "dx_zero": "absent"
+      },
+      "rules_arm": {
+        "dx_older_male": "unknown",
+        "dx_age": "unknown",
+        "dx_score": "unknown",
+        "dx_script": "unknown",
+        "dx_or": "unknown",
+        "dx_pending": "unknown"
+      }
+    }
+  },
+  "head": {
+    "complete": {
+      "satisfied_rules": [
+        "rule_age_num",
+        "rule_older_male",
+        "rule_score"
+      ],
+      "resulting_diagnoses": [
+        "dx_age",
+        "dx_older_male",
+        "dx_score"
+      ],
+      "rules": [
+        {
+          "rule_name": "rule_age_num",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        },
+        {
+          "rule_name": "rule_older_male",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        },
+        {
+          "rule_name": "rule_score",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        }
+      ],
+      "math_status": {
+        "dx_older_male": "present",
+        "dx_age": "present",
+        "dx_score": "present"
+      },
+      "rules_arm": {
+        "dx_older_male": "present",
+        "dx_age": "present",
+        "dx_score": "present"
+      }
+    },
+    "missing": {
+      "satisfied_rules": [
+        "rule_or_script"
+      ],
+      "resulting_diagnoses": [
+        "dx_or"
+      ],
+      "rules": [
+        {
+          "rule_name": "rule_age_num",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        },
+        {
+          "rule_name": "rule_age_only",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        },
+        {
+          "rule_name": "rule_not_script",
+          "satisfied": false,
+          "unavailable": true,
+          "value": null
+        },
+        {
+          "rule_name": "rule_older_male",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        },
+        {
+          "rule_name": "rule_or_script",
+          "satisfied": true,
+          "unavailable": false,
+          "value": true
+        },
+        {
+          "rule_name": "rule_score",
+          "satisfied": false,
+          "unavailable": false,
+          "value": null
+        }
+      ],
+      "math_status": {
+        "dx_older_male": "pending",
+        "dx_age": "pending",
+        "dx_score": "pending",
+        "dx_script": "unknown",
+        "dx_or": "present",
+        "dx_pending": "pending",
+        "dx_zero": "unknown (no rule)"
+      },
+      "rules_arm": {
+        "dx_older_male": "unknown",
+        "dx_age": "unknown",
+        "dx_score": "unknown",
+        "dx_script": "unknown",
+        "dx_or": "present",
+        "dx_pending": "unknown"
+      }
+    }
+  },
+  "delta": {
+    "complete": {
+      "satisfied_rules": {},
+      "resulting_diagnoses": {},
+      "rules": {},
+      "math_status": {},
+      "rules_arm": {}
+    },
+    "missing": {
+      "satisfied_rules": {
+        "master": [],
+        "head": [
+          "rule_or_script"
+        ]
+      },
+      "resulting_diagnoses": {
+        "master": [],
+        "head": [
+          "dx_or"
+        ]
+      },
+      "rules": {
+        "rule_age_num": {
+          "master": {
+            "rule_name": "rule_age_num",
+            "satisfied": false,
+            "unavailable": true,
+            "value": null
+          },
+          "head": {
+            "rule_name": "rule_age_num",
+            "satisfied": false,
+            "unavailable": false,
+            "value": null
+          }
+        },
+        "rule_or_script": {
+          "master": {
+            "rule_name": "rule_or_script",
+            "satisfied": false,
+            "unavailable": true,
+            "value": null
+          },
+          "head": {
+            "rule_name": "rule_or_script",
+            "satisfied": true,
+            "unavailable": false,
+            "value": true
+          }
+        }
+      },
+      "math_status": {
+        "dx_or": {
+          "master": "absent",
+          "head": "present"
+        },
+        "dx_script": {
+          "master": "absent",
+          "head": "unknown"
+        },
+        "dx_zero": {
+          "master": "absent",
+          "head": "unknown (no rule)"
+        }
+      },
+      "rules_arm": {
+        "dx_or": {
+          "master": "unknown",
+          "head": "present"
+        }
+      }
+    }
+  }
+}

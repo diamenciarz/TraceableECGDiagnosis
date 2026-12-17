@@ -1,0 +1,7 @@
+record_id,ecg_id,patient_id,sex,age,strat_fold,is_norm,superclasses,subclasses,scp_codes
+00400_hr,400,10987,female,38.0,,False,STTC,STTC,NDT:100.0;SR:0.0
+01014_hr,1014,2901,male,78.0,,False,CD;MI,AMI;_AVB,AMI:100.0;1AVB:100.0;NT_:0.0;LPR:0.0;SR:0.0
+01315_hr,1315,13702,female,25.0,,True,NORM,NORM,NORM:100.0;SR:0.0
+01717_hr,1717,20306,male,71.0,,False,,,PACE:100.0;SBRAD:0.0
+02039_hr,2039,307,female,59.0,,False,STTC,STTC,NDT:100.0;LOWT:0.0;STACH:0.0
+09010_hr,9010,8001,male,61.0,,True,NORM,NORM,NORM:100.0;SR:0.0

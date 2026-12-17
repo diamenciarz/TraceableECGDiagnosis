@@ -1,0 +1,109 @@
+.inspector-window {
+  z-index: 85;
+}
+
+.inspector-dock-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.inspector-dock-host {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+}
+
+.inspector-panel {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.inspector-panel h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.inspector-run-group h4 {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.inspector-run-rows,
+.inspector-agent-list,
+.inspector-call-list,
+.inspector-error-list,
+.inspector-doc-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inspector-run-row,
+.inspector-agent-row,
+.inspector-call-row,
+.inspector-worker-select {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(16, 28, 36, 0.9);
+  color: inherit;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.inspector-run-row.is-selected,
+.inspector-agent-row.is-selected,
+.inspector-call-row.is-selected,
+.builder-subagent-worker.is-selected {
+  border-color: #5ec8ff;
+}
+
+.inspector-run-id,
+.inspector-tree-run {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+}
+
+.inspector-run-meta,
+.inspector-error-text {
+  color: #c5d0d8;
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+}
+
+.inspector-call-pager {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.inspector-call-summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.inspector-call-summary dt {
+  color: #9aa6b2;
+}
+
+.inspector-call-summary dd {
+  margin: 0;
+}

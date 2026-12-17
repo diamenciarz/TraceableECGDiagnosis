@@ -1,0 +1,85 @@
+{
+  "beat_ids": [
+    0,
+    2
+  ],
+  "components": [
+    {
+      "beat_ids": [
+        0,
+        2
+      ],
+      "components": [],
+      "delineation_features": [
+        "P_peaks"
+      ],
+      "index_policy": "component_preserved_no_cross_lead_merge",
+      "indexes": {
+        "kind": "points",
+        "points": [
+          120,
+          2120
+        ],
+        "ranges": []
+      },
+      "lead": "II",
+      "metric_name": "p_amplitude",
+      "node_name": "p_amp_ii",
+      "source": "metric",
+      "value": [
+        0.2,
+        0.25
+      ]
+    },
+    {
+      "beat_ids": [
+        0,
+        1,
+        2
+      ],
+      "components": [],
+      "delineation_features": [
+        "R_peaks"
+      ],
+      "index_policy": "component_preserved_no_cross_lead_merge",
+      "indexes": {
+        "kind": "points",
+        "points": [
+          200,
+          2200
+        ],
+        "ranges": []
+      },
+      "lead": "II",
+      "metric_name": "r_amplitude",
+      "node_name": "r_amp_ii",
+      "source": "metric",
+      "value": [
+        1.0,
+        0.8,
+        1.1
+      ]
+    }
+  ],
+  "formula": "p_amp_ii > 0.15 and r_amp_ii > 0.85",
+  "index_policy": "component_preserved_no_cross_lead_merge",
+  "indexes": [
+    [
+      120,
+      200
+    ],
+    [
+      2120,
+      2200
+    ]
+  ],
+  "lead": "II",
+  "metric_name": null,
+  "node_name": "both_high",
+  "output_index_strategy": "single_source_or_single_lead",
+  "source": "formula",
+  "value": [
+    true,
+    true
+  ]
+}

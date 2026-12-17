@@ -1,0 +1,6 @@
+{
+  "Diagnosis": "diagnosis",
+  "Rule": "rule",
+  "ECG": "feature",
+  "Patient": "patient"
+}

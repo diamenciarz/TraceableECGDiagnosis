@@ -1,0 +1,25 @@
+agent_name: V3
+agent_description: |
+  One agent reads the selected editions, encodes the graph, offloads spent
+  context by index, and audits before save. ECG formulas combine ECG nodes.
+  Patient formulas combine Patient nodes. Rules mix those parents.
+  Diagnosis titles use book-title capitals.
+
+checkpointing_instructions: |
+  Checkpoint after a coherent set of diagnoses (dx_<label>). You decide when
+  that set is coherent. Also before a risky merge. Final label: final, after audit.
+
+audit_instructions: |
+  validate_graph is hygiene. Before save_graph, read_skill("audit_quality")
+  and apply that checklist. Inspect, fix with the same write tools, then save.
+
+builtin_skills:
+  - application
+  - pipeline
+  - grounding
+  - node_types
+  - diagnosis_trees
+  - tree
+  - diagnosis_names
+  - qualifiers
+  - audit_quality

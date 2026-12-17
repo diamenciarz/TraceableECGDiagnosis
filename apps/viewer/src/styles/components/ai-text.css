@@ -1,0 +1,51 @@
+:root {
+  --ai-text-border: #c9a227;
+  --ai-text-label: #e6c452;
+}
+
+.ai-text {
+  position: relative;
+  border: 1px solid var(--ai-text-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  margin: var(--space-2) 0;
+}
+
+.ai-text-label {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ai-text-label);
+  border: 1px solid var(--ai-text-border);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-2);
+  line-height: 1.4;
+  background: var(--surface-card);
+}
+
+.ai-text-body {
+  margin: 0;
+}
+
+.ai-text-body > :first-child {
+  margin-top: 0;
+}
+
+.ai-text-body > :last-child {
+  margin-bottom: 0;
+}
+
+.wiki-generated-withheld {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.wiki-generated-errors {
+  margin: var(--space-2) 0 0;
+  padding-left: var(--space-4);
+  color: var(--verdict-false);
+  font-size: var(--text-xs);
+}

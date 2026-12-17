@@ -1,0 +1,184 @@
+{
+  "builder": {
+    "output": "checkpointed",
+    "messages": [
+      {
+        "type": "human",
+        "content": "Read section Book/V1/1",
+        "id": null,
+        "name": null,
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "content": "I'll open the section next.",
+        "id": "ai-1",
+        "name": "tool",
+        "tool_calls": [
+          {
+            "name": "get_section",
+            "args": {
+              "source_id": "Book/V1/1"
+            },
+            "id": "c-get"
+          }
+        ],
+        "tool_call_id": null
+      },
+      {
+        "type": "system",
+        "content": "injected system",
+        "id": "sys-stream",
+        "name": "tool",
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "content": "section body",
+        "id": "tool-1",
+        "name": "get_section",
+        "tool_calls": [],
+        "tool_call_id": "c-get"
+      },
+      {
+        "type": "human",
+        "content": "should not log as thought",
+        "id": "hum-1",
+        "name": "tool",
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "content": "Done with the section.",
+        "id": "ai-2",
+        "name": "tool",
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "content": "checkpointed",
+        "id": "tool-ckpt",
+        "name": "create_checkpoint",
+        "tool_calls": [],
+        "tool_call_id": "c-ckpt"
+      }
+    ],
+    "events": [
+      [
+        "consume_llm_turn"
+      ],
+      [
+        "thought",
+        "I'll open the section next."
+      ],
+      [
+        "tool_start",
+        "get_section",
+        {
+          "source_id": "Book/V1/1"
+        },
+        "c-get"
+      ],
+      [
+        "tool_end",
+        "get_section",
+        "section body",
+        "c-get"
+      ],
+      [
+        "consume_llm_turn"
+      ],
+      [
+        "thought",
+        "Done with the section."
+      ],
+      [
+        "tool_end",
+        "create_checkpoint",
+        "checkpointed",
+        "c-ckpt"
+      ]
+    ]
+  },
+  "reasoning": {
+    "messages": [
+      {
+        "type": "system",
+        "content": "worker system",
+        "id": "reasoning-worker-system",
+        "name": null,
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "human",
+        "content": "shared case",
+        "id": "reasoning-worker-case",
+        "name": null,
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "human",
+        "content": "diagnose Long_QT",
+        "id": "reasoning-worker-own",
+        "name": null,
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "content": "I'll open the section next.",
+        "id": "ai-1",
+        "name": "tool",
+        "tool_calls": [
+          {
+            "name": "get_section",
+            "args": {
+              "source_id": "Book/V1/1"
+            },
+            "id": "c-get"
+          }
+        ],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "content": "section body",
+        "id": "tool-1",
+        "name": "get_section",
+        "tool_calls": [],
+        "tool_call_id": "c-get"
+      },
+      {
+        "type": "human",
+        "content": "should not log as thought",
+        "id": "hum-1",
+        "name": "tool",
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "content": "Done with the section.",
+        "id": "ai-2",
+        "name": "tool",
+        "tool_calls": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "content": "checkpointed",
+        "id": "tool-ckpt",
+        "name": "create_checkpoint",
+        "tool_calls": [],
+        "tool_call_id": "c-ckpt"
+      }
+    ],
+    "events": []
+  }
+}

@@ -1,0 +1,536 @@
+{
+ "schema_version": 1,
+ "source": "PTB-XL 1.0.3 scp_statements.csv (Wagner et al. 2020, PhysioNet, CC BY 4.0), https://physionet.org/content/ptb-xl/1.0.3/",
+ "license": "CC-BY-4.0",
+ "aliases_reviewed": false,
+ "note": "Labels are SCP-ECG statement descriptions as distributed in PTB-XL. aha_code is PTB-XL's column, kept as a cross-reference number only; no Mason 2007 text is included. kb_aliases are candidate mappings for KB run_20261028_175641(_sex_enum) and need clinical review.",
+ "statements": [
+  {
+   "statement_id": "SCP:NDT",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "non-diagnostic T abnormalities",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:NST_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "non-specific ST changes",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 145 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:DIG",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "digitalis-effect",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 205 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LNGQT",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "long QT-interval",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 148 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:NORM",
+   "category": "Normal/abnormal",
+   "statement_text": "normal ECG",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 1 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:IMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "inferior myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 161 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "suspected_rca_occlusion"
+   ]
+  },
+  {
+   "statement_id": "SCP:ASMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "anteroseptal myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 165 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "suspected_lad_between_first_septal_and_diagonal"
+   ]
+  },
+  {
+   "statement_id": "SCP:LVH",
+   "category": "Ventricular Hypertrophy",
+   "statement_text": "left ventricular hypertrophy",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 142 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LAFB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "left anterior fascicular block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 101 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ISC_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "non-specific ischemic",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 226 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "multivessel_or_left_main_ischemia"
+   ]
+  },
+  {
+   "statement_id": "SCP:IRBBB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "incomplete right bundle branch block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 105 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:1AVB",
+   "category": "Sinus node dysfunction, atrial and AV-conduction defects",
+   "statement_text": "first degree AV block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:IVCD",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "non-specific intraventricular conduction disturbance (block)",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 107 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ISCAL",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in anterolateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:CRBBB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "complete right bundle branch block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 106 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:CLBBB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "complete left bundle branch block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 104 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ILMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "inferolateral myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LAO/LAE",
+   "category": "Atrial statements",
+   "statement_text": "left atrial overload/enlargement",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 140 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:AMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "anterior myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 160 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "anterior_wall_ischemia_infarction",
+    "suspected_distal_lad_occlusion"
+   ]
+  },
+  {
+   "statement_id": "SCP:ALMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "anterolateral myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": [
+    "suspected_lad_early_diagonal_branch_occlusion"
+   ]
+  },
+  {
+   "statement_id": "SCP:ISCIN",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in inferior leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:INJAS",
+   "category": "ischemic ST-T changes compatible with subendocardial injury",
+   "statement_text": "subendocardial injury in anteroseptal leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "lateral myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 163 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "suspected_circumflex_occlusion"
+   ]
+  },
+  {
+   "statement_id": "SCP:ISCIL",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in inferolateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LPFB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "left posterior fascicular block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 102 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ISCAS",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in anteroseptal leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:INJAL",
+   "category": "ischemic ST-T changes compatible with subendocardial injury",
+   "statement_text": "subendocardial injury in anterolateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ISCLA",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in lateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:RVH",
+   "category": "Ventricular Hypertrophy",
+   "statement_text": "right ventricular hypertrophy",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 143 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ANEUR",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "ST-T changes compatible with ventricular aneurysm",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 227 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:RAO/RAE",
+   "category": "Atrial statements",
+   "statement_text": "right atrial overload/enlargement",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 141 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:EL",
+   "category": "physiopathological nature of ST-T changes",
+   "statement_text": "electrolytic disturbance or drug (former EDIS)",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:WPW",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "Wolf-Parkinson-White syndrome",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ILBBB",
+   "category": "Intraventricular and intra-atrial Conduction disturbances",
+   "statement_text": "incomplete left bundle branch block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:IPLMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "inferoposterolateral myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ISCAN",
+   "category": "ischemic ST-T changes",
+   "statement_text": "ischemic in anterior leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:IPMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "inferoposterior myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SEHYP",
+   "category": "Ventricular Hypertrophy",
+   "statement_text": "septal hypertrophy",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:INJIN",
+   "category": "ischemic ST-T changes compatible with subendocardial injury",
+   "statement_text": "subendocardial injury in inferior leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:INJLA",
+   "category": "ischemic ST-T changes compatible with subendocardial injury",
+   "statement_text": "subendocardial injury in lateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:PMI",
+   "category": "Myocardial Infarction",
+   "statement_text": "posterior myocardial infarction",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 162 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "suspected_inferobasal_ischaemia"
+   ]
+  },
+  {
+   "statement_id": "SCP:3AVB",
+   "category": "Sinus node dysfunction, atrial and AV-conduction defects",
+   "statement_text": "third degree AV block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 88 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:INJIL",
+   "category": "ischemic ST-T changes compatible with subendocardial injury",
+   "statement_text": "subendocardial injury in inferolateral leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:2AVB",
+   "category": "Sinus node dysfunction, atrial and AV-conduction defects",
+   "statement_text": "second degree AV block",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:ABQRS",
+   "category": "Normal/abnormal",
+   "statement_text": "abnormal QRS",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:PVC",
+   "category": "Statements related to ectopic rhythm abnormalities",
+   "statement_text": "ventricular premature complex",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 60 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "increased_ventricular_premature_beats"
+   ]
+  },
+  {
+   "statement_id": "SCP:STD_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "non-specific ST depression",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 502 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "abnormal_j_point_st_depression"
+   ]
+  },
+  {
+   "statement_id": "SCP:VCLVH",
+   "category": "Ventricular Hypertrophy",
+   "statement_text": "voltage criteria (QRS) for left ventricular hypertrophy",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:QWAVE",
+   "category": "Other QRS morphology descriptive statements",
+   "statement_text": "Q waves present",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": [
+    "prior_myocardial_infarction"
+   ]
+  },
+  {
+   "statement_id": "SCP:LOWT",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "low amplitude T-waves",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 366 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:NT_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "non-specific T-wave changes",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:PAC",
+   "category": "Statements related to ectopic rhythm abnormalities",
+   "statement_text": "atrial premature complex",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 30 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:LPR",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "prolonged PR interval",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 82 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "prolonged_pr_interval"
+   ]
+  },
+  {
+   "statement_id": "SCP:INVT",
+   "category": "other ST-T descriptive statements",
+   "statement_text": "inverted T-waves",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 367 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "postischemic_t_wave_inversion"
+   ]
+  },
+  {
+   "statement_id": "SCP:LVOLT",
+   "category": "Other QRS morphology descriptive statements",
+   "statement_text": "low QRS voltages in the frontal and horizontal leads",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:HVOLT",
+   "category": "Other QRS morphology descriptive statements",
+   "statement_text": "high QRS voltage",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:TAB_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "T-wave abnormality",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 147 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:STE_",
+   "category": "Basic roots for coding ST-T changes and abnormalities",
+   "statement_text": "non-specific ST elevation",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 501 (as listed in PTB-XL)",
+   "kb_node_aliases": [
+    "acute_st_elevation_pattern",
+    "stemi_presentation_pattern"
+   ]
+  },
+  {
+   "statement_id": "SCP:PRC(S)",
+   "category": "Statements related to ectopic rhythm abnormalities",
+   "statement_text": "premature complex(es)",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SR",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "sinus rhythm",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 20 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:AFIB",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "atrial fibrillation",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 50 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:STACH",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "sinus tachycardia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 21 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SARRH",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "sinus arrhythmia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 23 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SBRAD",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "sinus bradycardia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 22 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:PACE",
+   "category": "Pacemaker types and pacemaker function",
+   "statement_text": "normal functioning artificial pacemaker",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SVARR",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "supraventricular arrhythmia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": [
+    "atrial_tachyarrhythmia"
+   ]
+  },
+  {
+   "statement_id": "SCP:BIGU",
+   "category": "Statements related to ectopic rhythm abnormalities",
+   "statement_text": "bigeminal pattern (unknown origin, SV or Ventricular)",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:AFLT",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "atrial flutter",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 51 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:SVTAC",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "supraventricular tachycardia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0; AHA code 55 (as listed in PTB-XL)",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:PSVT",
+   "category": "Statements related to impulse formation (abnormalities)",
+   "statement_text": "paroxysmal supraventricular tachycardia",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  },
+  {
+   "statement_id": "SCP:TRIGU",
+   "category": "Statements related to ectopic rhythm abnormalities",
+   "statement_text": "trigeminal pattern (unknown origin, SV or Ventricular)",
+   "source_citation": "Wagner P, et al. PTB-XL, a large publicly available electrocardiography dataset. Sci Data 2020;7:154. doi:10.1038/s41597-020-0495-6; PhysioNet ptb-xl 1.0.3, CC BY 4.0",
+   "kb_node_aliases": []
+  }
+ ]
+}

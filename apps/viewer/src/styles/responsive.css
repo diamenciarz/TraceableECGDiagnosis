@@ -1,0 +1,27 @@
+@media (max-width: 1024px) {
+  .top-strip {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .top-sources-strip {
+    order: 3;
+    width: 100%;
+    margin: 0;
+  }
+
+  .details-panel {
+    max-width: calc(100vw - 12px);
+  }
+
+  .floating-left {
+    right: 16px;
+    left: 16px;
+  }
+
+  .floating-legend {
+    right: 0;
+    left: auto;
+    bottom: 16px;
+  }
+}

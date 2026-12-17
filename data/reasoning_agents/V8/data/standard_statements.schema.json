@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ecgpipeline.local/reasoning/v8/standard_statements.schema.json",
+  "title": "Standard ECG statements",
+  "type": "object",
+  "required": ["schema_version", "source", "license", "aliases_reviewed", "statements"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": { "type": "integer", "minimum": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "license": { "type": "string", "minLength": 1 },
+    "aliases_reviewed": { "type": "boolean" },
+    "note": { "type": "string" },
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["statement_id", "category", "statement_text", "source_citation"],
+        "additionalProperties": true,
+        "properties": {
+          "statement_id": { "type": "string", "minLength": 1 },
+          "category": { "type": "string" },
+          "statement_text": { "type": "string" },
+          "source_citation": { "type": "string" },
+          "kb_node_aliases": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

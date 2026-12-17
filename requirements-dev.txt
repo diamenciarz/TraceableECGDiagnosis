@@ -1,0 +1,2 @@
+# Dev-only. Default pytest / npm test commands do not install or run these.
+mutmut==3.8.1

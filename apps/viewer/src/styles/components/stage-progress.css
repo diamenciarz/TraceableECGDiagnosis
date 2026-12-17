@@ -1,0 +1,318 @@
+.stage-progress {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: var(--space-1, 2px);
+  padding: var(--space-2, 4px) var(--space-3, 8px);
+  min-width: 0;
+  border-bottom: 1px solid var(--line-hairline, rgba(255, 255, 255, 0.12));
+  background: var(--surface-window, #0d1418);
+}
+
+.wiki-workspace-header .stage-progress {
+  border-bottom: 0;
+}
+
+.stage-progress-segment-wrap,
+.stage-progress-report-button {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.stage-progress-segment-wrap {
+  display: flex;
+  min-width: 0;
+}
+
+.stage-progress-run-button {
+  flex: 0 0 auto;
+  border: 0;
+  margin-left: auto;
+  padding: 1px 4px;
+  border-radius: var(--radius-sm, 6px);
+  background: rgba(47, 158, 176, 0.35);
+  color: var(--text-overlay, #e8eef2);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.stage-progress-run-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.stage-progress-report-button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+.stage-progress-segment {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+  min-height: 24px;
+  border-radius: var(--radius-sm, 6px);
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+  padding: 0 3px;
+}
+
+.stage-progress-segment.is-queued {
+  opacity: 0.55;
+}
+
+.stage-progress-segment.is-running {
+  background: rgba(47, 158, 176, 0.35);
+}
+
+.stage-progress-segment.is-done {
+  background: rgba(46, 160, 67, 0.45);
+}
+
+.stage-progress-segment.is-error {
+  background: rgba(220, 38, 38, 0.45);
+}
+
+.stage-progress-segment.is-action-required {
+  background: rgba(217, 119, 6, 0.5);
+}
+
+.stage-progress-label {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: 2px 3px;
+  font-size: var(--text-xs, 0.68rem);
+  color: var(--text-overlay, #e8eef2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stage-progress-count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  flex: 0 0 auto;
+  padding: 0 2px;
+  font-size: var(--text-xs, 0.65rem);
+  color: var(--text-overlay, #e8eef2);
+  white-space: nowrap;
+}
+
+.stage-progress-count-label {
+  color: var(--text-muted, #9aa6b2);
+  font-size: 0.6rem;
+}
+
+.stage-progress-substeps {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2px;
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.stage-progress-substep {
+  font-size: 0.6rem;
+  padding: 0 3px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text-muted, #9aa6b2);
+  white-space: nowrap;
+}
+
+.stage-progress-substep.is-running {
+  color: var(--text-body, #f7f3e8);
+}
+
+.stage-progress-substep.is-done {
+  color: #7af5a2;
+}
+
+.case-session-workspace {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  background: var(--surface-page, #0a1114);
+}
+
+.case-session-panel {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  position: relative;
+}
+
+.case-stage-placeholder {
+  display: grid;
+  place-content: center;
+  gap: var(--space-2, 4px);
+  min-height: 160px;
+  padding: var(--space-5, 16px);
+  text-align: center;
+  color: var(--text-muted, #9aa6b2);
+}
+
+.case-stage-placeholder-title {
+  margin: 0;
+  font-size: var(--text-sm, 0.82rem);
+  color: var(--text-overlay, #e8eef2);
+}
+
+.case-stage-placeholder-stage {
+  margin: 0;
+  font-size: var(--text-xs, 0.72rem);
+}
+
+.model-unreachable-notice {
+  margin: var(--space-3, 8px) var(--space-4, 12px) 0;
+  padding: var(--space-3, 8px) var(--space-4, 12px);
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid var(--line-strong, rgba(255, 255, 255, 0.25));
+  background: var(--surface-card, #182228);
+  color: var(--text-overlay, #e8eef2);
+  font-size: var(--text-sm, 0.82rem);
+}
+
+.model-unreachable-notice-message,
+.model-unreachable-notice-marker {
+  margin: 0;
+}
+
+.model-unreachable-notice-marker {
+  margin-top: var(--space-2, 4px);
+  opacity: 0.85;
+}
+
+.missing-patient-context-line {
+  margin: var(--space-4, 12px);
+  color: var(--text-overlay, #e8eef2);
+  font-size: var(--text-sm, 0.82rem);
+}
+
+.report-out-of-date-banner {
+  margin: var(--space-4, 12px);
+  padding: var(--space-4, 12px);
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid rgba(249, 115, 22, 0.45);
+  background: rgba(249, 115, 22, 0.12);
+  color: var(--text-overlay, #e8eef2);
+}
+
+.report-out-of-date-banner-lead {
+  margin: 0 0 var(--space-2, 4px);
+  font-size: var(--text-sm, 0.82rem);
+}
+
+.report-out-of-date-banner-changes {
+  margin: 0 0 var(--space-2, 4px);
+  padding-left: 1.2rem;
+  font-size: var(--text-xs, 0.72rem);
+}
+
+.report-out-of-date-banner-action {
+  margin: 0;
+  font-size: var(--text-xs, 0.72rem);
+  color: var(--text-muted, #9aa6b2);
+}
+
+.case-session-report-pending {
+  margin: var(--space-5, 16px);
+  color: var(--text-muted, #9aa6b2);
+}
+
+.on-request-panel {
+  padding: var(--space-4, 12px);
+  border-bottom: 1px solid var(--line-hairline, rgba(255, 255, 255, 0.12));
+}
+
+.on-request-ready {
+  display: grid;
+  place-content: center;
+  min-height: 80px;
+}
+
+.on-request-read-form {
+  display: grid;
+  gap: var(--space-3, 8px);
+}
+
+.on-request-read-title,
+.on-request-read-choices legend {
+  margin: 0;
+  font-size: var(--text-sm, 0.82rem);
+  color: var(--text-overlay, #e8eef2);
+}
+
+.on-request-read-choices {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2, 4px);
+}
+
+.on-request-read-choice,
+.on-request-read-note {
+  display: grid;
+  gap: 4px;
+  font-size: var(--text-xs, 0.72rem);
+  color: var(--text-overlay, #e8eef2);
+}
+
+.on-request-read-note textarea {
+  min-height: 64px;
+  resize: vertical;
+}
+
+.math-verdict-list,
+.patient-context-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3, 8px);
+}
+
+.math-verdict-row,
+.patient-context-row {
+  display: grid;
+  gap: var(--space-2, 4px);
+}
+
+.math-verdict-heading,
+.patient-context-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2, 4px);
+}
+
+.math-verdict-id,
+.patient-context-id {
+  font-size: var(--text-sm, 0.82rem);
+  color: var(--text-overlay, #e8eef2);
+}
+
+.math-verdict-status,
+.patient-context-value {
+  font-size: var(--text-xs, 0.72rem);
+  color: var(--text-muted, #9aa6b2);
+}
+
+.math-verdict-evidence {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+}

@@ -1,0 +1,30 @@
+{
+  "signal_id": "uploaded:sta255/master",
+  "strategy": "NeurokitDwt",
+  "graph_path": "run_sta255/Graph.graphml",
+  "graph_mtime": 3.0,
+  "patient_id": "sta255",
+  "scripts_hash": "scripts-sta255",
+  "patient_values": {
+    "age": 71
+  },
+  "patient_values_key": "{\"age\":71}",
+  "run_key": "run_sta255_Graph",
+  "relative_path": "ck1:ebe16ee295b19ed4.pkl",
+  "content_key": "ck1:ebe16ee295b19ed4",
+  "legacy_relative_path": "/tmp/tmpztq416a6/rules/run_sta255_Graph/sta255/NeurokitDwt/uploaded/sta255/master.pkl",
+  "cache_version": 8,
+  "kb_hash": "kb1:89f4ac7e81fee2e0",
+  "kb_id": "run_sta255_Graph",
+  "inputs": {
+    "values_key": "{\"age\":71}",
+    "kb_hash": "kb1:89f4ac7e81fee2e0",
+    "scripts_hash": "scripts-sta255",
+    "delineation_key": "dk1:d0d3a7c1a051609e",
+    "strategy": "NeurokitDwt"
+  },
+  "delineation_path": "/agent/repos/ECGPipelineMerged/data/generated/delineation_cache/ck1:323d53729f0e6151.pkl",
+  "n_samples": 500,
+  "source_mtime": 1.5,
+  "signal_id_stored": "uploaded:sta255/master"
+}

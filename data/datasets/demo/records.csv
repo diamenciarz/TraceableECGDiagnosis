@@ -1,0 +1,13 @@
+record_id,patient_id,source_dataset,source_record,phase,fs,n_samples,duration_s,age,sex,occluded_artery,n_events
+039c-t644,Demo_patient_A,staff_iii,039c,inflation,1000,10000,10.0,,,LAD,
+039c-t644-sig,Demo_patient_A,staff_iii,039c,inflation,1000,10000,10.0,,,LAD,
+077c-t243,Demo_patient_B,staff_iii,077c,inflation,1000,10000,10.0,,,RCA,
+077c-t243-sig,Demo_patient_B,staff_iii,077c,inflation,1000,10000,10.0,,,RCA,
+096c-t378,Demo_patient_C,staff_iii,096c,inflation,1000,10000,10.0,,,LCX,
+096c-t378-sig,Demo_patient_C,staff_iii,096c,inflation,1000,10000,10.0,,,LCX,
+096c-t0,Demo_patient_C,staff_iii,096c,pre_inflation,1000,10000,10.0,,,,
+096c-t0-sig,Demo_patient_C,staff_iii,096c,pre_inflation,1000,10000,10.0,,,,
+039b-t0,Demo_patient_D,staff_iii,039b,baseline_cathlab,1000,10000,10.0,,,,
+039b-t0-sig,Demo_patient_D,staff_iii,039b,baseline_cathlab,1000,10000,10.0,,,,
+09010_hr-ctx,Demo_patient_F,ptb_xl,09010_hr,,500,5000,10.0,,,,
+E55,Demo_patient_E,ludb,55,,500,5000,10.0,,,,

@@ -1,0 +1,2 @@
+record_id,patient_id,phase,fs,n_samples,duration_s,age,sex,occluded_artery,n_events
+006a,6,baseline_cathlab,1000,100772,100.8,,,,0.0

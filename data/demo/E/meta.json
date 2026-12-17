@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "case_id": "E",
+  "patient_id": "Demo_patient_E",
+  "patient_name": "Demo patient E",
+  "signal_id": "uploaded:Demo_patient_E/ecg_2026-11-02_1144",
+  "source_ecg": "LUDB record 33, rescaled per lead (synthetic demo patient; digital samples / 1000)",
+  "commit": "7030be6d1f53e6117d73869c04112a8a003064a5",
+  "agent": "V8",
+  "reasoning_run_id": "run_20261028_175641_sex_enum/uploaded/Demo_patient_E/ecg_2026-11-02_1144-run-d4cd9032/V8",
+  "kb_rel": "run_20261028_175641_sex_enum/Graph.graphml",
+  "kb_run": "data/graph_building/runs/run_20261028_175641_sex_enum",
+  "kb_hash": "kb1:68531e4f7f391e9a",
+  "kb_file_sha256": "86d01690212355bc009861ec0a67c00cdd8ea492d5544a099e9d3c4d3985edc7",
+  "graph_sha256": "26e04bd630353b0a86eb6525cb686e7ae7e723dcf5739e413c71b17f01c28e29",
+  "costs_usd": {
+    "mapping": 0.02194,
+    "reasoning": 1.199482,
+    "total": 1.221422
+  },
+  "days_since_prior_mi_pick": 24,
+  "excluded_from_fixture": [
+    "messages.json (lead transcript; large; may embed tool payloads)",
+    "execution_log.jsonl",
+    "run_log.jsonl",
+    "cost.jsonl",
+    "workers/*/messages.jsonl",
+    "workers/*/thread.json",
+    "state/ (not captured from Run 12 sandbox before cleanup)"
+  ]
+}

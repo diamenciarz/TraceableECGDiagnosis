@@ -1,0 +1,24 @@
+{
+  "graph": "data/graph_building/runs/run_20261011_211839_222-nodes_single-tools/Graph.graphml",
+  "recording": "data/uploaded/ludb/10/signal.npy",
+  "fs": 500,
+  "n_samples": 5000,
+  "n_beats": 10,
+  "repeats": 3,
+  "delineate_plus_first_evaluate_s": 0.9058,
+  "evaluate_rules_plain_s": [
+    0.0059,
+    0.0065,
+    0.0055
+  ],
+  "evaluate_rules_plain_median_s": 0.0059,
+  "evaluate_rules_with_scripts_s": [
+    0.2226,
+    0.0195,
+    0.0146
+  ],
+  "evaluate_rules_with_scripts_median_s": 0.0195,
+  "timing_script_rule_satisfied": true,
+  "n_graph_nodes": 222,
+  "note": "After spawn-worker sandbox. First with-scripts run includes worker start (~0.22 s); later runs reuse the worker."
+}

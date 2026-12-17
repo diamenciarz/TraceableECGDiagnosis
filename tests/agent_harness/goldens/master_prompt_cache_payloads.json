@@ -1,0 +1,145 @@
+{
+  "v5_builder_explicit": {
+    "messages": [
+      {
+        "content": "You write the knowledge base.",
+        "role": "system"
+      },
+      {
+        "content": [
+          {
+            "prompt_cache_breakpoint": {
+              "mode": "explicit"
+            },
+            "text": "Build the graph from the books.",
+            "type": "text"
+          }
+        ],
+        "role": "user"
+      },
+      {
+        "content": "reading",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": "{\"file\": \"Book\"}",
+              "name": "get_sections"
+            },
+            "id": "g1",
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "prompt_cache_breakpoint": {
+              "mode": "explicit"
+            },
+            "text": "section body section body section body ",
+            "type": "text"
+          }
+        ],
+        "role": "tool",
+        "tool_call_id": "g1"
+      }
+    ],
+    "prompt_cache_key": "run_master",
+    "prompt_cache_options": {
+      "mode": "explicit",
+      "ttl": "30m"
+    }
+  },
+  "v5_implicit_ignores_armed_ids": {
+    "extra_body": {
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    },
+    "messages": [
+      {
+        "content": "You write the knowledge base.",
+        "role": "system"
+      },
+      {
+        "content": "Build the graph from the books.",
+        "role": "user"
+      },
+      {
+        "content": "reading",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": "{\"file\": \"Book\"}",
+              "name": "get_sections"
+            },
+            "id": "g1",
+            "type": "function"
+          }
+        ]
+      },
+      {
+        "content": "section body section body section body ",
+        "role": "tool",
+        "tool_call_id": "g1"
+      }
+    ]
+  },
+  "v5_reasoning_implicit": {
+    "extra_body": {
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    },
+    "messages": [
+      {
+        "content": "Review one recording.",
+        "role": "system"
+      },
+      {
+        "content": "Write the diagnostic ECG report.",
+        "role": "user"
+      }
+    ]
+  },
+  "v5_reasoning_worker_implicit": {
+    "extra_body": {
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    },
+    "messages": [
+      {
+        "content": "Worker system.",
+        "role": "system"
+      },
+      {
+        "content": "Shared case facts.",
+        "role": "user"
+      },
+      {
+        "content": "Inspect STEMI.",
+        "role": "user"
+      }
+    ]
+  },
+  "v6_reasoning_implicit": {
+    "extra_body": {
+      "cache_control": {
+        "type": "ephemeral"
+      }
+    },
+    "messages": [
+      {
+        "content": "Review one recording.",
+        "role": "system"
+      },
+      {
+        "content": "Write the diagnostic ECG report.",
+        "role": "user"
+      }
+    ]
+  }
+}

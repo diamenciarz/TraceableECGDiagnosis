@@ -1,0 +1,8 @@
+age: 48
+sex: M
+
+Admission note
+He arrived after sudden heavy pressure in the centre of the chest, spreading to the left arm and the jaw, with sweating and nausea. The discomfort began at rest and has not eased.
+He has treated high blood pressure, a long smoking history, and a parent who died suddenly in their fifties.
+He had a heart attack several years ago.
+He looks sweaty and uncomfortable. Blood pressure is 146/88 mmHg and the pulse is 78 per minute.

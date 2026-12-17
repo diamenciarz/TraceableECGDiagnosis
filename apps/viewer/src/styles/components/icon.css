@@ -1,0 +1,57 @@
+.app-icon {
+  width: 14px;
+  height: 14px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.app-icon-labeled,
+.app-icon-solo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.app-icon-label {
+  line-height: 1.2;
+}
+
+.source-viewer-actions button.is-icon-only {
+  width: 28px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.source-viewer-actions button.is-icon-only .app-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.search-clear-inline.is-icon-only {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  min-width: 1.5rem;
+}
+
+.home-screen-header button.is-icon-only {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  padding: 4px 8px;
+}
+
+.extractor-run-toggle .app-icon-labeled {
+  gap: 6px;
+}
+
+.builder-fold-action .app-icon-labeled {
+  gap: 4px;
+}

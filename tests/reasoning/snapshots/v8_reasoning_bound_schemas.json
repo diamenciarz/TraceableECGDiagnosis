@@ -1,0 +1,381 @@
+{
+  "accept_verdicts": {
+    "description": "Accept uncontested worker proposals and write a ledger row for each.\n\nCode calls decide with the worker's reasoning as the claim and the refs\nattached to the result as evidence. A contested or missing proposal is\nrejected; those rows still go through decide.\n\nExample: {\"diagnoses\": [\"Sinus_Rhythm\", \"Right_Bundle_Branch_Block\"]}",
+    "properties": {
+      "diagnoses": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Diagnoses",
+        "type": "array"
+      }
+    },
+    "required": [
+      "diagnoses"
+    ],
+    "title": "accept_verdicts",
+    "type": "object"
+  },
+  "ask_worker": {
+    "description": "Ask a follow-up of a finished worker in its own thread.\n\nThe stored thread already holds the case, so the worker does not re-read.\nPhrase the question as a question; do not state findings or values in it\n(pass those as finding ids in context_findings). Extra context is ids only.\n\nExample: ask_worker(\"worker-003\", \"Does section 4.2 give a different cut-off for women?\")\nExample: {\"worker_id\": \"Anterior_Ischaemia\", \"question\": \"Does Right_Bundle_Branch_Block change this tree?\", \"context_findings\": [\"Right_Bundle_Branch_Block\"]}\nExample: {\"worker_id\": \"signal_check\", \"question\": \"Does V2 look clipped on beats 1-2?\"}",
+    "properties": {
+      "context_findings": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Context Findings"
+      },
+      "question": {
+        "title": "Question",
+        "type": "string"
+      },
+      "worker_id": {
+        "title": "Worker Id",
+        "type": "string"
+      }
+    },
+    "required": [
+      "worker_id",
+      "question"
+    ],
+    "title": "ask_worker",
+    "type": "object"
+  },
+  "changes_since_last_run": {
+    "description": "Math nodes and diagnoses that changed since the previous run.\n\nCode already compared the previous frozen snapshot with this run's\nclick-time scope. Use this list to see which trees were reopened.\nAn empty list means this is the first run, or nothing moved.\n\nExample: {}",
+    "properties": {},
+    "title": "changes_since_last_run",
+    "type": "object"
+  },
+  "decide": {
+    "description": "Write one ledger row: present, absent, undetermined, or open to reopen.\n\nEach evidence item has a direction (supports / against / caveat), a one-line\nclaim, and refs. Code resolves the refs and fills measured values and\ncut-points. Deciding again replaces the row; the old row is kept as history\nand its evidence ids are retired. Returns the new evidence ids with their\nresolved values.\n\nExample: {\"diagnosis\": \"Right_Bundle_Branch_Block\", \"status\": \"present\", \"beats\": \"all\", \"evidence_items\": [{\"direction\": \"supports\", \"claim\": \"QRS is wide in V1-V2 on every beat\", \"refs\": [\"rule:Wide_QRS_Rule@all\", \"feature:qrs_duration@2-8:V1,V2\", \"quote:q_17\"]}]}\nExample: {\"diagnosis\": \"Long_QT\", \"status\": \"undetermined\", \"evidence_items\": [{\"direction\": \"caveat\", \"claim\": \"no analysable beats\", \"refs\": [\"rule:long_qt_rule@all\"]}]}",
+    "properties": {
+      "beats": {
+        "default": "all",
+        "title": "Beats",
+        "type": "string"
+      },
+      "diagnosis": {
+        "title": "Diagnosis",
+        "type": "string"
+      },
+      "evidence_items": {
+        "anyOf": [
+          {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Evidence Items"
+      },
+      "missing": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Missing"
+      },
+      "status": {
+        "title": "Status",
+        "type": "string"
+      }
+    },
+    "required": [
+      "diagnosis",
+      "status"
+    ],
+    "title": "decide",
+    "type": "object"
+  },
+  "freeze_values": {
+    "description": "Snapshot case values, overrides, facts and the ledger for the report.\n\nOnce every candidate is decided and no re-evaluation is pending, the\nsnapshot is what the report reads. If re-evaluation is still pending,\nthe tool returns what is pending instead of freezing.\n\nExample: {}",
+    "properties": {},
+    "title": "freeze_values",
+    "type": "object"
+  },
+  "inspect_diagnosis": {
+    "description": "For one or more candidates, everything that decides each one.\n\nDefault (same order as diagnoses): math_status, one scope line, compact\nrule lines that keep the rule ref and fired / not fired / not evaluable,\nand each applying qualifier under its targets, with effect, condition, and\nthe fact (applies, reason, source). detail=\"rules\" or a list of rule ids\nreturns rule formula/internals.\n\nExample: {\"diagnoses\": [\"Right_Bundle_Branch_Block\", \"Long_QT\"]}\nExample: {\"diagnoses\": [\"Right_Bundle_Branch_Block\"], \"detail\": \"rules\"}\nExample: {\"diagnoses\": [\"Right_Bundle_Branch_Block\"], \"detail\": [\"Wide_QRS_Rule\"]}",
+    "properties": {
+      "detail": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        ],
+        "default": "",
+        "title": "Detail"
+      },
+      "diagnoses": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Diagnoses",
+        "type": "array"
+      }
+    },
+    "required": [
+      "diagnoses"
+    ],
+    "title": "inspect_diagnosis",
+    "type": "object"
+  },
+  "inspect_feature": {
+    "description": "Summary per lead over a beat range, plus the trend across cached slots.\n\nExample: {\"feature\": \"qrs_duration\", \"range\": \"2-8\", \"leads\": [\"V1\", \"V2\"]}",
+    "properties": {
+      "feature": {
+        "title": "Feature",
+        "type": "string"
+      },
+      "leads": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Leads"
+      },
+      "range": {
+        "default": "all",
+        "title": "Range",
+        "type": "string"
+      }
+    },
+    "required": [
+      "feature"
+    ],
+    "title": "inspect_feature",
+    "type": "object"
+  },
+  "inspect_rule": {
+    "description": "Formula, input summaries and output runs for one rule.\n\nPer beat input: feature, unit, min, median, max, n, threshold and closest\nmargin. Per patient input: value and description. Output as runs\n(\"beats 1-4, 8-12 true; 5, 7 not evaluable\" or \"recording true\").\ndetail=\"beats\" adds the per-beat table.\n\nExample: {\"rule\": \"Wide_QRS_Rule\", \"beats\": \"all\"}\nExample: {\"rule\": \"Wide_QRS_Rule\", \"detail\": \"beats\"}",
+    "properties": {
+      "beats": {
+        "default": "all",
+        "title": "Beats",
+        "type": "string"
+      },
+      "detail": {
+        "default": "",
+        "title": "Detail",
+        "type": "string"
+      },
+      "rule": {
+        "title": "Rule",
+        "type": "string"
+      }
+    },
+    "required": [
+      "rule"
+    ],
+    "title": "inspect_rule",
+    "type": "object"
+  },
+  "kb_attributes": {
+    "description": "Stored attributes of one KB node: description, quotes, and any named fields.\n\nField names come from this package's config. A field the node does not\ncarry is listed as absent. Nothing is guessed from the node id.\n\nExample: {\"node\": \"X\"}",
+    "properties": {
+      "node": {
+        "title": "Node",
+        "type": "string"
+      }
+    },
+    "required": [
+      "node"
+    ],
+    "title": "kb_attributes",
+    "type": "object"
+  },
+  "missing_info": {
+    "description": "The smallest sets of missing patient values that would change this diagnosis, and how.\n\nExample: {\"diagnosis\": \"Left_Ventricular_Hypertrophy\"}",
+    "properties": {
+      "diagnosis": {
+        "title": "Diagnosis",
+        "type": "string"
+      }
+    },
+    "required": [
+      "diagnosis"
+    ],
+    "title": "missing_info",
+    "type": "object"
+  },
+  "read_document": {
+    "description": "One uploaded patient-context document.\n\nExample: {\"name\": \"referral_note\"}",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name"
+    ],
+    "title": "read_document",
+    "type": "object"
+  },
+  "read_patient": {
+    "description": "Values for named patient fields, or available and missing fields when empty.\n\nExample: {\"fields\": [\"age\", \"sex\"]}",
+    "properties": {
+      "fields": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Fields"
+      }
+    },
+    "title": "read_patient",
+    "type": "object"
+  },
+  "reopen": {
+    "description": "Start a worker for a diagnosis code-closed in pre-close.\n\nThe worker returns an argument; the lead still calls decide.\n\nExample: {\"dx\": \"STEMI\"}\nExample: {\"dx\": \"Right_Bundle_Branch_Block\"}",
+    "properties": {
+      "dx": {
+        "title": "Dx",
+        "type": "string"
+      }
+    },
+    "required": [
+      "dx"
+    ],
+    "title": "reopen",
+    "type": "object"
+  },
+  "request_context_tab": {
+    "description": "Ask the context-tab agent to build one patient-context tab from the records.\n\nUse this when a document or lab set bears on a candidate and no tab\nfor it exists yet. The number of calls is capped by this package's\nconfig. Existing tabs stay; this adds at most one more.\n\nExample: {\"kind\": \"patient_context\", \"focus\": \"labs\"}",
+    "properties": {
+      "focus": {
+        "default": "",
+        "title": "Focus",
+        "type": "string"
+      },
+      "kind": {
+        "default": "patient_context",
+        "title": "Kind",
+        "type": "string"
+      }
+    },
+    "title": "request_context_tab",
+    "type": "object"
+  },
+  "standard_statement": {
+    "description": "Look up a standard ECG statement by id, alias, or wording.\n\nPrefer the returned statement text only when it clearly describes the\nfinding. Otherwise use the KB node name. Aliases are candidate\nmappings; the result says when they are unreviewed.\n\nExample: {\"query\": \"X\"}",
+    "properties": {
+      "query": {
+        "title": "Query",
+        "type": "string"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "title": "standard_statement",
+    "type": "object"
+  },
+  "submit_report": {
+    "description": "Run code checks, infer the overlay, and commit the report.\n\nExample: {}",
+    "properties": {},
+    "title": "submit_report",
+    "type": "object"
+  },
+  "view_report": {
+    "description": "Show the full rendered draft with code-owned sections.\n\nExample: {}",
+    "properties": {},
+    "title": "view_report",
+    "type": "object"
+  },
+  "wait_for": {
+    "description": "Hold A's question until B finishes, then resume A with B's result.\n\nRegisters a wait edge A→B. If that edge would close a loop, the wait is\nnot registered and the tool returns B's findings so the lead can answer A\nnow. Workers stay suspended.\n\nExample: {\"dx_a\": \"Anterior_Ischaemia\", \"on\": \"Conduction_Block\"}\nExample: {\"dx_a\": \"Long_QT\", \"on\": \"Right_Bundle_Branch_Block\"}",
+    "properties": {
+      "dx_a": {
+        "title": "Dx A",
+        "type": "string"
+      },
+      "on": {
+        "title": "On",
+        "type": "string"
+      }
+    },
+    "required": [
+      "dx_a",
+      "on"
+    ],
+    "title": "wait_for",
+    "type": "object"
+  },
+  "wait_for_workers": {
+    "description": "Wait until every started diagnosis worker is done, then return what changed.\n\nStarts open-row workers on the first call. Blocks, inside this one\ncall, until no worker is left running: each has a result, an error,\nwas cancelled, hit the configured wall-clock limit (it is then marked\ntimed_out), or paused with a question for you. It does not return when\nthe first worker finishes. A worker you resume joins the next wait. The\nresult lists those workers (results, questions, or ids) in one delta\nwith the counts finished, failed and still_running; results you already\nreceived are not repeated. When every worker is finished and each\nresult was delivered, the result is {\"all_workers_finished\": true,\n\"finished\": N, \"failed\": F, \"undelivered\": 0, \"message\": \"...\"}.\n\nExample: {}\nExample: {\"workers\": [{\"id\": \"tree:Sinus_Rhythm\", \"diagnosis\": \"Sinus_Rhythm\", \"state\": \"done\", \"verdict\": \"present\"}], \"finished\": 1, \"failed\": 0, \"still_running\": 0, \"done\": true, \"message\": \"All 1 worker is finished. Nothing is running. Continue with your decisions.\"}",
+    "properties": {},
+    "title": "wait_for_workers",
+    "type": "object"
+  },
+  "worker_status": {
+    "description": "Show every diagnosis worker: diagnosis, wave, state, verdict, and last event time.\n\nA table of all workers, not a delta. Open rows that still have no worker\nare started in KB-link waves, and it waits exactly as wait_for_workers\ndoes, until every started worker is settled. State is running,\nsuspended (with its question), done, error, timed_out or cancelled;\nsettled rows carry their verdict, reasoning, question or error, and\nlast_event_at. The counts finished, failed and still_running follow.\nWhen every worker is finished and each result was already delivered, the\nresult is {\"all_workers_finished\": true, \"finished\": N, \"failed\": F,\n\"undelivered\": 0, \"message\": \"...\"}; the message says nothing is running.\n\nExample: {}\nExample: {\"workers\": [{\"id\": \"tree:Sinus_Rhythm\", \"diagnosis\": \"Sinus_Rhythm\", \"state\": \"done\", \"verdict\": \"present\", \"last_event_at\": \"2026-12-02T11:12:04+00:00\"}], \"finished\": 1, \"failed\": 0, \"still_running\": 0, \"done\": true}\nExample: {\"workers\": [], \"start_error\": \"RuntimeError: worker fan-out failed\"}",
+    "properties": {},
+    "title": "worker_status",
+    "type": "object"
+  },
+  "write_report": {
+    "description": "Replace Findings or Conclusion and return a preview with resolved refs.\n\nMeasured values must be written as tokens such as\n``{{value feature=qrs_duration lead=V1}}``. The section is not saved\nuntil this call passes.\n\nExample: {\"section\": \"findings\", \"markdown\": \"QRS duration {{value feature=qrs_duration lead=V1}} [E1].\"}",
+    "properties": {
+      "markdown": {
+        "title": "Markdown",
+        "type": "string"
+      },
+      "section": {
+        "title": "Section",
+        "type": "string"
+      }
+    },
+    "required": [
+      "section",
+      "markdown"
+    ],
+    "title": "write_report",
+    "type": "object"
+  }
+}

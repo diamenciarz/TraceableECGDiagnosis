@@ -1,0 +1,71 @@
+.venv/
+.env
+__pycache__/
+**/__pycache__/
+# data/graph_building/runs
+*.py[cod]
+*$py.class
+.pytest_cache/
+mutants/
+apps/viewer/reports/
+apps/viewer/.stryker-tmp/
+.ipynb_checkpoints/
+node_modules/
+dist/
+apps/viewer/vite.config.js
+apps/viewer/vite.config.d.ts
+*.tsbuildinfo
+logs/
+data/staff_III/
+data/evaluation/*
+!data/evaluation/delineation_experiments/
+!data/evaluation/delineation_experiments/**
+data/uploaded/**/signal
+data/uploaded/live/
+data/generated/
+data/backups/
+# Builder section-embedding index (machine-generated; model name + section-text hash).
+data/generated/section_embedding_index/
+.deepeval/
+.DS_Store
+Thumbs.db
+
+# Demo KB patch/stamp are committed; generated sex-enum run is local-only.
+!data/demo/kb/
+data/graph_building/runs/run_20261028_175641_sex_enum/
+
+
+# ---------------------------------------------------------------------------
+# Public release: local-only knowledge bases, literature and run outputs.
+# Drop your own KBs / sources here; git never tracks or uploads them.
+# ---------------------------------------------------------------------------
+# Knowledge bases (GraphML graphs + provenance/stamp sidecars)
+*.graphml
+*.graphml.*
+data/graph_building/runs/
+data/graph_building/archivized_runs/
+data/graph_building/archived_runs/
+data/graph_building/*/
+!data/graph_building/agents/
+data/kb/
+data/knowledge_bases/
+data/demo/kb/
+**/kb_stamp.json
+**/provenance.json
+# Literature sources (PDFs, scans, extracted verbatim text)
+*.pdf
+book_documents.jsonl
+data/literature/*
+!data/literature/extractor_defaults/
+# Run records, uploads and generated outputs
+data/uploaded/
+data/generated/
+data/splits/
+data/backups/
+data/evaluation/
+data/demo/*/generated/
+data/datasets/migration-*.json
+# Local secrets
+.env
+.env.*
+!.env.example

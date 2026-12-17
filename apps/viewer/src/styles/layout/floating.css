@@ -1,0 +1,77 @@
+.floating-left,
+.floating-right,
+.floating-legend {
+  position: absolute;
+  z-index: 25;
+}
+
+.floating-left {
+  top: 76px;
+  left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.floating-right {
+  top: 76px;
+  right: min(34vw, 320px);
+}
+
+.floating-legend {
+  right: 0;
+  left: auto;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.floating-legend.is-collapsed {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.graph-side-drawer {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  max-width: 100%;
+  pointer-events: auto;
+}
+
+.graph-side-drawer-toggle {
+  flex: 0 0 22px;
+  width: 22px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-right: 0;
+  border-radius: 10px 0 0 10px;
+  background: rgba(13, 20, 24, 0.92);
+  color: #d7e7f6;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.graph-side-drawer-body {
+  width: 120px;
+  overflow: hidden;
+  transition: width 200ms ease;
+}
+
+.graph-side-drawer.is-stowed .graph-side-drawer-body {
+  width: 0;
+}
+
+.graph-side-drawer-body > * {
+  width: 120px;
+  box-sizing: border-box;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}

@@ -1,0 +1,5 @@
+age: 48
+sex: M
+
+Admission note
+He has been admitted for a planned procedure on his heart arteries. He had a heart attack several years ago. Today he has no chest pain, breathlessness or sweating. Blood pressure is 128/78 mmHg and the pulse is 68 per minute.

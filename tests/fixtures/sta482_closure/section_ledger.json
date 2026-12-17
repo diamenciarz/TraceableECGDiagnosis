@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "sections": {
+  "ECG_Emergency_Decision_Making/V1/10": {
+   "section_id": "ECG_Emergency_Decision_Making/V1/10",
+   "status": "done",
+   "node_ids": [
+    "inferior_vessel_localization_context",
+    "lcx_inferior_st_vector"
+   ],
+   "digest": "CX occlusion perfuses the posterolateral LV and is associated with a lead-II-directed ST vector, greater ST elevation in II than III, and an isoelectric or elevated ST segment in I. V4R is helpful when ST elevation heights in II and III are equal.",
+   "questions": [],
+   "open_conflicts": [],
+   "conflict_pointers": [],
+   "revisit_count": 0,
+   "ask_count": 1,
+   "visits": [],
+   "failure_reason": "",
+   "reason": "",
+   "folded_into": "",
+   "folded_headings": []
+  },
+  "ECG_Emergency_Decision_Making/V1/11": {
+   "section_id": "ECG_Emergency_Decision_Making/V1/11",
+   "status": "in_progress",
+   "node_ids": [],
+   "digest": "Heading only, no text: Determining the Site of Occlusion in the Coronary Artery > INFEROPOSTERIOR ST SEGMENT ELEVATION MI > RV Involvement. Folded into ECG_Emergency_Decision_Making/V1/12.",
+   "questions": [
+    {
+     "question": "What diagnostic knowledge does this section contain?",
+     "answer": "not_found_here",
+     "finding": "",
+     "finding_ids": [],
+     "node_ids": [],
+     "answered_version": 577,
+     "answered_by": "worker-144"
+    }
+   ],
+   "open_conflicts": [],
+   "conflict_pointers": [],
+   "revisit_count": 1,
+   "ask_count": 1,
+   "visits": [
+    {
+     "id": "v1",
+     "kind": "revisit",
+     "questions": [
+      "What diagnostic knowledge does this section contain?"
+     ],
+     "worker_ids": [
+      "worker-144"
+     ],
+     "call_id": "call_7c89dc9b7634405883329be487afb238",
+     "started_at": "2026-12-02T22:23:32.157452+00:00",
+     "ended_at": "2026-12-02T22:23:32.157452+00:00",
+     "turn": 49
+    }
+   ],
+   "failure_reason": "",
+   "reason": "heading_only",
+   "folded_into": "ECG_Emergency_Decision_Making/V1/12",
+   "folded_headings": []
+  },
+  "ECG_Emergency_Decision_Making/V1/12": {
+   "section_id": "ECG_Emergency_Decision_Making/V1/12",
+   "status": "done",
+   "node_ids": [
+    "inferior_vessel_localization_context"
+   ],
+   "digest": "In inferoposterior ischemia with RV involvement, ST elevation and a positive T wave in V4R indicates proximal RCA occlusion before the RV branch. The finding also identifies significant risk of advanced AV nodal block.",
+   "questions": [],
+   "open_conflicts": [],
+   "conflict_pointers": [],
+   "revisit_count": 0,
+   "ask_count": 1,
+   "visits": [],
+   "failure_reason": "",
+   "reason": "",
+   "folded_into": "",
+   "folded_headings": [
+    {
+     "section_id": "ECG_Emergency_Decision_Making/V1/11",
+     "title": "Determining the Site of Occlusion in the Coronary Artery > INFEROPOSTERIOR ST SEGMENT ELEVATION MI > RV Involvement"
+    }
+   ]
+  },
+  "ECG_Emergency_Decision_Making/V1/82": {
+   "section_id": "ECG_Emergency_Decision_Making/V1/82",
+   "status": "done",
+   "node_ids": [],
+   "digest": "The section text is empty and contains no diagnostic knowledge.",
+   "questions": [],
+   "open_conflicts": [],
+   "conflict_pointers": [],
+   "revisit_count": 1,
+   "ask_count": 1,
+   "visits": [],
+   "failure_reason": "",
+   "reason": "heading_only",
+   "folded_into": "ECG_Emergency_Decision_Making/V1/83",
+   "folded_headings": []
+  }
+ },
+ "handoffs": []
+}

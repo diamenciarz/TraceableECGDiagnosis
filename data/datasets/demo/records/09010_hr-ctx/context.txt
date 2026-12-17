@@ -1,0 +1,10 @@
+age: 61
+sex: male
+
+Emergency department note
+Seen in the emergency department with two days of sharp pain on the left side of the chest that began after he moved furniture.
+The pain is not brought on by walking or exertion.
+No breathlessness, sweating or fainting.
+Treated high blood pressure, non-smoker.
+Heart sounds normal, no rub.
+Blood pressure 134/80 mmHg, pulse 64 per minute.

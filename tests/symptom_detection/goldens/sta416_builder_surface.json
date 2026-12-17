@@ -1,0 +1,2721 @@
+{
+  "tools": {
+    "add_citation": {
+      "description": "Cite another section on a node without changing its criterion.\nExample: {\"node_id\":\"inferior_st_elevation\",\"findings\":[\"worker-002/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "node_id": {
+            "description": "Existing node id.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "add_task": {
+      "description": "Add a task. status starts open. Use this for work planned more than one turn ahead.\nExample: {\"title\":\"Encode the AV block chapter\",\"notes\":\"After the inferior MI tree.\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "notes": {
+            "description": "Optional detail. Default empty.",
+            "type": "string"
+          },
+          "title": {
+            "description": "What to do, one short line.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "type": "object"
+      }
+    },
+    "apply_global_rule": {
+      "description": "Apply a recorded global rule to one node. old is optional; code reads the current value.\nExample: {\"node_id\":\"inferior_st_elevation\",\"rule_id\":\"lead_threshold_mm\",\"field\":\"formula\",\"new\":\"ST_deviation_J_point_lead_II > 1\",\"findings\":[\"worker-001/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "description": "description: human comment. formula: computable expression. text: Qualifier prose. When the tool allows omitting field, the default is formula for ECG/Patient/Rule, text for Qualifier, description for Diagnosis.",
+            "enum": [
+              "description",
+              "formula",
+              "text"
+            ],
+            "type": "string"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "new": {
+            "description": "Replacement value for that field after applying the rule.",
+            "type": "string"
+          },
+          "node_id": {
+            "description": "Existing node id.",
+            "type": "string"
+          },
+          "old": {
+            "description": "Optional previous value. Code reads the current value when omitted.",
+            "type": "string"
+          },
+          "rule_id": {
+            "description": "Id from list_global_rules, a lowercase slug.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id",
+          "rule_id",
+          "field",
+          "new",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "ask_sections": {
+      "description": "Dispatch section workers. Each request needs section_id. questions are strings or {question, node_ids}. Phrase the question as a question; pass extra context as context_sections / context_findings ids. reason is required when re-asking a done section. Returns finding ids, statements, relation, target, and existing nodes that already cover a finding. When a listed node covers the finding, add those sources to that node.\nExample: {\"requests\":[{\"section_id\":\"V1/18\",\"questions\":[{\"question\":\"What diagnostic criterion does this section state?\",\"node_ids\":[\"inferior_st_elevation\"]}],\"context_sections\":[\"V1/19\"],\"context_findings\":[\"worker-012/f3\"]}]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "requests": {
+            "description": "One or more section requests. Each needs section_id; questions are strings or {question, node_ids}; context_sections and context_findings are id lists; reason is required when re-asking a done section.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "context_findings": {
+                  "description": "Other workers' finding ids to attach as read-only context.",
+                  "items": {
+                    "description": "A finding id such as worker-012/f3.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "context_sections": {
+                  "description": "Other section ids to attach as read-only context. The lead chooses; code attaches none automatically.",
+                  "items": {
+                    "description": "A section id from list_sections, such as V1/19.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "questions": {
+                  "description": "Questions for this section. Omit on a first visit to use the default question.",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "description": "The question to ask about this section. Phrase it as a question; do not state findings or values.",
+                        "type": "string"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "node_ids": {
+                            "description": "Graph ids named for this question; code fills Name, formula, description.",
+                            "items": {
+                              "description": "A graph node id already on the graph or in the draft.",
+                              "type": "string"
+                            },
+                            "type": "array"
+                          },
+                          "question": {
+                            "description": "What to ask about this section. Phrase it as a question; pass findings as context_findings ids.",
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "question"
+                        ],
+                        "type": "object"
+                      }
+                    ],
+                    "description": "A question string, or an object with question and optional node_ids. Extra context is ids on the request."
+                  },
+                  "type": "array"
+                },
+                "reason": {
+                  "description": "Required when re-asking a done section. Why it is being opened again.",
+                  "type": "string"
+                },
+                "section_id": {
+                  "description": "Citation id from list_sections or find_sections, file/version/index.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "section_id"
+              ],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "requests"
+        ],
+        "type": "object"
+      }
+    },
+    "create_checkpoint": {
+      "description": "Save a full resume snapshot after a coherent set of diagnoses.\nExample: {\"label\":\"dx_inferior\",\"note\":\"Inferior MI tree written.\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "description": "Snapshot label, for example dx_inferior or final.",
+            "type": "string"
+          },
+          "note": {
+            "description": "Optional comment stored with the snapshot. Default empty.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "type": "object"
+      }
+    },
+    "decide_finding": {
+      "description": "Record what you did with one finding. decision is created, merged_into, conflict_resolved, related, or rejected. created and merged_into also come from writes that cite the finding. A rejection is refused without a reason.\nExample: {\"finding_id\":\"worker-001/f2\",\"decision\":\"rejected\",\"reason\":\"A label list, not a criterion.\"}",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "finding_id": {
+            "type": "string",
+            "description": "Id returned by ask_sections, such as worker-001/f1."
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "created",
+              "merged_into",
+              "conflict_resolved",
+              "related",
+              "rejected"
+            ],
+            "description": "created: wrote a new node from this finding. merged_into: cited it on an existing node. conflict_resolved: used resolve_conflict. related: linked it without changing the criterion. rejected: will not encode it."
+          },
+          "node_id": {
+            "type": "string",
+            "description": "Node written or kept, when there is one. Omit when rejected."
+          },
+          "reason": {
+            "type": "string",
+            "description": "Required with rejected: one line on why you will not encode this finding. Stored with the finding and shown by read_findings. Optional for other decisions."
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "finding_id",
+          "decision"
+        ]
+      }
+    },
+    "delete_memory": {
+      "description": "Delete the notes in one category.\nExample: {\"category\":\"general\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "description": "Category to delete.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "category"
+        ],
+        "type": "object"
+      }
+    },
+    "delete_node": {
+      "description": "Delete literature nodes. A builtin id is an error line; other ids in the call still delete.\nExample: {\"node_ids\":[\"stale_pattern\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_ids": {
+            "anyOf": [
+              {
+                "description": "A literature node id on the graph.",
+                "type": "string"
+              },
+              {
+                "items": {
+                  "description": "A literature node id on the graph.",
+                  "type": "string"
+                },
+                "minItems": 1,
+                "type": "array"
+              }
+            ],
+            "description": "One literature node id, or a list of them, to delete. A builtin id is an error line; other ids in the call still delete."
+          }
+        },
+        "required": [
+          "node_ids"
+        ],
+        "type": "object"
+      }
+    },
+    "describe_ecg_features": {
+      "description": "List builtin ECG features a formula may name. Covers every builtin ECG id. 17 families: 10 whole-ECG (one node, id is the family name): heart_rate, hr_min, hr_max, PR_interval, RR_interval, QRS_duration, QT_interval, JT_interval, QTc_Bazett, QTc_Fridericia. 7 per-lead with id {family}_lead_{lead}: ST_deviation_J_point, ST_deviation_60ms, ST_deviation_80ms, P_amplitude, R_amplitude, S_amplitude, T_amplitude. Omit family for one line per family (unit, datatype, lead scope, the leads that exist, one example id). A family name lists that family's ids. V3R, V4R, V7, V8, V9, and posterior leads are not families; those criteria are Qualifiers.\nExample: {}\nExample: {\"family\":\"ST_deviation_J_point\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "family": {
+            "default": "",
+            "description": "Omit or pass an empty string for one line per family (unit, datatype, lead scope, one example id). A family name lists that family's node ids. Default empty. Allowed families: heart_rate, hr_min, hr_max, PR_interval, RR_interval, QRS_duration, QT_interval, JT_interval, QTc_Bazett, QTc_Fridericia, ST_deviation_J_point, ST_deviation_60ms, ST_deviation_80ms, P_amplitude, R_amplitude, S_amplitude, T_amplitude.",
+            "enum": [
+              "",
+              "heart_rate",
+              "hr_min",
+              "hr_max",
+              "PR_interval",
+              "RR_interval",
+              "QRS_duration",
+              "QT_interval",
+              "JT_interval",
+              "QTc_Bazett",
+              "QTc_Fridericia",
+              "ST_deviation_J_point",
+              "ST_deviation_60ms",
+              "ST_deviation_80ms",
+              "P_amplitude",
+              "R_amplitude",
+              "S_amplitude",
+              "T_amplitude"
+            ],
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "discard_draft": {
+      "description": "Clear the draft without writing the graph. No arguments.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "fail_sections": {
+      "description": "Fail one or more sections and store each reason. Undecided findings from each section are rejected; each result lists how many and which ids. Returns one result per item.\nExample: {\"items\":[{\"section_id\":\"Demo_Source/V1/1\",\"reason\":\"The section is only a figure caption.\"}]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "items": {
+            "description": "One or more sections to fail, each with section_id and reason.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "reason": {
+                  "description": "Why this section cannot be encoded.",
+                  "type": "string"
+                },
+                "section_id": {
+                  "description": "Section citation id to fail.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "section_id",
+                "reason"
+              ],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "type": "object"
+      }
+    },
+    "feedback": {
+      "description": "Record three notes once, with save_graph when you can. capabilities: a tool or behaviour that would have made this run easier. repeatability: how a later run on these sources could build a more similar graph. context: problems that came from information missing before the run.\nExample: {\"capabilities\":\"Nothing missing.\",\"repeatability\":\"The same section order and the same node ids would match this graph.\",\"context\":\"Nothing missing.\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "capabilities": {
+            "description": "A tool or behaviour that would have made this run easier, or that nothing was missing.",
+            "type": "string"
+          },
+          "context": {
+            "description": "Gaps in what we should have told you before the run, or that nothing was missing.",
+            "type": "string"
+          },
+          "repeatability": {
+            "description": "How a later run on these sources could build a more similar graph.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "capabilities",
+          "repeatability",
+          "context"
+        ],
+        "type": "object"
+      }
+    },
+    "find_sections": {
+      "description": "Search literature. match topic is for a topic or idea (BM25 plus embeddings). match term is for a name or term the source may spell differently. match exact is a verbatim phrase. Returns section ids; pass an id to ask_sections.\nExample: {\"query\":\"inferior ST elevation\",\"match\":\"topic\",\"top_k\":3}\nExample: {\"query\":\"RCA occlusion\",\"match\":\"term\",\"top_k\":3}\nExample: {\"query\":\"ST elevation in lead III\",\"match\":\"exact\",\"top_k\":3}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "description": "Optional literature file name. Omit to search every enabled file.",
+            "type": "string"
+          },
+          "match": {
+            "description": "topic: a topic or idea (BM25 plus embeddings). term: a name that may be spelled differently. exact: a verbatim phrase.",
+            "enum": [
+              "topic",
+              "term",
+              "exact"
+            ],
+            "type": "string"
+          },
+          "query": {
+            "description": "Topic, term, or verbatim phrase, depending on match.",
+            "type": "string"
+          },
+          "top_k": {
+            "default": 3,
+            "description": "How many sections to return. Default 3. Maximum 10.",
+            "type": "integer"
+          },
+          "version": {
+            "description": "Optional stored edition such as V1. Requires file.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query",
+          "match"
+        ],
+        "type": "object"
+      }
+    },
+    "finish_sections": {
+      "description": "Close one or more sections after every finding from each has a decision. node_ids and digest are derived per section. A Rule sourced from a section that has no results_in edge is refused for that section. Returns one result per section_id.\nExample: {\"section_ids\":[\"Demo_Source/V1/1\",\"Demo_Source/V1/2\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "section_ids": {
+            "description": "Sections to close after every finding from each has a decision.",
+            "items": {
+              "description": "A section citation id whose findings all have a decision.",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "section_ids"
+        ],
+        "type": "object"
+      }
+    },
+    "get_graph_summary": {
+      "description": "Node and edge counts by type.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "get_node_details": {
+      "description": "Return stored node fields plus predecessors and successors. Each neighbour is {id, relationship, sources} for that edge. A missing id is an error entry.\nExample: {\"node_ids\":[\"inferior_st_elevation\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_ids": {
+            "anyOf": [
+              {
+                "description": "A graph node id.",
+                "type": "string"
+              },
+              {
+                "items": {
+                  "description": "A graph node id.",
+                  "type": "string"
+                },
+                "minItems": 1,
+                "type": "array"
+              }
+            ],
+            "description": "One node id, or a list of them. A missing id is an error entry."
+          }
+        },
+        "required": [
+          "node_ids"
+        ],
+        "type": "object"
+      }
+    },
+    "link_cross_reference": {
+      "description": "Add an edge because one section refers to another. findings: referring id then referred id.\nExample: {\"from\":\"rule_suspected_rca_inferior_occlusion\",\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"results_in\",\"findings\":[\"worker-001/f1\",\"worker-001/f2\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "findings": {
+            "description": "Two finding ids: referring section, then referred section.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "from": {
+            "description": "Start node id (the referring node).",
+            "type": "string"
+          },
+          "relationship": {
+            "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+            "enum": [
+              "derived_from",
+              "triggers",
+              "results_in",
+              "qualifies",
+              "subtype_of"
+            ],
+            "type": "string"
+          },
+          "to": {
+            "description": "End node id (the referred node).",
+            "type": "string"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "relationship",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "list_files": {
+      "description": "List enabled literature files with current_version, available_versions, and citation_prefix.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "list_global_rules": {
+      "description": "List builder rules. Each row has id, scope, status, statement, and applies_to.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "list_nodes": {
+      "description": "List node ids and types. node_type ECG, Patient, Diagnosis, Rule, or Qualifier; omit it for every type. with_formula true returns formula rows (label, type, formula) the way list_formulas used to.\nExample: {\"node_type\":\"Diagnosis\"}\nExample: {\"with_formula\":true}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_type": {
+            "default": "",
+            "description": "ECG, Patient, Rule, Diagnosis, or Qualifier. Omit or pass an empty string for every type. Default empty.",
+            "enum": [
+              "",
+              "ECG",
+              "Patient",
+              "Rule",
+              "Diagnosis",
+              "Qualifier"
+            ],
+            "type": "string"
+          },
+          "with_formula": {
+            "default": false,
+            "description": "If true, only nodes that have a formula, each row with label, type, and formula. Default false.",
+            "type": "boolean"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "list_sections": {
+      "description": "List section ids, titles, heading path, neighbours, and table/box/figure. Pass a section id to ask_sections.\nExample: {\"file\":\"Demo_Source\",\"version\":\"V1\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "description": "Literature file name. Omit or pass an empty string to list every enabled file. Default empty.",
+            "type": "string"
+          },
+          "version": {
+            "description": "Stored edition such as V1. Requires file. Default is that file's current_version.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "list_tasks": {
+      "description": "List the run task list. status is open, in_progress, done, or cancelled; omit it for every status.\nExample: {\"status\":\"open\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "status": {
+            "default": "",
+            "description": "open: not started. in_progress: underway. done: finished. cancelled: dropped. Omit or pass an empty string for every status. Default empty.",
+            "enum": [
+              "",
+              "open",
+              "in_progress",
+              "done",
+              "cancelled"
+            ],
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "merge_nodes": {
+      "description": "Merge two same-type literature nodes into one. Builtins cannot be merged.\nExample: {\"node_ids\":[\"rate_low\",\"rate_high\"],\"new_node_id\":\"rate_band\",\"Name\":\"Rate Band\",\"new_description\":\"Heart rate in the cited band.\",\"thoughts\":\"The two thresholds describe one band.\",\"findings\":[\"worker-001/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "Name": {
+            "description": "Canvas title. Omit or pass empty to keep or derive a title.",
+            "type": "string"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "new_description": {
+            "description": "Human comment for the merged node.",
+            "type": "string"
+          },
+          "new_node_id": {
+            "description": "Snake_case id of the merged node.",
+            "type": "string"
+          },
+          "node_ids": {
+            "description": "The two same-type literature node ids to merge.",
+            "items": {
+              "description": "A literature node id of the same type as the other.",
+              "type": "string"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "thoughts": {
+            "description": "How this write used the cited sections.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_ids",
+          "new_node_id",
+          "new_description",
+          "thoughts",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "query_node_names": {
+      "description": "Closest node ids and canvas Names for a query string.\nExample: {\"query\":\"inferior ST\",\"top_k\":3}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "query": {
+            "description": "Search text, not necessarily an existing id.",
+            "type": "string"
+          },
+          "top_k": {
+            "default": 3,
+            "description": "How many ids to return. Default 3.",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "type": "object"
+      }
+    },
+    "read_findings": {
+      "description": "Reload findings by section_id or id list when they left context. Returns id, statement, relation, target, and decision. Existing nodes that already cover a finding are listed for undecided findings; for a decided finding, call query_node_names to get candidate nodes. Call this when findings left context; finish_sections still needs a decision on each. A finding whose full text is still in this conversation comes back as a pointer row {id, pointer} that names the turn, plus only the fields that changed since; read that turn for the rest.\nExample: {\"section_id\":\"Demo_Source/V1/1\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "ids": {
+            "description": "Specific finding ids to reload. Omit when passing section_id.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "section_id": {
+            "description": "Citation id; returns every finding of that section. Omit when passing ids.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "read_history": {
+      "description": "Read history for one node or one edge. Returns typed entries. Set include_operations for low-level operations.\nExample: {\"node_id\":\"inferior_st_elevation\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "edge_to": {
+            "description": "When set, read the edge node_id -> edge_to instead of the node. Default empty.",
+            "type": "string"
+          },
+          "include_operations": {
+            "anyOf": [
+              {
+                "default": false,
+                "description": "True returns low-level operations and omits typed entries. Default false.",
+                "type": "boolean"
+              },
+              {
+                "description": "Also true when set to operations, yes, true, or 1. Other strings are treated as false. Integers are accepted: nonzero is true.",
+                "type": "string"
+              }
+            ],
+            "default": false,
+            "description": "False by default. True, operations, yes, true, or 1 returns low-level operations. Other values are treated as false. Integers are accepted: nonzero is true."
+          },
+          "node_id": {
+            "description": "Node id, or the start of an edge.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id"
+        ],
+        "type": "object"
+      }
+    },
+    "read_ledger": {
+      "description": "Counts per source file. The same compact view is injected each turn. Pass section_id for one entry.\nExample: {\"section_id\":\"Demo_Source/V1/1\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "section_id": {
+            "description": "One section citation id. Omit or pass empty to return the whole ledger. Default empty.",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "read_skill": {
+      "description": "Read an on-demand skill named in the skill index. Prefix skills are already in the system prompt. A skill that lists tools adds them to view for the rest of the run.\nExample: {\"skill_name\":\"audit_quality\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "skill_name": {
+            "description": "Skill slug from the skill index. On-demand V5 skills are default_build, audit_quality, revise_graph, and ecg_scripts; a run-local slug also works if that file exists.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "skill_name"
+        ],
+        "type": "object"
+      }
+    },
+    "record_conflict": {
+      "description": "Record an unresolved conflict on one section. summary is one short line. node_id is the graph node it concerns, when there is one.\nExample: {\"section_id\":\"Demo_Source/V1/1\",\"summary\":\"Two editions disagree on the ST threshold.\",\"node_id\":\"inferior_st_elevation\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_id": {
+            "description": "Graph node it concerns, when there is one.",
+            "type": "string"
+          },
+          "section_id": {
+            "description": "Section the conflict is in.",
+            "type": "string"
+          },
+          "summary": {
+            "description": "One short line.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "section_id",
+          "summary"
+        ],
+        "type": "object"
+      }
+    },
+    "record_global_rule": {
+      "description": "Record a source-wide or corpus-wide convention, with a citation. A new rule is proposed. An applied rule is left as it is.\nExample: {\"rule_id\":\"lead_threshold_mm\",\"statement\":\"ST elevation thresholds in this source are in millimetres.\",\"scope\":\"source\",\"applies_to\":[\"ST_deviation_J_point\"],\"findings\":[\"worker-001/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "applies_to": {
+            "description": "What the rule applies to, for example feature family names.",
+            "items": {
+              "description": "A short label such as ST_deviation_J_point.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "rule_id": {
+            "description": "Lowercase slug, letters digits and underscores, starting with a letter.",
+            "type": "string"
+          },
+          "scope": {
+            "description": "source: this literature file. corpus: every enabled file in this run.",
+            "enum": [
+              "source",
+              "corpus"
+            ],
+            "type": "string"
+          },
+          "statement": {
+            "description": "One sentence stating the convention.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule_id",
+          "statement",
+          "scope",
+          "applies_to",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "refine_criterion": {
+      "description": "Replace one criterion field. old is optional; code reads the current value.\nExample: {\"node_id\":\"inferior_st_elevation\",\"field\":\"formula\",\"new\":\"ST_deviation_J_point_lead_II > 1\",\"findings\":[\"worker-001/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "description": "description: human comment. formula: computable expression. text: Qualifier prose. When the tool allows omitting field, the default is formula for ECG/Patient/Rule, text for Qualifier, description for Diagnosis.",
+            "enum": [
+              "description",
+              "formula",
+              "text"
+            ],
+            "type": "string"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "new": {
+            "description": "Replacement value for that field.",
+            "type": "string"
+          },
+          "node_id": {
+            "description": "Existing node id.",
+            "type": "string"
+          },
+          "old": {
+            "description": "Optional previous value. Code reads the current value when omitted.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id",
+          "field",
+          "new",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "remove_from_draft": {
+      "description": "Remove node ids from the draft, then try to commit what remains.\nExample: {\"node_ids\":[\"stale_draft_node\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_ids": {
+            "anyOf": [
+              {
+                "description": "A node id currently in the draft.",
+                "type": "string"
+              },
+              {
+                "items": {
+                  "description": "A node id currently in the draft.",
+                  "type": "string"
+                },
+                "minItems": 1,
+                "type": "array"
+              }
+            ],
+            "description": "One draft node id, or a list of them, to drop from the draft."
+          }
+        },
+        "required": [
+          "node_ids"
+        ],
+        "type": "object"
+      }
+    },
+    "resolve_conflict": {
+      "description": "Resolve a disagreement between sources on one existing node. outcome is one_kept, several_kept, or rejected (object or string). several_kept is only for the same formula with different conditions.\nExample: {\"node_id\":\"inferior_st_elevation\",\"outcome\":{\"kind\":\"one_kept\",\"criterion\":\"ST_deviation_J_point_lead_II > 1\",\"quote_index\":0},\"reason\":\"The later edition restates the same threshold.\",\"field\":\"formula\",\"findings\":[\"worker-001/f1\",\"worker-002/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "description": "description: human comment. formula: computable expression. text: Qualifier prose. When the tool allows omitting field, the default is formula for ECG/Patient/Rule, text for Qualifier, description for Diagnosis.",
+            "enum": [
+              "description",
+              "formula",
+              "text"
+            ],
+            "type": "string"
+          },
+          "findings": {
+            "description": "At least two finding ids, one from each disagreeing source.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "node_id": {
+            "description": "Existing node id whose sources disagree.",
+            "type": "string"
+          },
+          "outcome": {
+            "anyOf": [
+              {
+                "description": "one_kept: keep one wording of the criterion. several_kept: keep the same formula with different conditions. rejected: drop the disputed claim.",
+                "enum": [
+                  "one_kept",
+                  "several_kept",
+                  "rejected"
+                ],
+                "type": "string"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "criterion": {
+                    "description": "The kept wording when kind is one_kept.",
+                    "type": "string"
+                  },
+                  "kept": {
+                    "description": "The wordings to keep when kind is several_kept. Each item is {criterion, optional conditions, optional quote_index}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "conditions": {
+                          "description": "Optional extra conditions on that criterion.",
+                          "type": "string"
+                        },
+                        "criterion": {
+                          "description": "The formula, description, or text to keep.",
+                          "type": "string"
+                        },
+                        "quote_index": {
+                          "description": "0-based index into the cited findings/quotes for this kept wording.",
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "kind": {
+                    "description": "one_kept: keep one wording of the criterion. several_kept: keep the same formula with different conditions. rejected: drop the disputed claim.",
+                    "enum": [
+                      "one_kept",
+                      "several_kept",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  "quote_index": {
+                    "description": "0-based index into the cited findings/quotes for the kept wording.",
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "kind"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "one_kept, several_kept, or rejected — a string, or an object with kind and the kept wording(s). several_kept is only for the same formula with different conditions."
+          },
+          "reason": {
+            "description": "Why this outcome was chosen.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id",
+          "outcome",
+          "reason",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "save_graph": {
+      "description": "Write the current graph to the run folder.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "show_subtree": {
+      "description": "Print one node and the nodes with an edge into it, walked recursively. A Qualifier is shown even when the formula does not name it.\nExample: {\"node_id\":\"suspected_rca_inferior_occlusion\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "node_id": {
+            "description": "Snake_case id of the root to print, walked along incoming edges.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id"
+        ],
+        "type": "object"
+      }
+    },
+    "split_node": {
+      "description": "Split one node into at least two new nodes. The original stays. Each part needs node_id, Name, and criterion. findings on the call and/or each part.\nExample: {\"node_id\":\"rate_band\",\"field\":\"formula\",\"findings\":[\"worker-001/f1\"],\"parts\":[{\"node_id\":\"rate_low\",\"Name\":\"Rate Low\",\"criterion\":\"heart_rate > 40\"},{\"node_id\":\"rate_high\",\"Name\":\"Rate High\",\"criterion\":\"heart_rate > 90\"}]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "description": "description: human comment. formula: computable expression. text: Qualifier prose. When the tool allows omitting field, the default is formula for ECG/Patient/Rule, text for Qualifier, description for Diagnosis.",
+            "enum": [
+              "description",
+              "formula",
+              "text"
+            ],
+            "type": "string"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "node_id": {
+            "description": "Original node id. It stays on the graph.",
+            "type": "string"
+          },
+          "parts": {
+            "description": "At least two new nodes. Each part needs node_id, Name, and criterion; optional conditions, field, and findings.",
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "Name": {
+                  "description": "Canvas title of this new node.",
+                  "type": "string"
+                },
+                "conditions": {
+                  "description": "Optional. Appended as 'criterion when conditions' for formula splits.",
+                  "type": "string"
+                },
+                "criterion": {
+                  "description": "Value written into the chosen field (formula, description, or text).",
+                  "type": "string"
+                },
+                "field": {
+                  "description": "description: human comment. formula: computable expression. text: Qualifier prose. When the tool allows omitting field, the default is formula for ECG/Patient/Rule, text for Qualifier, description for Diagnosis.",
+                  "enum": [
+                    "description",
+                    "formula",
+                    "text"
+                  ],
+                  "type": "string"
+                },
+                "findings": {
+                  "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+                  "items": {
+                    "description": "A finding id such as worker-001/f1.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "node_id": {
+                  "description": "New snake_case id.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "Name",
+                "criterion"
+              ],
+              "type": "object"
+            },
+            "minItems": 2,
+            "type": "array"
+          }
+        },
+        "required": [
+          "node_id",
+          "parts"
+        ],
+        "type": "object"
+      }
+    },
+    "supersede_edition": {
+      "description": "Move a citation onto a newer source version. findings are for the new quote; code chooses the old citation from the node's stored quotes.\nExample: {\"node_id\":\"inferior_st_elevation\",\"wording\":\"unchanged\",\"findings\":[\"worker-002/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "node_id": {
+            "description": "Existing node id.",
+            "type": "string"
+          },
+          "wording": {
+            "description": "unchanged: the new edition quotes the same wording. reworded: the new edition uses different wording for the same criterion.",
+            "enum": [
+              "unchanged",
+              "reworded"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "node_id",
+          "wording",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "update_task": {
+      "description": "Update a task. status is open, in_progress, done, or cancelled.\nExample: {\"task_id\":\"t1\",\"status\":\"done\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "notes": {
+            "description": "Optional replacement notes. Omit to leave notes unchanged.",
+            "type": "string"
+          },
+          "status": {
+            "description": "open: not started. in_progress: underway. done: finished. cancelled: dropped. Omit to leave status unchanged.",
+            "enum": [
+              "open",
+              "in_progress",
+              "done",
+              "cancelled"
+            ],
+            "type": "string"
+          },
+          "task_id": {
+            "description": "Id from list_tasks, such as t1.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "task_id"
+        ],
+        "type": "object"
+      }
+    },
+    "validate_graph": {
+      "description": "Hygiene report for the current graph.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "view_draft": {
+      "description": "Show every draft node with its fields, edges, and findings, plus the open problems. No arguments.\nExample: {}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    "write_ecg_script": {
+      "description": "Write an ECG script leaf whose compute(ecg) reads the waveform. action add is a new leaf; action modify replaces code on an existing script leaf. Read the ecg_scripts skill first. Same AST check and example-recording sandbox as before: numpy and math only; a failed add leaves no file and no node; a failed modify keeps the previous script. findings required.\nExample: {\"action\":\"add\",\"node_id\":\"v1_has_r\",\"Name\":\"V1 Has R\",\"feature_scope\":\"beat\",\"code\":\"def compute(ecg):\\n    return ecg.r_peak('V1') is not None\\n\",\"description\":\"R peak present in V1.\",\"thoughts\":\"The section asks for an R in V1 on each beat.\",\"findings\":[\"worker-001/f1\"]}\nExample: {\"action\":\"modify\",\"node_id\":\"v1_has_r\",\"Name\":\"V1 Has R\",\"feature_scope\":\"beat\",\"code\":\"def compute(ecg):\\n    return bool(ecg.r_peak('V1'))\\n\",\"description\":\"R peak present in V1.\",\"thoughts\":\"The section restates the same R-in-V1 check.\",\"findings\":[\"worker-002/f1\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "Name": {
+            "description": "Canvas title.",
+            "type": "string"
+          },
+          "action": {
+            "description": "add: define a new script leaf. modify: replace code on an existing script leaf.",
+            "enum": [
+              "add",
+              "modify"
+            ],
+            "type": "string"
+          },
+          "code": {
+            "description": "Python source that defines compute(ecg). numpy and math only.",
+            "type": "string"
+          },
+          "description": {
+            "description": "Short human comment.",
+            "type": "string"
+          },
+          "feature_scope": {
+            "description": "beat: one value per heartbeat id. recording: one value for the whole tracing.",
+            "enum": [
+              "beat",
+              "recording"
+            ],
+            "type": "string"
+          },
+          "findings": {
+            "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+            "items": {
+              "description": "A finding id such as worker-001/f1.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "node_id": {
+            "description": "Snake_case ECG id.",
+            "type": "string"
+          },
+          "thoughts": {
+            "description": "How this write used the cited sections.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "node_id",
+          "Name",
+          "feature_scope",
+          "code",
+          "description",
+          "thoughts",
+          "findings"
+        ],
+        "type": "object"
+      }
+    },
+    "write_handoff": {
+      "description": "Plan, next_step, and open_leanings before a context reset. Pass open_leanings as [\"none\"] when nothing is open.\nExample: {\"plan\":\"Finish the inferior MI tree, then the AV block chapter.\",\"next_step\":\"ask_sections on Demo_Source/V1/2\",\"open_leanings\":[\"none\"]}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "next_step": {
+            "description": "What to do after the reset, one line.",
+            "type": "string"
+          },
+          "open_leanings": {
+            "description": "Non-empty list of unfinished thoughts. Pass [\"none\"] when nothing is open.",
+            "items": {
+              "description": "One unfinished thought, or the token none.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "plan": {
+            "description": "Current plan, one line.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "plan",
+          "next_step",
+          "open_leanings"
+        ],
+        "type": "object"
+      }
+    },
+    "write_memory": {
+      "description": "Write a note the next prompt already includes. mode add appends; set replaces that category.\nExample: {\"note\":\"This source uses millimetres for ST elevation.\",\"category\":\"general\",\"mode\":\"add\"}",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "default": "general",
+            "description": "Groups the note. review is also stored on the graph for the reasoning agent. Default general.",
+            "type": "string"
+          },
+          "mode": {
+            "default": "add",
+            "description": "add: append this note to the category. set: replace that category with this note. Default add.",
+            "enum": [
+              "add",
+              "set"
+            ],
+            "type": "string"
+          },
+          "note": {
+            "description": "What this run learned that the graph and ledger do not show.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "note"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "propose_tree_v5": {
+    "description": "Patch this lead's one draft, then try to commit it. This is the write tool for nodes and edges. Every node and edge is checked first; if anything fails, nothing is written, the draft stays, and the reply lists each problem by JSON path.\n\nEach nodes item is one node. action is add or modify. add is a node that is not on the graph and not already in the draft. modify edits a node on the graph or a node that is only in the draft. Duplicate node_id entries merge (lists combine; a real conflict names the field). findings on add nodes: finding ids from ask_sections. thoughts once per call; a node may override. Do not pass findings on the call. Findings cited in the draft stay pending until commit.\n\nFormula variables must be labels (node ids) of nodes already on the graph or of other nodes in the same tree (this call or the draft). Example: a Rule may use inferior_st_elevation when that id is an ECG node in the same nodes list. String literals in comparisons are not variables; e.g. sex == 'F' names only the Patient id sex when sex has datatype string.\n\nAdd fields by type:\n- ECG: Name, datatype (float|int|str|bool), formula over ECG ids (describe_ecg_features lists them), description.\n- Patient: Name, datatype (bool|number|string), description; optional formula over Patient ids.\n- Rule: Name, formula over ECG/Patient/Rule/Diagnosis ids, description. A results_in edge is not required while in the draft; finish_sections refuses a Rule that still has none.\n- Diagnosis: Name, description.\n- Qualifier: Name, text, targets, effect {kind, how}, condition (boolean trigger list or text), description. Code writes qualifies edges from targets and triggers edges from a boolean condition. kind is adjust_input|override_result|enable_dx|disable_dx|interpret.\n\nEdges live on the node that owns them: incoming [{from, relationship}], outgoing [{to, relationship}], remove_edges [{from, to, relationship}]. relationship is derived_from|triggers|results_in|qualifies|subtype_of. Formula edges are added from the formula. To drop one edge, modify the node and pass it in remove_edges. To change an edge's type, remove it and add it back with the new relationship (same ends, new relationship). Deleting a node is delete_node, which stays in view. Dropping a draft entry without writing the graph is remove_from_draft.\nExample: {\"thoughts\":\"Encodes the cited inferior ST pattern as an ECG parent, a Rule, its Diagnosis, and the cited localisation caveat.\",\"nodes\":[{\"node_id\":\"inferior_st_elevation\",\"action\":\"add\",\"type\":\"ECG\",\"Name\":\"Inferior ST Elevation\",\"datatype\":\"bool\",\"formula\":\"ST_deviation_J_point_lead_II > 1 and ST_deviation_J_point_lead_III > 1 and ST_deviation_J_point_lead_aVF > 1\",\"description\":\"ST elevation in leads II, III and aVF.\",\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"suspected_rca_inferior_occlusion\",\"action\":\"add\",\"type\":\"Diagnosis\",\"Name\":\"Suspected RCA Occlusion in Inferior MI\",\"description\":\"Inferior ST elevation with an RCA-pattern ST vector.\",\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"rule_suspected_rca_inferior_occlusion\",\"action\":\"add\",\"type\":\"Rule\",\"Name\":\"Rule Suspected RCA Occlusion in Inferior MI\",\"formula\":\"inferior_st_elevation\",\"description\":\"The inferior ECG parent holds.\",\"incoming\":[{\"from\":\"inferior_st_elevation\",\"relationship\":\"triggers\"}],\"outgoing\":[{\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"results_in\"}],\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"inferior_culprit_caveat\",\"action\":\"add\",\"type\":\"Qualifier\",\"Name\":\"Inferior Culprit Localization Caveat\",\"text\":\"The limb-lead vector suggests the culprit artery; it does not prove it.\",\"targets\":[\"suspected_rca_inferior_occlusion\"],\"effect\":{\"kind\":\"interpret\",\"how\":\"The limb-lead vector is a localisation hint, not proof of the culprit.\"},\"condition\":{\"type\":\"boolean\",\"trigger\":[\"rule_suspected_rca_inferior_occlusion\"]},\"description\":\"Localisation caveat for the inferior diagnosis.\",\"findings\":[\"worker-001/f3\"]}]}\nExample: {\"thoughts\":\"The cited section no longer attaches the localisation caveat to this diagnosis.\",\"nodes\":[{\"node_id\":\"inferior_culprit_caveat\",\"action\":\"modify\",\"remove_edges\":[{\"from\":\"inferior_culprit_caveat\",\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"qualifies\"}]}]}\nExample: {\"thoughts\":\"The rule was linked with qualifies; the relationship is results_in. Remove the old edge and add it back with the new type.\",\"nodes\":[{\"node_id\":\"rule_suspected_rca_inferior_occlusion\",\"action\":\"modify\",\"remove_edges\":[{\"from\":\"rule_suspected_rca_inferior_occlusion\",\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"qualifies\"}],\"outgoing\":[{\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"results_in\"}]}]}",
+    "schema": {
+      "additionalProperties": false,
+      "properties": {
+        "nodes": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "Name": {
+                  "description": "Canvas title. Unique. Diagnosis names use book-title capitals.",
+                  "type": "string"
+                },
+                "action": {
+                  "description": "add: a node that is not on the graph and not already in the draft. modify: a node on the graph or only in the draft.",
+                  "enum": [
+                    "add",
+                    "modify"
+                  ],
+                  "type": "string"
+                },
+                "condition": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "trigger": {
+                          "description": "Node ids that trigger this Qualifier.",
+                          "items": {
+                            "description": "An ECG, Patient, Rule, Diagnosis, or text-condition Qualifier id.",
+                            "type": "string"
+                          },
+                          "type": "array"
+                        },
+                        "type": {
+                          "description": "Graph state switches this Qualifier on.",
+                          "enum": [
+                            "boolean"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "trigger"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "text": {
+                          "description": "Prose condition the reasoning agent judges.",
+                          "type": "string"
+                        },
+                        "type": {
+                          "description": "Needs judgement or patient-context documents.",
+                          "enum": [
+                            "text"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "boolean: trigger from ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier. text: prose that needs judgement. Code infers activation from this field."
+                },
+                "datatype": {
+                  "anyOf": [
+                    {
+                      "description": "ECG nodes: float, int, str, or bool.",
+                      "enum": [
+                        "float",
+                        "int",
+                        "str",
+                        "bool"
+                      ],
+                      "type": "string"
+                    },
+                    {
+                      "description": "Patient nodes: bool, number, or string. float and int are accepted as number.",
+                      "enum": [
+                        "bool",
+                        "number",
+                        "string"
+                      ],
+                      "type": "string"
+                    }
+                  ],
+                  "description": "ECG: float, int, str, or bool. Patient: bool, number, or string. Patient also accepts float and int as number."
+                },
+                "description": {
+                  "description": "Short human comment. Required on ECG, Patient, Rule, Diagnosis add.",
+                  "type": "string"
+                },
+                "effect": {
+                  "additionalProperties": false,
+                  "description": "What this Qualifier changes. kind plus one prose line. Code does not apply the effect.",
+                  "properties": {
+                    "how": {
+                      "description": "One prose line the reasoning worker reads. Code does not apply it.",
+                      "type": "string"
+                    },
+                    "kind": {
+                      "description": "adjust_input: change how an ECG or Patient input is read. override_result: change a Rule result. enable_dx: allow a diagnosis the engine did not fire. disable_dx: leave a diagnosis undetermined. interpret: mention a cause or reading without changing scored truth.",
+                      "enum": [
+                        "adjust_input",
+                        "override_result",
+                        "enable_dx",
+                        "disable_dx",
+                        "interpret"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "how"
+                  ],
+                  "type": "object"
+                },
+                "findings": {
+                  "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+                  "items": {
+                    "description": "A finding id such as worker-001/f1.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "formula": {
+                  "description": "ECG/Rule required on add. Patient optional. Names other graph ids.",
+                  "type": "string"
+                },
+                "incoming": {
+                  "description": "Edges into this node. Each item is {from, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "from": {
+                        "description": "Start node id. The source of this incoming edge.",
+                        "type": "string"
+                      },
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "from",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "node_id": {
+                  "description": "Snake_case graph id.",
+                  "type": "string"
+                },
+                "outgoing": {
+                  "description": "Edges out of this node. Each item is {to, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      },
+                      "to": {
+                        "description": "End node id. The destination of this outgoing edge.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "to",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "remove_edges": {
+                  "description": "Existing edges to drop. Each item is {from, to, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "from": {
+                        "description": "Start node id of the edge to drop.",
+                        "type": "string"
+                      },
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      },
+                      "to": {
+                        "description": "End node id of the edge to drop.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "from",
+                      "to",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "subject_key": {
+                  "description": "Patient leaf JSON key. Defaults to node_id when omitted.",
+                  "type": "string"
+                },
+                "targets": {
+                  "description": "Node ids this Qualifier affects (ECG feature, Rule, or Diagnosis). Code writes qualifies edges from this list.",
+                  "items": {
+                    "description": "A host node id.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "text": {
+                  "description": "Qualifier prose. Required on Qualifier add.",
+                  "type": "string"
+                },
+                "thoughts": {
+                  "description": "Override the call-level thoughts for this node.",
+                  "type": "string"
+                },
+                "type": {
+                  "description": "ECG: tracing formula or script. Patient: subject leaf or formula. Rule: formula that mixes parents. Diagnosis: named condition. Qualifier: cited prose for the reasoning agent. Required on add.",
+                  "enum": [
+                    "ECG",
+                    "Patient",
+                    "Rule",
+                    "Diagnosis",
+                    "Qualifier"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "action"
+              ],
+              "type": "object"
+            },
+            {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "Name": {
+                    "description": "Canvas title. Unique. Diagnosis names use book-title capitals.",
+                    "type": "string"
+                  },
+                  "action": {
+                    "description": "add: a node that is not on the graph and not already in the draft. modify: a node on the graph or only in the draft.",
+                    "enum": [
+                      "add",
+                      "modify"
+                    ],
+                    "type": "string"
+                  },
+                  "condition": {
+                    "anyOf": [
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "trigger": {
+                            "description": "Node ids that trigger this Qualifier.",
+                            "items": {
+                              "description": "An ECG, Patient, Rule, Diagnosis, or text-condition Qualifier id.",
+                              "type": "string"
+                            },
+                            "type": "array"
+                          },
+                          "type": {
+                            "description": "Graph state switches this Qualifier on.",
+                            "enum": [
+                              "boolean"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "type",
+                          "trigger"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "text": {
+                            "description": "Prose condition the reasoning agent judges.",
+                            "type": "string"
+                          },
+                          "type": {
+                            "description": "Needs judgement or patient-context documents.",
+                            "enum": [
+                              "text"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "type",
+                          "text"
+                        ],
+                        "type": "object"
+                      }
+                    ],
+                    "description": "boolean: trigger from ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier. text: prose that needs judgement. Code infers activation from this field."
+                  },
+                  "datatype": {
+                    "anyOf": [
+                      {
+                        "description": "ECG nodes: float, int, str, or bool.",
+                        "enum": [
+                          "float",
+                          "int",
+                          "str",
+                          "bool"
+                        ],
+                        "type": "string"
+                      },
+                      {
+                        "description": "Patient nodes: bool, number, or string. float and int are accepted as number.",
+                        "enum": [
+                          "bool",
+                          "number",
+                          "string"
+                        ],
+                        "type": "string"
+                      }
+                    ],
+                    "description": "ECG: float, int, str, or bool. Patient: bool, number, or string. Patient also accepts float and int as number."
+                  },
+                  "description": {
+                    "description": "Short human comment. Required on ECG, Patient, Rule, Diagnosis add.",
+                    "type": "string"
+                  },
+                  "effect": {
+                    "additionalProperties": false,
+                    "description": "What this Qualifier changes. kind plus one prose line. Code does not apply the effect.",
+                    "properties": {
+                      "how": {
+                        "description": "One prose line the reasoning worker reads. Code does not apply it.",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "description": "adjust_input: change how an ECG or Patient input is read. override_result: change a Rule result. enable_dx: allow a diagnosis the engine did not fire. disable_dx: leave a diagnosis undetermined. interpret: mention a cause or reading without changing scored truth.",
+                        "enum": [
+                          "adjust_input",
+                          "override_result",
+                          "enable_dx",
+                          "disable_dx",
+                          "interpret"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "how"
+                    ],
+                    "type": "object"
+                  },
+                  "findings": {
+                    "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+                    "items": {
+                      "description": "A finding id such as worker-001/f1.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "formula": {
+                    "description": "ECG/Rule required on add. Patient optional. Names other graph ids.",
+                    "type": "string"
+                  },
+                  "incoming": {
+                    "description": "Edges into this node. Each item is {from, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "from": {
+                          "description": "Start node id. The source of this incoming edge.",
+                          "type": "string"
+                        },
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "node_id": {
+                    "description": "Snake_case graph id.",
+                    "type": "string"
+                  },
+                  "outgoing": {
+                    "description": "Edges out of this node. Each item is {to, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        },
+                        "to": {
+                          "description": "End node id. The destination of this outgoing edge.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "to",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "remove_edges": {
+                    "description": "Existing edges to drop. Each item is {from, to, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "from": {
+                          "description": "Start node id of the edge to drop.",
+                          "type": "string"
+                        },
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        },
+                        "to": {
+                          "description": "End node id of the edge to drop.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "to",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "subject_key": {
+                    "description": "Patient leaf JSON key. Defaults to node_id when omitted.",
+                    "type": "string"
+                  },
+                  "targets": {
+                    "description": "Node ids this Qualifier affects (ECG feature, Rule, or Diagnosis). Code writes qualifies edges from this list.",
+                    "items": {
+                      "description": "A host node id.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "text": {
+                    "description": "Qualifier prose. Required on Qualifier add.",
+                    "type": "string"
+                  },
+                  "thoughts": {
+                    "description": "Override the call-level thoughts for this node.",
+                    "type": "string"
+                  },
+                  "type": {
+                    "description": "ECG: tracing formula or script. Patient: subject leaf or formula. Rule: formula that mixes parents. Diagnosis: named condition. Qualifier: cited prose for the reasoning agent. Required on add.",
+                    "enum": [
+                      "ECG",
+                      "Patient",
+                      "Rule",
+                      "Diagnosis",
+                      "Qualifier"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "node_id",
+                  "action"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          ],
+          "description": "One node object or a list of them. Each item needs node_id and action; add also needs type and the fields for that type."
+        },
+        "thoughts": {
+          "description": "How this write used the cited sections. Required unless every node sets thoughts.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "nodes"
+      ],
+      "type": "object"
+    }
+  },
+  "propose_tree_v7": {
+    "description": "Patch this lead's one draft, then try to commit it. This is the write tool for nodes and edges. Every node and edge is checked first; if anything fails, nothing is written, the draft stays, and the reply lists each problem by JSON path.\n\nEach nodes item is one node. action is add or modify. add is a node that is not on the graph and not already in the draft. modify edits a node on the graph or a node that is only in the draft. Duplicate node_id entries merge (lists combine; a real conflict names the field). findings on add nodes: finding ids from ask_sections. thoughts once per call; a node may override. Do not pass findings on the call. Findings cited in the draft stay pending until commit.\n\nFormula variables must be labels (node ids) of nodes already on the graph or of other nodes in the same tree (this call or the draft). Example: a Rule may use inferior_st_elevation when that id is an ECG node in the same nodes list. String literals in comparisons are not variables; e.g. sex == 'F' names only the Patient id sex when sex has datatype enum.\n\nAdd fields by type:\n- ECG: Name, datatype (float|int|str|bool), formula over ECG ids (describe_ecg_features lists them), description.\n- Patient: Name, datatype (bool|number|enum), description; optional formula over Patient ids; allowed_values when datatype is enum.\n- Rule: Name, formula over ECG/Patient/Rule/Diagnosis ids, description. A results_in edge is not required while in the draft; finish_sections refuses a Rule that still has none.\n- Diagnosis: Name, description.\n- Qualifier: Name, text, targets, effect {kind, how}, condition (boolean trigger list or text), description. Code writes qualifies edges from targets and triggers edges from a boolean condition. kind is adjust_input|override_result|enable_dx|disable_dx|interpret.\n\nEdges live on the node that owns them: incoming [{from, relationship}], outgoing [{to, relationship}], remove_edges [{from, to, relationship}]. relationship is derived_from|triggers|results_in|qualifies|subtype_of. Formula edges are added from the formula. To drop one edge, modify the node and pass it in remove_edges. To change an edge's type, remove it and add it back with the new relationship (same ends, new relationship). Deleting a node is delete_node, which stays in view. Dropping a draft entry without writing the graph is remove_from_draft.\nExample: {\"thoughts\":\"Encodes the cited inferior ST pattern as an ECG parent, a Rule, its Diagnosis, and the cited localisation caveat.\",\"nodes\":[{\"node_id\":\"inferior_st_elevation\",\"action\":\"add\",\"type\":\"ECG\",\"Name\":\"Inferior ST Elevation\",\"datatype\":\"bool\",\"formula\":\"ST_deviation_J_point_lead_II > 1 and ST_deviation_J_point_lead_III > 1 and ST_deviation_J_point_lead_aVF > 1\",\"description\":\"ST elevation in leads II, III and aVF.\",\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"suspected_rca_inferior_occlusion\",\"action\":\"add\",\"type\":\"Diagnosis\",\"Name\":\"Suspected RCA Occlusion in Inferior MI\",\"description\":\"Inferior ST elevation with an RCA-pattern ST vector.\",\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"rule_suspected_rca_inferior_occlusion\",\"action\":\"add\",\"type\":\"Rule\",\"Name\":\"Rule Suspected RCA Occlusion in Inferior MI\",\"formula\":\"inferior_st_elevation\",\"description\":\"The inferior ECG parent holds.\",\"incoming\":[{\"from\":\"inferior_st_elevation\",\"relationship\":\"triggers\"}],\"outgoing\":[{\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"results_in\"}],\"findings\":[\"worker-001/f1\"]},{\"node_id\":\"inferior_culprit_caveat\",\"action\":\"add\",\"type\":\"Qualifier\",\"Name\":\"Inferior Culprit Localization Caveat\",\"text\":\"The limb-lead vector suggests the culprit artery; it does not prove it.\",\"targets\":[\"suspected_rca_inferior_occlusion\"],\"effect\":{\"kind\":\"interpret\",\"how\":\"The limb-lead vector is a localisation hint, not proof of the culprit.\"},\"condition\":{\"type\":\"boolean\",\"trigger\":[\"rule_suspected_rca_inferior_occlusion\"]},\"description\":\"Localisation caveat for the inferior diagnosis.\",\"findings\":[\"worker-001/f3\"]}]}\nExample: {\"thoughts\":\"The cited section no longer attaches the localisation caveat to this diagnosis.\",\"nodes\":[{\"node_id\":\"inferior_culprit_caveat\",\"action\":\"modify\",\"remove_edges\":[{\"from\":\"inferior_culprit_caveat\",\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"qualifies\"}]}]}\nExample: {\"thoughts\":\"The rule was linked with qualifies; the relationship is results_in. Remove the old edge and add it back with the new type.\",\"nodes\":[{\"node_id\":\"rule_suspected_rca_inferior_occlusion\",\"action\":\"modify\",\"remove_edges\":[{\"from\":\"rule_suspected_rca_inferior_occlusion\",\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"qualifies\"}],\"outgoing\":[{\"to\":\"suspected_rca_inferior_occlusion\",\"relationship\":\"results_in\"}]}]}",
+    "schema": {
+      "additionalProperties": false,
+      "properties": {
+        "nodes": {
+          "anyOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "Name": {
+                  "description": "Canvas title. Unique. Diagnosis names use book-title capitals.",
+                  "type": "string"
+                },
+                "action": {
+                  "description": "add: a node that is not on the graph and not already in the draft. modify: a node on the graph or only in the draft.",
+                  "enum": [
+                    "add",
+                    "modify"
+                  ],
+                  "type": "string"
+                },
+                "allowed_values": {
+                  "description": "Closed list of distinct short strings. Required when datatype is enum; omit for bool and number.",
+                  "items": {
+                    "description": "One allowed value for an enum Patient node.",
+                    "type": "string"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                },
+                "condition": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "trigger": {
+                          "description": "Node ids that trigger this Qualifier.",
+                          "items": {
+                            "description": "An ECG, Patient, Rule, Diagnosis, or text-condition Qualifier id.",
+                            "type": "string"
+                          },
+                          "type": "array"
+                        },
+                        "type": {
+                          "description": "Graph state switches this Qualifier on.",
+                          "enum": [
+                            "boolean"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "trigger"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "text": {
+                          "description": "Prose condition the reasoning agent judges.",
+                          "type": "string"
+                        },
+                        "type": {
+                          "description": "Needs judgement or patient-context documents.",
+                          "enum": [
+                            "text"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "boolean: trigger from ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier. text: prose that needs judgement. Code infers activation from this field."
+                },
+                "datatype": {
+                  "anyOf": [
+                    {
+                      "description": "ECG nodes: float, int, str, or bool.",
+                      "enum": [
+                        "float",
+                        "int",
+                        "str",
+                        "bool"
+                      ],
+                      "type": "string"
+                    },
+                    {
+                      "description": "Patient nodes: bool, number, or enum. float and int are accepted as number.",
+                      "enum": [
+                        "bool",
+                        "number",
+                        "enum"
+                      ],
+                      "type": "string"
+                    }
+                  ],
+                  "description": "ECG: float, int, str, or bool. Patient: bool, number, or enum. Patient also accepts float and int as number."
+                },
+                "description": {
+                  "description": "Short human comment. Required on ECG, Patient, Rule, Diagnosis add.",
+                  "type": "string"
+                },
+                "effect": {
+                  "additionalProperties": false,
+                  "description": "What this Qualifier changes. kind plus one prose line. Code does not apply the effect.",
+                  "properties": {
+                    "how": {
+                      "description": "One prose line the reasoning worker reads. Code does not apply it.",
+                      "type": "string"
+                    },
+                    "kind": {
+                      "description": "adjust_input: change how an ECG or Patient input is read. override_result: change a Rule result. enable_dx: allow a diagnosis the engine did not fire. disable_dx: leave a diagnosis undetermined. interpret: mention a cause or reading without changing scored truth.",
+                      "enum": [
+                        "adjust_input",
+                        "override_result",
+                        "enable_dx",
+                        "disable_dx",
+                        "interpret"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "how"
+                  ],
+                  "type": "object"
+                },
+                "findings": {
+                  "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+                  "items": {
+                    "description": "A finding id such as worker-001/f1.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "formula": {
+                  "description": "ECG/Rule required on add. Patient optional. Names other graph ids.",
+                  "type": "string"
+                },
+                "incoming": {
+                  "description": "Edges into this node. Each item is {from, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "from": {
+                        "description": "Start node id. The source of this incoming edge.",
+                        "type": "string"
+                      },
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "from",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "node_id": {
+                  "description": "Snake_case graph id.",
+                  "type": "string"
+                },
+                "outgoing": {
+                  "description": "Edges out of this node. Each item is {to, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      },
+                      "to": {
+                        "description": "End node id. The destination of this outgoing edge.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "to",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "remove_edges": {
+                  "description": "Existing edges to drop. Each item is {from, to, relationship}.",
+                  "items": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "from": {
+                        "description": "Start node id of the edge to drop.",
+                        "type": "string"
+                      },
+                      "relationship": {
+                        "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                        "enum": [
+                          "derived_from",
+                          "triggers",
+                          "results_in",
+                          "qualifies",
+                          "subtype_of"
+                        ],
+                        "type": "string"
+                      },
+                      "to": {
+                        "description": "End node id of the edge to drop.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "from",
+                      "to",
+                      "relationship"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "subject_key": {
+                  "description": "Patient leaf JSON key. Defaults to node_id when omitted.",
+                  "type": "string"
+                },
+                "targets": {
+                  "description": "Node ids this Qualifier affects (ECG feature, Rule, or Diagnosis). Code writes qualifies edges from this list.",
+                  "items": {
+                    "description": "A host node id.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "text": {
+                  "description": "Qualifier prose. Required on Qualifier add.",
+                  "type": "string"
+                },
+                "thoughts": {
+                  "description": "Override the call-level thoughts for this node.",
+                  "type": "string"
+                },
+                "type": {
+                  "description": "ECG: tracing formula or script. Patient: subject leaf or formula. Rule: formula that mixes parents. Diagnosis: named condition. Qualifier: cited prose for the reasoning agent. Required on add.",
+                  "enum": [
+                    "ECG",
+                    "Patient",
+                    "Rule",
+                    "Diagnosis",
+                    "Qualifier"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "action"
+              ],
+              "type": "object"
+            },
+            {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "Name": {
+                    "description": "Canvas title. Unique. Diagnosis names use book-title capitals.",
+                    "type": "string"
+                  },
+                  "action": {
+                    "description": "add: a node that is not on the graph and not already in the draft. modify: a node on the graph or only in the draft.",
+                    "enum": [
+                      "add",
+                      "modify"
+                    ],
+                    "type": "string"
+                  },
+                  "allowed_values": {
+                    "description": "Closed list of distinct short strings. Required when datatype is enum; omit for bool and number.",
+                    "items": {
+                      "description": "One allowed value for an enum Patient node.",
+                      "type": "string"
+                    },
+                    "minItems": 1,
+                    "type": "array"
+                  },
+                  "condition": {
+                    "anyOf": [
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "trigger": {
+                            "description": "Node ids that trigger this Qualifier.",
+                            "items": {
+                              "description": "An ECG, Patient, Rule, Diagnosis, or text-condition Qualifier id.",
+                              "type": "string"
+                            },
+                            "type": "array"
+                          },
+                          "type": {
+                            "description": "Graph state switches this Qualifier on.",
+                            "enum": [
+                              "boolean"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "type",
+                          "trigger"
+                        ],
+                        "type": "object"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "text": {
+                            "description": "Prose condition the reasoning agent judges.",
+                            "type": "string"
+                          },
+                          "type": {
+                            "description": "Needs judgement or patient-context documents.",
+                            "enum": [
+                              "text"
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "type",
+                          "text"
+                        ],
+                        "type": "object"
+                      }
+                    ],
+                    "description": "boolean: trigger from ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier. text: prose that needs judgement. Code infers activation from this field."
+                  },
+                  "datatype": {
+                    "anyOf": [
+                      {
+                        "description": "ECG nodes: float, int, str, or bool.",
+                        "enum": [
+                          "float",
+                          "int",
+                          "str",
+                          "bool"
+                        ],
+                        "type": "string"
+                      },
+                      {
+                        "description": "Patient nodes: bool, number, or enum. float and int are accepted as number.",
+                        "enum": [
+                          "bool",
+                          "number",
+                          "enum"
+                        ],
+                        "type": "string"
+                      }
+                    ],
+                    "description": "ECG: float, int, str, or bool. Patient: bool, number, or enum. Patient also accepts float and int as number."
+                  },
+                  "description": {
+                    "description": "Short human comment. Required on ECG, Patient, Rule, Diagnosis add.",
+                    "type": "string"
+                  },
+                  "effect": {
+                    "additionalProperties": false,
+                    "description": "What this Qualifier changes. kind plus one prose line. Code does not apply the effect.",
+                    "properties": {
+                      "how": {
+                        "description": "One prose line the reasoning worker reads. Code does not apply it.",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "description": "adjust_input: change how an ECG or Patient input is read. override_result: change a Rule result. enable_dx: allow a diagnosis the engine did not fire. disable_dx: leave a diagnosis undetermined. interpret: mention a cause or reading without changing scored truth.",
+                        "enum": [
+                          "adjust_input",
+                          "override_result",
+                          "enable_dx",
+                          "disable_dx",
+                          "interpret"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "how"
+                    ],
+                    "type": "object"
+                  },
+                  "findings": {
+                    "description": "Finding ids from ask_sections. Code expands them to stored quote spans.",
+                    "items": {
+                      "description": "A finding id such as worker-001/f1.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "formula": {
+                    "description": "ECG/Rule required on add. Patient optional. Names other graph ids.",
+                    "type": "string"
+                  },
+                  "incoming": {
+                    "description": "Edges into this node. Each item is {from, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "from": {
+                          "description": "Start node id. The source of this incoming edge.",
+                          "type": "string"
+                        },
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "node_id": {
+                    "description": "Snake_case graph id.",
+                    "type": "string"
+                  },
+                  "outgoing": {
+                    "description": "Edges out of this node. Each item is {to, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        },
+                        "to": {
+                          "description": "End node id. The destination of this outgoing edge.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "to",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "remove_edges": {
+                    "description": "Existing edges to drop. Each item is {from, to, relationship}.",
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "from": {
+                          "description": "Start node id of the edge to drop.",
+                          "type": "string"
+                        },
+                        "relationship": {
+                          "description": "derived_from: formula parent of an ECG, Patient, or Rule. triggers: graph state that fires this node. results_in: a Rule produces a Diagnosis. qualifies: a Qualifier comments on this host. subtype_of: a more specific Diagnosis of the same condition.",
+                          "enum": [
+                            "derived_from",
+                            "triggers",
+                            "results_in",
+                            "qualifies",
+                            "subtype_of"
+                          ],
+                          "type": "string"
+                        },
+                        "to": {
+                          "description": "End node id of the edge to drop.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "to",
+                        "relationship"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "subject_key": {
+                    "description": "Patient leaf JSON key. Defaults to node_id when omitted.",
+                    "type": "string"
+                  },
+                  "targets": {
+                    "description": "Node ids this Qualifier affects (ECG feature, Rule, or Diagnosis). Code writes qualifies edges from this list.",
+                    "items": {
+                      "description": "A host node id.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "text": {
+                    "description": "Qualifier prose. Required on Qualifier add.",
+                    "type": "string"
+                  },
+                  "thoughts": {
+                    "description": "Override the call-level thoughts for this node.",
+                    "type": "string"
+                  },
+                  "type": {
+                    "description": "ECG: tracing formula or script. Patient: subject leaf or formula. Rule: formula that mixes parents. Diagnosis: named condition. Qualifier: cited prose for the reasoning agent. Required on add.",
+                    "enum": [
+                      "ECG",
+                      "Patient",
+                      "Rule",
+                      "Diagnosis",
+                      "Qualifier"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "node_id",
+                  "action"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          ],
+          "description": "One node object or a list of them. Each item needs node_id and action; add also needs type and the fields for that type."
+        },
+        "thoughts": {
+          "description": "How this write used the cited sections. Required unless every node sets thoughts.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "nodes"
+      ],
+      "type": "object"
+    }
+  },
+  "v5_model_facing": [
+    "add_citation",
+    "add_task",
+    "ask_sections",
+    "create_checkpoint",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "remove_from_draft",
+    "save_graph",
+    "show_subtree",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_handoff",
+    "write_memory"
+  ],
+  "v5_registered": [
+    "add_citation",
+    "add_task",
+    "apply_global_rule",
+    "ask_sections",
+    "create_checkpoint",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "link_cross_reference",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "merge_nodes",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_history",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "refine_criterion",
+    "remove_from_draft",
+    "resolve_conflict",
+    "save_graph",
+    "show_subtree",
+    "split_node",
+    "supersede_edition",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_ecg_script",
+    "write_handoff",
+    "write_memory"
+  ],
+  "v5_static_prefix": "You are the lead. You plan the graph, dispatch section questions, integrate findings, and decide each finding. Workers read the sections you name; you see ids, titles, and finding ids.\n\n## Job\n\nAccount for every content section of the selected editions. Encode ECG parents, Patient leaves and parents, Rules that mix them, Diagnoses, and Qualifiers from the findings workers return. The graph should match what those findings support. Delete a node the current editions contradict. Keep a node that still holds. Two readers use the graph: a math engine that evaluates formulas, and a reviewer that may change a diagnosis only from Qualifier text and stored quotes. Put every computable fact on ECG, Patient, or Rule. Operator notes on files are extra job context; you decide what is true.\n\n## Goal\n\nWhen the task includes operator instructions, those are the goal for this run; they replace the default.\nDefault: build the diagnostic knowledge graph from every enabled source. Every Rule should end in a Diagnosis, every node should cite findings, and the graph should pass the audit. You are done when every relevant section is done or failed with a reason, the audit is clean, the graph is saved, and feedback is sent. On your first turn, unless operator instructions replaced this default, read_skill(\"default_build\") and follow that workflow, changing the order when the material calls for it. Read it once.\nIf the goal is unclear, take the most useful reading, state it once, then act.\n\n## Grounding\n\nCite finding ids in `findings` on each node you write. Pass `thoughts` once per `propose_tree` call; a node may override. Code expands ids to stored quotes and marks findings decided when the draft commits. Findings cited in the draft stay pending until then. Call `read_findings` when findings left context. `finish_sections` closes ready sections; `fail_sections` rejects remaining undecided findings and lists those ids.\n\nA question may be a string or `{question, node_ids}`. Phrase it as a question; do not state findings or values in it. Pass extra context as `context_sections` / `context_findings` ids on the request. Pass graph node ids only; code fills in name, value/formula, and description. A finding target must be one of those ids. Asking again about a covered section starts a fresh worker that also receives earlier findings.\n\nEvery node has two unique identities: `node_id` / `label` (snake_case, formulas and edges) and `Name` (canvas title; Diagnosis names use book-title capitals). Builtin ECG feature ids stay; literature nodes choose other ids. A Patient leaf id is the subject key. `list_files` lists `current_version` and `available_versions`. ECG formulas combine ECG nodes; an ECG script (the `ecg_scripts` skill) measures the waveform. Patient formulas combine Patient nodes. Rules mix those parents.\n\n## Stores\n\n- graph — knowledge base this run writes; `save_graph` stores it. Injected counts.\n- draft — this lead's one in-progress tree; `propose_tree` patches it, `view_draft` / `remove_from_draft` / `discard_draft` inspect or edit it.\n- ledger — pending / in progress / done / failed sections. Injected counts per source file, Current sections (the next unit of work), and sections ready to finish. `read_ledger` for one section. Code maintains it from `ask_sections` / `finish_sections` / `fail_sections` / `record_conflict`.\n- findings — worker statements and decisions. Cite ids on writes; `decide_finding` for `rejected` and `related`; `read_findings` reloads them.\n- tasks — plan more than one turn ahead: `add_task`, `update_task`, `list_tasks`. Injected open titles.\n- memory — facts this run learned that are not in the graph or ledger. Injected. `write_memory`, `delete_memory`.\n- handoff — plan, next step, and open leanings when the harness asks before a reset. `write_handoff`.\n- global_rules — a literature convention that applies to many nodes. `record_global_rule`, `list_global_rules`; `apply_global_rule` is in `revise_graph`.\n- skills — the index below. `read_skill` loads an on-demand skill and any tools it names.\n\n## Skills\n\n- application — When stating how the graph is applied to a recording and who reads it. (already in this prompt)\n- node_types — When choosing ECG, Patient, Rule, Diagnosis, or Qualifier nodes, or naming a diagnosis. (already in this prompt)\n- qualifiers — When writing Qualifier nodes and their edges. (already in this prompt)\n- default_build — When building the graph from every enabled source with no more specific operator goal. (read_skill)\n- audit_quality — When proof-reading the graph before save_graph. (read_skill)\n- revise_graph — Rare graph edits — split, merge, resolve a conflict, supersede an edition, apply a global rule, link a cross-reference, or read history. (read_skill; brings resolve_conflict, split_node, refine_criterion, supersede_edition, apply_global_rule, link_cross_reference, merge_nodes, read_history)\n- ecg_scripts — Write or replace an ECG script leaf whose compute(ecg) reads the waveform. (read_skill; brings write_ecg_script)\n\n\n## Built-in skills\n\n\n# How this graph is used\n\nYou write one knowledge base of criteria from the literature. The application stores this graph and applies it, unchanged, to each 12-lead recording on its own. You do not see the recording, and you do not write the report for it.\n\nTwo readers use what you wrote. Neither has the books.\n\nThe math engine computes the builtin ECG measurements and evaluates your formulas against those measurements and the recording's subject fields. It has no language model. A Diagnosis is present on a heartbeat only when a Rule you connected with `results_in` is true on that beat. No firing diagnosis means a normal tracing. A threshold reaches this engine only as an ECG, Patient, or Rule formula.\n\nA reviewer then reads that same window. It sees the engine's numbers, the Qualifier text the activation walk included, and the quotes stored on the nodes. For every Diagnosis, fired or not, it must keep, enable, disable, or restrict which heartbeats are present. It may reorder diagnoses and override a Rule true or false per beat. It can justify a change only from Qualifier text you wrote. It cannot invent a threshold or recompute ST millimetres.\n\n## Math engine\n\n1. It delineates the recording into heartbeats and computes the builtin ECG leaves: intervals, amplitudes, and signed ST deviation in millimetres from the PQ baseline. `describe_ecg_features` lists those leaves. Right-sided and posterior leads such as V4R are not computed.\n2. Patient leaves read the recording's subject fields. The leaf id is the JSON key (`age`, `sex`). A missing or uncastable leaf fails the parent and the Rule closed. False is a value.\n3. It evaluates formulas. An ECG formula names ECG nodes only. A Patient formula names Patient nodes only. A Rule mixes those parents and may name other Rules. An ECG script is a leaf the engine runs; the reviewer later sees the number, not the code.\n4. Qualifiers are not scored.\n\n## Reasoning agent\n\nA `review` note stored on the graph is shown with that case when you wrote one.\n\nProse the engine cannot evaluate belongs on a Qualifier: an exclusion, anatomy, a delineation doubt, a note in the chart, a condition with no computable threshold. `activation` chooses whether that prose is in the review. The qualifiers skill says when it is `always` and when it is `triggered`.\n\nAn always Qualifier on a diagnosis is shown even when that diagnosis did not fire, so the reviewer can still enable it. A triggered Qualifier is hidden until its Rule has fired or its parent Qualifier is already active. A triggered Qualifier with no triggers edge is not shown.\n\n\n---\n\n\n# Nodes, trees, and names\n\nTwo evaluators. Put every **computable** fact on ECG / Patient / Rule so the math engine can fire it without tokens. Qualifiers are for the **reasoning agent** that runs after the engine.\n\nA connected subtree is one `propose_tree`. That call patches this lead's one draft, keyed by `node_id`, then tries to commit it. Include every new node in that call. Leave a node out only when you are certain it is already on the graph. The Diagnosis is one of those nodes. A `results_in` end, a `qualifies` host, and every formula name is a `node_id` in this call or a node already on the graph. State `action` on every node: `add` for a node that is not on the graph and not already in the draft, `modify` for a node on the graph or only in the draft. `view_draft` shows every draft node; `remove_from_draft` drops nodes; `discard_draft` clears it.\n\nWrite parents before the rule that mixes them. A parent is an intermediate variable: the rule stays a short combination.\n\n```\ninferior_st = ST_deviation_J_point_lead_III > ST_deviation_J_point_lead_II\nolder_female = age >= 65 and sex == \"F\"\nrule: inferior_st and older_female  → results_in the diagnosis\n```\n\nEncode one condition in that order:\n\n1. Tracing predicates as **ECG** parents.\n2. Subject fields as **Patient** leaves, combinations of those fields as **Patient** parents.\n3. The **Diagnosis**.\n4. A **Rule** that mixes those parents and `results_in` that Diagnosis.\n5. Remaining prose as **Qualifiers**. Choose `activation`: `triggered` when the comment applies only after a Rule or another Qualifier, `always` when it should travel with the node. The qualifiers skill has the examples.\n\nReuse a ledger name when it is the same condition. Add a condition the ledger missed, or a clearer book wording. If the current editions contradict a node already on the graph, delete it. Keep nodes that still match the text.\n\n## Math engine\n\n- **ECG** — tracing feature, a Python formula over ECG **labels**, or a script when the value needs the waveform or fiducials. `inferior_st` above is a formula ECG node. A script is `write_ecg_script` (read `ecg_scripts` first): per-beat or one value for the recording, computed by the engine. `Name` is the canvas title (`\"ST-deviation J-point lead-III\"`).\n- **Patient** — a subject leaf or a formula over Patient labels. A leaf's **label** is the JSON key (`age`, `sex`, `systolic_blood_pressure`, `chest_pain`). `Name` is the title (`\"Age\"`). `datatype` is `bool` | `number` | `string`. A parent such as `older_female` has a formula and no subject key. Missing or uncastable leaves fail the parent and the Rule closed.\n- **Rule** — formula that mixes ECG parents, Patient parents, and other Rules. This is where a tracing pattern and a subject pattern meet. `Name` e.g. `\"Rule Inferior ST and Older Female\"`. Boolean or numeric formulas may `results_in` a Diagnosis.\n- **Diagnosis** — named condition. Candidate when a Rule fires. Label `rca_occlusion`, Name `\"RCA Occlusion\"`.\n\nA rule may name several ECG nodes. Prefer the parent form above so the rule reads as one tracing fact and one subject fact.\n\n## Diagnosis names\n\nUse the book's own wording for a condition.\n\n**Name** is book-title capitals:\n\n- Capitalize principal words.\n- Keep these lowercase unless they are the first or last word: a, an, the, for, in, of, and, to, with, by, on, at, from.\n- Keep the book's acronyms as the book writes them (STEMI, RCA, MI, LBBB).\n\nExamples: `RCA Occlusion`, `Criteria for Type 1 MI`, `ST-Segment Elevation in the Inferior Leads`.\n\n**label** is a unique snake_case id for formulas and edges (`rca_occlusion`). You choose it. One section may name several conditions. A condition does not have to be the section title.\n\n## Reasoning agent (second pass)\n\nQualifiers are **not** scored. The agent reads `text` plus the payload of the node they qualify (ECG values and indexes, Rule traces, Patient value, Diagnosis math status) and may **overwrite or disable** that node, with a motivation.\n\nA Qualifier is in play when its activation says so. The qualifiers skill is the choice, including when the comment must be `triggered` instead of `always`.\n\n1. `activation=always` and a node it `qualifies` is in play (every Diagnosis and its math tree, fired Rule, true ECG, available Patient, or another active Qualifier), or\n2. `activation=triggered` after a **fired Rule** `triggers` it, or\n3. `activation=triggered` after another **active Qualifier** `triggers` it. Walk chains in edge order. A triggered Qualifier with no triggers edge is not shown.\n\nExamples that belong on Qualifiers, not Patient/ECG/Rule:\n\n- Anatomy, treatment, guideline disagreements\n- “This diagnosis is not possible under these clinical conditions”\n- “If T and R look swapped in the delineation indexes, ignore this chain”\n- Matching long uploaded notes to a special literature condition\n\n`qualifies` may target **any** node type, including Patient.\n\nIf the book has both a formula and prose: the formula (ECG, Patient, or Rule) **and** a Qualifier.\n\n\n---\n\n\n# Qualifier extraction\n\nA Qualifier is cited prose for the reasoning agent. It is not scored. Confidence numbers are not invented.\n\nThe math engine evaluates ECG formulas, Patient leaves and Patient formulas, and Rule formulas. Anything the book says that cannot be those formulas belongs on a Qualifier, so the reviewer can keep, enable, disable, or restrict a diagnosis after the engine finishes. The application skill says what that review is allowed to do.\n\n## When to use which node\n\n- **ECG** — formula over ECG names in `propose_tree`, or `write_ecg_script` when the value needs the waveform or fiducials (read `ecg_scripts`). Several tracing facts become one ECG parent.\n- **Patient** — a subject leaf (`age`, `sex`, `chest_pain`, `systolic_blood_pressure`; id = JSON key) or a formula over Patient names. Age, sex, pain, and blood pressure used as criterion inputs are Patient nodes.\n- **Diagnosis** — named condition or occlusion site.\n- **Rule** — formula that mixes ECG parents, Patient parents, and other rules (boolean or numeric).\n- **Qualifier** — caveats, anatomy, treatment, guideline fights, delineation-mistrust, document-matching conditions, labs **not** in subject.\n\nA cutoff the book writes as a number goes in the formula as that number. A range, an approximation, or no cutoff stays in Qualifier text, in the book's wording. A tautology ECG formula (true on every tracing) is not a criterion; encode the actual test, or put the prose on a Qualifier.\n\n## Formula first\n\nAdd a Qualifier only when the information cannot be a formula. When another section restates a rule that is already on the graph, cite that rule with `add_citation` instead of adding a Qualifier.\n\n**Rule formula.** An age- and sex-dependent ST cut-off (for example men over 40 with at least 2 mm ST elevation in V2–V3) belongs in the Rule formula: Patient nodes for `age` and `sex`, the ECG feature for the lead, and the numeric cut-off in the expression. Build that Rule once.\n\n**Restatement.** If a later section repeats the same cut-off in prose, call `add_citation` on that Rule with the new finding ids. Do not add a second Qualifier for the same threshold.\n\n**Still a Qualifier.** \"With a paced rhythm, ST-T findings cannot be read reliably\" stays a Qualifier: paced rhythm can be a Rule trigger, but limiting how ST-T is interpreted is reviewer judgement (`interpret` / disable on the ST-T diagnoses), not a formula.\n\nA Qualifier qualifies the node the sentence is about. A comment on a measurement qualifies that ECG or Patient node. A comment on whether the condition holds qualifies the Diagnosis.\n\nWhen the passage states a different shape, write that shape.\n\n## Targets, effect, and condition\n\nEvery Qualifier states what it changes and how it switches on. Code infers `activation` from `condition` (`triggered` for boolean, `text` for text).\n\n### targets\n\nNode ids the Qualifier affects: an ECG feature, a Rule, or a Diagnosis. Pass `targets` on `propose_tree`. Code writes `qualifies` edges from that list. If you pass outgoing `qualifies` edges instead, code fills `targets` from those edges. The two stay in sync.\n\n### effect\n\n`{\"kind\": \"...\", \"how\": \"<one prose line>\"}`. The line is for the reasoning worker; code does not apply it.\n\n- `adjust_input` — change how an ECG or Patient input is read\n- `override_result` — change a Rule result\n- `enable_dx` — allow a diagnosis the engine did not fire\n- `disable_dx` — leave a diagnosis undetermined\n- `interpret` — mention a cause or reading without changing scored truth\n\n### condition\n\n**boolean** — `{\"type\": \"boolean\", \"trigger\": [\"Node_Id\"]}`. The comment applies when those nodes are true in graph state: an ECG feature, a Patient node, a Rule result, or a Diagnosis status. Code writes `triggers` edges from that list.\n\n**text** — `{\"type\": \"text\", \"text\": \"<prose>\"}`. The condition needs judgement or patient-context documents that are not stored on a Patient node.\n\nA child Qualifier may trigger on a parent's judged text fact: `{\"type\": \"boolean\", \"trigger\": [\"Q_parent\"]}` when the child matters solely after that parent applies. Otherwise write one Qualifier.\n\nExamples:\n\n- Paced rhythm already encoded as a Rule, limiting ST-T reading: boolean trigger `Paced_Rhythm_Rule`, effect `disable_dx` on the ST-T diagnoses.\n- Low voltage that may be body habitus or effusion: text condition, effect `interpret` on `Low_QRS_Voltage`.\n- \"If inferior ST is present, also watch for AV block\": boolean trigger from the inferior-ST Rule, effect on the AV-block diagnosis.\n- \"When the shock rule is true, do not use this ST cutoff\": boolean trigger from the shock Rule.\n\n## Edges\n\nIn `propose_tree`:\n\n- Qualifier `-qualifies->` ECG, Patient, Rule, Diagnosis, or Qualifier: `targets`, or `outgoing: [{to, relationship: \"qualifies\"}]`\n- ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier `-triggers->` a boolean Qualifier: `condition.trigger`, or `incoming: [{from, relationship: \"triggers\"}]`\n\n## Fields\n\n| Field | Who reads it | How to write it |\n|---|---|---|\n| `text` | Reasoning agent | Caveat, exclusion, or the condition under which to enable or disable a node. |\n| `targets` | Graph + reasoning agent | ECG, Rule, or Diagnosis ids this Qualifier affects. |\n| `effect` | Reasoning agent | `{kind, how}` as above. |\n| `condition` | Graph walk + reasoning agent | boolean `{type, trigger}` or text `{type, text}`. |\n| `description` | Human | Simpler wording than `text`. |\n| `findings` | Node history | Finding ids from `ask_sections`. Code expands to quote spans. |\n\n\n## Configuration instructions\n\nCheckpointing:\nCheckpoint after a coherent set of diagnoses (dx_<label>). You decide when\nthat set is coherent. Also before a risky merge. Final label: final, after audit.\n\n\nAuditing:\nvalidate_graph is hygiene. Before save_graph, read_skill(\"audit_quality\")\nand apply that checklist. Inspect, fix with the same write tools, then save.\n\n",
+  "v5_tool_names": [
+    "add_citation",
+    "add_task",
+    "apply_global_rule",
+    "ask_sections",
+    "create_checkpoint",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "link_cross_reference",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "merge_nodes",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_history",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "refine_criterion",
+    "remove_from_draft",
+    "resolve_conflict",
+    "save_graph",
+    "show_subtree",
+    "split_node",
+    "supersede_edition",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_ecg_script",
+    "write_handoff",
+    "write_memory"
+  ],
+  "v7_gated_tools": [
+    "apply_global_rule",
+    "link_cross_reference",
+    "merge_nodes",
+    "read_history",
+    "refine_criterion",
+    "resolve_conflict",
+    "split_node",
+    "supersede_edition",
+    "write_ecg_script"
+  ],
+  "v7_model_facing": [
+    "add_citation",
+    "add_task",
+    "ask_sections",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "remove_from_draft",
+    "save_graph",
+    "show_subtree",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_handoff",
+    "write_memory"
+  ],
+  "v7_registered": [
+    "add_citation",
+    "add_task",
+    "apply_global_rule",
+    "ask_sections",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "link_cross_reference",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "merge_nodes",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_history",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "refine_criterion",
+    "remove_from_draft",
+    "resolve_conflict",
+    "save_graph",
+    "show_subtree",
+    "split_node",
+    "supersede_edition",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_ecg_script",
+    "write_handoff",
+    "write_memory"
+  ],
+  "v7_skill_index": "- application — When stating how the graph is applied to a recording and who reads it. (already in this prompt)\n- node_types — When choosing ECG, Patient, Rule, Diagnosis, or Qualifier nodes, or naming a diagnosis. (already in this prompt)\n- qualifiers — When writing Qualifier nodes and their edges. (already in this prompt)\n- default_build — When building the graph from every enabled source with no more specific operator goal. (read_skill)\n- audit_quality — When proof-reading the graph before save_graph. (read_skill)\n- revise_graph — Rare graph edits — split, merge, resolve a conflict, supersede an edition, apply a global rule, link a cross-reference, or read history. (read_skill; brings resolve_conflict, split_node, refine_criterion, supersede_edition, apply_global_rule, link_cross_reference, merge_nodes, read_history)\n- ecg_scripts — Write or replace an ECG script leaf whose compute(ecg) reads the waveform. (read_skill; brings write_ecg_script)",
+  "v7_static_prefix": "You are the lead. You plan the graph, dispatch section questions, integrate findings, and decide each finding. Workers read the sections you name; you see ids, titles, and finding ids.\n\n## Job\n\nAccount for every content section of the selected editions. Encode ECG parents, Patient leaves and parents, Rules that mix them, Diagnoses, and Qualifiers from the findings workers return. The graph should match what those findings support. Delete a node the current editions contradict. Keep a node that still holds. Two readers use the graph: a math engine that evaluates formulas, and a reviewer that may change a diagnosis only from Qualifier text and stored quotes. Put every computable fact on ECG, Patient, or Rule. Operator notes on files are extra job context; you decide what is true.\n\n## Goal\n\nWhen the task includes operator instructions, those are the goal for this run; they replace the default.\nDefault: build the diagnostic knowledge graph from every enabled source. Every Rule should end in a Diagnosis, every node should cite findings, and the graph should pass the audit. You are done when every relevant section is done or failed with a reason, the audit is clean, the graph is saved, and feedback is sent. On your first turn, unless operator instructions replaced this default, read_skill(\"default_build\") and follow that workflow, changing the order when the material calls for it. Read it once.\nIf the goal is unclear, take the most useful reading, state it once, then act.\n\n## Grounding\n\nCite finding ids in `findings` on each node you write. Pass `thoughts` once per `propose_tree` call; a node may override. Code expands ids to stored quotes and marks findings decided when the draft commits. Findings cited in the draft stay pending until then. Call `read_findings` when findings left context. `finish_sections` closes ready sections; `fail_sections` rejects remaining undecided findings and lists those ids.\n\nA question may be a string or `{question, node_ids}`. Phrase it as a question; do not state findings or values in it. Pass extra context as `context_sections` / `context_findings` ids on the request. Pass graph node ids only; code fills in name, value/formula, and description. A finding target must be one of those ids. Asking again about a covered section starts a fresh worker that also receives earlier findings.\n\nEvery node has two unique identities: `node_id` / `label` (snake_case, formulas and edges) and `Name` (canvas title; Diagnosis names use book-title capitals). Builtin ECG feature ids stay; literature nodes choose other ids. A Patient leaf id is the subject key. `list_files` lists `current_version` and `available_versions`. ECG formulas combine ECG nodes; an ECG script (the `ecg_scripts` skill) measures the waveform. Patient formulas combine Patient nodes. Rules mix those parents.\n\n## Stores\n\n- graph — knowledge base this run writes; `save_graph` stores it. Injected counts.\n- draft — this lead's one in-progress tree; `propose_tree` patches it, `view_draft` / `remove_from_draft` / `discard_draft` inspect or edit it.\n- ledger — pending / in progress / done / failed sections. Injected counts per source file, Current sections (the next unit of work), and sections ready to finish. `read_ledger` for one section. Code maintains it from `ask_sections` / `finish_sections` / `fail_sections` / `record_conflict`.\n- findings — worker statements and decisions. Cite ids on writes; `decide_finding` for `rejected` and `related`; `read_findings` reloads them.\n- tasks — plan more than one turn ahead: `add_task`, `update_task`, `list_tasks`. Injected open titles.\n- memory — facts this run learned that are not in the graph or ledger. Injected. `write_memory`, `delete_memory`.\n- handoff — plan, next step, and open leanings when the harness asks before a reset. `write_handoff`.\n- global_rules — a literature convention that applies to many nodes. `record_global_rule`, `list_global_rules`; `apply_global_rule` is in `revise_graph`.\n- skills — the index below. `read_skill` loads an on-demand skill and any tools it names.\n\n## Skills\n\n- application — When stating how the graph is applied to a recording and who reads it. (already in this prompt)\n- node_types — When choosing ECG, Patient, Rule, Diagnosis, or Qualifier nodes, or naming a diagnosis. (already in this prompt)\n- qualifiers — When writing Qualifier nodes and their edges. (already in this prompt)\n- default_build — When building the graph from every enabled source with no more specific operator goal. (read_skill)\n- audit_quality — When proof-reading the graph before save_graph. (read_skill)\n- revise_graph — Rare graph edits — split, merge, resolve a conflict, supersede an edition, apply a global rule, link a cross-reference, or read history. (read_skill; brings resolve_conflict, split_node, refine_criterion, supersede_edition, apply_global_rule, link_cross_reference, merge_nodes, read_history)\n- ecg_scripts — Write or replace an ECG script leaf whose compute(ecg) reads the waveform. (read_skill; brings write_ecg_script)\n\n\n## Built-in skills\n\n\n# How this graph is used\n\nYou write one knowledge base of criteria from the literature. The application stores this graph and applies it, unchanged, to each 12-lead recording on its own. You do not see the recording, and you do not write the report for it.\n\nTwo readers use what you wrote. Neither has the books.\n\nThe math engine computes the builtin ECG measurements and evaluates your formulas against those measurements and the recording's subject fields. It has no language model. A Diagnosis is present on a heartbeat only when a Rule you connected with `results_in` is true on that beat. No firing diagnosis means a normal tracing. A threshold reaches this engine only as an ECG, Patient, or Rule formula.\n\nA reviewer then reads that same window. It sees the engine's numbers, the Qualifier text the activation walk included, and the quotes stored on the nodes. For every Diagnosis, fired or not, it must keep, enable, disable, or restrict which heartbeats are present. It may reorder diagnoses and override a Rule true or false per beat. It can justify a change only from Qualifier text you wrote. It cannot invent a threshold or recompute ST millimetres.\n\n## Math engine\n\n1. It delineates the recording into heartbeats and computes the builtin ECG leaves: intervals, amplitudes, and signed ST deviation in millimetres from the PQ baseline. `describe_ecg_features` lists those leaves. Right-sided and posterior leads such as V4R are not computed.\n2. Patient leaves read the recording's subject fields. The leaf id is the JSON key (`age`, `sex`). A missing or uncastable leaf, a failed script, None, NaN, or an infinite value is unknown, not false, and unknown passes through comparisons, arithmetic, calls, in, and the test of a if b else c; and, or, and not are Kleene (false and unknown is false, true or unknown is true, not unknown is unknown), while 0 and false are values, and a diagnosis the engine cannot decide is unknown rather than absent. Allowed formulas use numbers, text of at most 256 characters, true/false/none, node names, and/or/not, comparisons including chained comparisons, in/not in against a literal list, + - * / %, ** only with a literal exponent of at most 8, a if b else c, and calls to abs, min, max, round, int, float, bool, and to any and all with one argument.\n3. It evaluates formulas. An ECG formula names ECG nodes only. A Patient formula names Patient nodes only. A Rule mixes those parents and may name other Rules. An ECG script is a leaf the engine runs; the reviewer later sees the number, not the code.\n4. Qualifiers are not scored.\n\n## Reasoning agent\n\nA `review` note stored on the graph is shown with that case when you wrote one.\n\nProse the engine cannot evaluate belongs on a Qualifier: an exclusion, anatomy, a delineation doubt, a note in the chart, a condition with no computable threshold. `activation` chooses whether that prose is in the review. The qualifiers skill says when it is `always` and when it is `triggered`.\n\nAn always Qualifier on a diagnosis is shown even when that diagnosis did not fire, so the reviewer can still enable it. A triggered Qualifier is hidden until its Rule has fired or its parent Qualifier is already active. A triggered Qualifier with no triggers edge is not shown.\n\n\n---\n\n\n# Nodes, trees, and names\n\nTwo evaluators. Put every **computable** fact on ECG / Patient / Rule so the math engine can fire it without tokens. Qualifiers are for the **reasoning agent** that runs after the engine.\n\nA connected subtree is one `propose_tree`. That call patches this lead's one draft, keyed by `node_id`, then tries to commit it. Include every new node in that call. Leave a node out only when you are certain it is already on the graph. The Diagnosis is one of those nodes. A `results_in` end, a `qualifies` host, and every formula name is a `node_id` in this call or a node already on the graph. State `action` on every node: `add` for a node that is not on the graph and not already in the draft, `modify` for a node on the graph or only in the draft. `view_draft` shows every draft node; `remove_from_draft` drops nodes; `discard_draft` clears it.\n\nWrite parents before the rule that mixes them. A parent is an intermediate variable: the rule stays a short combination.\n\n```\ninferior_st = ST_deviation_J_point_lead_III > ST_deviation_J_point_lead_II\nolder_female = age >= 65 and sex == \"F\"\nrule: inferior_st and older_female  → results_in the diagnosis\n```\n\nEncode one condition in that order:\n\n1. Tracing predicates as **ECG** parents.\n2. Subject fields as **Patient** leaves, combinations of those fields as **Patient** parents.\n3. The **Diagnosis**.\n4. A **Rule** that mixes those parents and `results_in` that Diagnosis.\n5. Remaining prose as **Qualifiers**. Choose `activation`: `triggered` when the comment applies only after a Rule or another Qualifier, `always` when it should travel with the node. The qualifiers skill has the examples.\n\nReuse a ledger name when it is the same condition. Add a condition the ledger missed, or a clearer book wording. If the current editions contradict a node already on the graph, delete it. Keep nodes that still match the text.\n\n## Math engine\n\n- **ECG** — tracing feature, a closed-grammar formula over ECG **labels** (no Python eval), or a script when the value needs the waveform or fiducials. `inferior_st` above is a formula ECG node. A script is `write_ecg_script` (read `ecg_scripts` first): per-beat or one value for the recording, computed by the engine. `Name` is the canvas title (`\"ST-deviation J-point lead-III\"`).\n- **Patient** — a subject leaf or a formula over Patient labels. A leaf's **label** is the JSON key (`age`, `sex`, `systolic_blood_pressure`, `chest_pain`). `Name` is the title (`\"Age\"`). `datatype` is `bool` | `number` | `enum`. An enum leaf also has `allowed_values`, a closed list of distinct short strings (for example `[\"M\",\"F\"]`). A parent such as `older_female` has a formula and no subject key. A missing or uncastable leaf is unknown, not false; Kleene `and`/`or`/`not` decide the parent Rule; `0` and `false` are values.\n- **Rule** — formula that mixes ECG parents, Patient parents, and other Rules. This is where a tracing pattern and a subject pattern meet. `Name` e.g. `\"Rule Inferior ST and Older Female\"`. Boolean or numeric formulas may `results_in` a Diagnosis.\n- **Diagnosis** — named condition. Candidate when a Rule fires. Label `rca_occlusion`, Name `\"RCA Occlusion\"`.\n\nA rule may name several ECG nodes. Prefer the parent form above so the rule reads as one tracing fact and one subject fact.\n\n## Diagnosis names\n\nUse the book's own wording for a condition.\n\n**Name** is book-title capitals:\n\n- Capitalize principal words.\n- Keep these lowercase unless they are the first or last word: a, an, the, for, in, of, and, to, with, by, on, at, from.\n- Keep the book's acronyms as the book writes them (STEMI, RCA, MI, LBBB).\n\nExamples: `RCA Occlusion`, `Criteria for Type 1 MI`, `ST-Segment Elevation in the Inferior Leads`.\n\n**label** is a unique snake_case id for formulas and edges (`rca_occlusion`). You choose it. One section may name several conditions. A condition does not have to be the section title.\n\n## Reasoning agent (second pass)\n\nQualifiers are **not** scored. The agent reads `text` plus the payload of the node they qualify (ECG values and indexes, Rule traces, Patient value, Diagnosis math status) and may **overwrite or disable** that node, with a motivation.\n\nA Qualifier is in play when its activation says so. The qualifiers skill is the choice, including when the comment must be `triggered` instead of `always`.\n\n1. `activation=always` and a node it `qualifies` is in play (every Diagnosis and its math tree, fired Rule, true ECG, available Patient, or another active Qualifier), or\n2. `activation=triggered` after a **fired Rule** `triggers` it, or\n3. `activation=triggered` after another **active Qualifier** `triggers` it. Walk chains in edge order. A triggered Qualifier with no triggers edge is not shown.\n\nExamples that belong on Qualifiers, not Patient/ECG/Rule:\n\n- Anatomy, treatment, guideline disagreements\n- “This diagnosis is not possible under these clinical conditions”\n- “If T and R look swapped in the delineation indexes, ignore this chain”\n- Matching long uploaded notes to a special literature condition\n\n`qualifies` may target **any** node type, including Patient.\n\nIf the book has both a formula and prose: the formula (ECG, Patient, or Rule) **and** a Qualifier.\n\n\n---\n\n\n# Qualifier extraction\n\nA Qualifier is cited prose for the reasoning agent. It is not scored. Confidence numbers are not invented.\n\nThe math engine evaluates ECG formulas, Patient leaves and Patient formulas, and Rule formulas. Anything the book says that cannot be those formulas belongs on a Qualifier, so the reviewer can keep, enable, disable, or restrict a diagnosis after the engine finishes. The application skill says what that review is allowed to do.\n\n## When to use which node\n\n- **ECG** — formula over ECG names in `propose_tree`, or `write_ecg_script` when the value needs the waveform or fiducials (read `ecg_scripts`). Several tracing facts become one ECG parent.\n- **Patient** — a subject leaf (`age`, `sex`, `chest_pain`, `systolic_blood_pressure`; id = JSON key) or a formula over Patient names. Age, sex, pain, and blood pressure used as criterion inputs are Patient nodes.\n- **Diagnosis** — named condition or occlusion site.\n- **Rule** — formula that mixes ECG parents, Patient parents, and other rules (boolean or numeric).\n- **Qualifier** — caveats, anatomy, treatment, guideline fights, delineation-mistrust, document-matching conditions, labs **not** in subject.\n\nA cutoff the book writes as a number goes in the formula as that number. A range, an approximation, or no cutoff stays in Qualifier text, in the book's wording. A tautology ECG formula (true on every tracing) is not a criterion; encode the actual test, or put the prose on a Qualifier.\n\n## Formula first\n\nAdd a Qualifier only when the information cannot be a formula. When another section restates a rule that is already on the graph, cite that rule with `add_citation` instead of adding a Qualifier.\n\n**Rule formula.** An age- and sex-dependent ST cut-off (for example men over 40 with at least 2 mm ST elevation in V2–V3) belongs in the Rule formula: Patient nodes for `age` and `sex`, the ECG feature for the lead, and the numeric cut-off in the expression. Build that Rule once.\n\n**Restatement.** If a later section repeats the same cut-off in prose, call `add_citation` on that Rule with the new finding ids. Do not add a second Qualifier for the same threshold.\n\n**Still a Qualifier.** \"With a paced rhythm, ST-T findings cannot be read reliably\" stays a Qualifier: paced rhythm can be a Rule trigger, but limiting how ST-T is interpreted is reviewer judgement (`interpret` / disable on the ST-T diagnoses), not a formula.\n\nA Qualifier qualifies the node the sentence is about. A comment on a measurement qualifies that ECG or Patient node. A comment on whether the condition holds qualifies the Diagnosis.\n\nWhen the passage states a different shape, write that shape.\n\n## Targets, effect, and condition\n\nEvery Qualifier states what it changes and how it switches on. Code infers `activation` from `condition` (`triggered` for boolean, `text` for text).\n\n### targets\n\nNode ids the Qualifier affects: an ECG feature, a Rule, or a Diagnosis. Pass `targets` on `propose_tree`. Code writes `qualifies` edges from that list. If you pass outgoing `qualifies` edges instead, code fills `targets` from those edges. The two stay in sync.\n\n### effect\n\n`{\"kind\": \"...\", \"how\": \"<one prose line>\"}`. The line is for the reasoning worker; code does not apply it.\n\n- `adjust_input` — change how an ECG or Patient input is read\n- `override_result` — change a Rule result\n- `enable_dx` — allow a diagnosis the engine did not fire\n- `disable_dx` — leave a diagnosis undetermined\n- `interpret` — mention a cause or reading without changing scored truth\n\n### condition\n\n**boolean** — `{\"type\": \"boolean\", \"trigger\": [\"Node_Id\"]}`. The comment applies when those nodes are true in graph state: an ECG feature, a Patient node, a Rule result, or a Diagnosis status. Code writes `triggers` edges from that list.\n\n**text** — `{\"type\": \"text\", \"text\": \"<prose>\"}`. The condition needs judgement or patient-context documents that are not stored on a Patient node.\n\nA child Qualifier may trigger on a parent's judged text fact: `{\"type\": \"boolean\", \"trigger\": [\"Q_parent\"]}` when the child matters solely after that parent applies. Otherwise write one Qualifier.\n\nExamples:\n\n- Paced rhythm already encoded as a Rule, limiting ST-T reading: boolean trigger `Paced_Rhythm_Rule`, effect `disable_dx` on the ST-T diagnoses.\n- Low voltage that may be body habitus or effusion: text condition, effect `interpret` on `Low_QRS_Voltage`.\n- \"If inferior ST is present, also watch for AV block\": boolean trigger from the inferior-ST Rule, effect on the AV-block diagnosis.\n- \"When the shock rule is true, do not use this ST cutoff\": boolean trigger from the shock Rule.\n\n## Edges\n\nIn `propose_tree`:\n\n- Qualifier `-qualifies->` ECG, Patient, Rule, Diagnosis, or Qualifier: `targets`, or `outgoing: [{to, relationship: \"qualifies\"}]`\n- ECG, Patient, Rule, Diagnosis, or a text-condition Qualifier `-triggers->` a boolean Qualifier: `condition.trigger`, or `incoming: [{from, relationship: \"triggers\"}]`\n\n## Fields\n\n| Field | Who reads it | How to write it |\n|---|---|---|\n| `text` | Reasoning agent | Caveat, exclusion, or the condition under which to enable or disable a node. |\n| `targets` | Graph + reasoning agent | ECG, Rule, or Diagnosis ids this Qualifier affects. |\n| `effect` | Reasoning agent | `{kind, how}` as above. |\n| `condition` | Graph walk + reasoning agent | boolean `{type, trigger}` or text `{type, text}`. |\n| `description` | Human | Simpler wording than `text`. |\n| `findings` | Node history | Finding ids from `ask_sections`. Code expands to quote spans. |\n\n\n## Configuration instructions\n\nAuditing:\nvalidate_graph is hygiene. Before save_graph, read_skill(\"audit_quality\")\nand apply that checklist. Inspect, fix with the same write tools, then save.\n\n",
+  "v7_tool_names": [
+    "add_citation",
+    "add_task",
+    "apply_global_rule",
+    "ask_sections",
+    "decide_finding",
+    "delete_memory",
+    "delete_node",
+    "describe_ecg_features",
+    "discard_draft",
+    "fail_sections",
+    "feedback",
+    "find_sections",
+    "finish_sections",
+    "get_graph_summary",
+    "get_node_details",
+    "link_cross_reference",
+    "list_files",
+    "list_global_rules",
+    "list_nodes",
+    "list_sections",
+    "list_tasks",
+    "merge_nodes",
+    "propose_tree",
+    "query_node_names",
+    "read_findings",
+    "read_history",
+    "read_ledger",
+    "read_skill",
+    "record_conflict",
+    "record_global_rule",
+    "refine_criterion",
+    "remove_from_draft",
+    "resolve_conflict",
+    "save_graph",
+    "show_subtree",
+    "split_node",
+    "supersede_edition",
+    "update_task",
+    "validate_graph",
+    "view_draft",
+    "write_ecg_script",
+    "write_handoff",
+    "write_memory"
+  ]
+}

@@ -1,0 +1,22 @@
+MEDICATION RECONCILIATION
+
+City General Hospital, Acute Cardiac Unit
+Date: 2 November 2026
+Patient: Halina Malinowska, female, 54 years
+Sources: patient interview, her own tablet boxes (brought in by ambulance crew), GP record
+
+Current medicines as taken before admission:
+- Aspirin 75 mg once daily (started in Spain). Taking it.
+- Ticagrelor 90 mg twice daily (started in Spain). NOT TAKING: see below.
+- Atorvastatin 80 mg once at night (increased from 20 mg in Spain). Taking it.
+- Bisoprolol 2.5 mg once daily (started in Spain). Taking it.
+- Ramipril 5 mg once daily. Taking it.
+- Metformin 1 g twice daily. Taking it.
+
+Ticagrelor: the patient says she stopped ticagrelor herself on 28 October 2026, five days before this admission, because of repeated nosebleeds and bleeding gums. She kept taking aspirin. She did not tell her GP or any doctor. The box she brought in has tablets left. She has no stent card or discharge papers with her.
+
+Allergies: none known.
+
+Action: ED and cardiology team informed about the stopped ticagrelor.
+
+Completed by: Ward pharmacist, M. Lewandowski

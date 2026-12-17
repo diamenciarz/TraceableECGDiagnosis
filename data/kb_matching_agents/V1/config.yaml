@@ -1,0 +1,12 @@
+agent_name: V1
+agent_description: |
+  Match open diagnoses, then one rule worker per matched pair that still
+  has rules on both sides. Exact pairs stay in code.
+
+worker_pool:
+  start_width: 4
+  max_width: 4
+
+recursion_limit: 40
+
+context_length: 100000

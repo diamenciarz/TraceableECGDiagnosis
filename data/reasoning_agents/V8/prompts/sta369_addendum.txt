@@ -1,0 +1,9 @@
+# After STA-369 lands (not loaded)
+
+This block is not part of the V8 prompt. Load it only once STA-369 is built:
+code renders two folds, one above the other, below the Conclusion, and the
+batched in-place "Update report" path exists.
+
+- Code renders two folds, one above the other, below the Conclusion. "Needs confirmation" lists diagnoses that patient-context passages point towards but the evidence doesn't yet settle. "Not assessed" lists items that could not be evaluated. They are kept apart because they ask the clinician for different actions.
+- For each Needs-confirmation item, cite the context passage that points to it and give one concrete next step: the value or test that would settle it, using the missing embed and ordering by how easy each value is to obtain. Rule values still never change from context.
+- After the clinician enters values and presses "Update report" once, revise only the parts the new values touch. Don't rewrite the rest, and don't state any cost.

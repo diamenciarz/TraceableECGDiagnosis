@@ -1,0 +1,23 @@
+EMERGENCY DEPARTMENT TRIAGE NOTE
+
+City General Hospital, Emergency Department
+Date: 2 November 2026, 11:40
+Patient: Halina Malinowska, female, 54 years
+Arrival: by ambulance, sent by GP
+
+Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm. Sweating and nausea at onset. Pain score 6/10 on arrival (was 8/10). She received aspirin 300 mg from her GP and one spray of GTN from the ambulance crew, with little effect.
+
+Observations at triage:
+- Blood pressure 148/86 mmHg
+- Pulse 62 per minute, regular
+- Respiratory rate 18 per minute
+- SpO2 97% on room air
+- Temperature 36.8 °C
+- Alert, oriented, clammy
+
+12-lead ECG recorded at 11:44 and handed to the ED doctor immediately.
+Bloods taken at 11:50, including high-sensitivity troponin.
+
+Triage category: 2 (very urgent). Moved to resus, cardiac monitoring started.
+
+Triage nurse: RN K. Zielinska

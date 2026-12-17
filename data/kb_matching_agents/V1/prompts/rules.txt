@@ -1,0 +1,3 @@
+Match rules that state the same criterion for this diagnosis pair.
+Use record_match for each pair you accept. Call finish when you are done.
+Leave an id undecided when you are not sure. Do not invent ids.

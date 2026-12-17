@@ -1,0 +1,439 @@
+.evaluation-page {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  background: #0b1114;
+  color: #e8eef2;
+}
+
+.evaluation-page-header {
+  flex-shrink: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.evaluation-page-header h2 {
+  font-size: 1.05rem;
+}
+
+.evaluation-layout {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "datasets results"
+    "setup results"
+    "select results"
+    "run results";
+  gap: 8px;
+  padding: 8px 14px 12px;
+}
+
+.evaluation-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #f0a8a8;
+}
+
+.evaluation-area {
+  min-height: 0;
+  overflow: auto;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #0d1418;
+}
+
+.evaluation-area-datasets { grid-area: datasets; max-height: 22vh; }
+.evaluation-area-setup { grid-area: setup; max-height: 28vh; }
+.evaluation-area-select { grid-area: select; }
+.evaluation-area-run { grid-area: run; max-height: 28vh; }
+.evaluation-area-results { grid-area: results; }
+
+.evaluation-area-datasets.is-collapsed {
+  max-height: 2.4rem;
+}
+
+.evaluation-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.evaluation-section-header h3 {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.evaluation-section-actions {
+  display: flex;
+  gap: 6px;
+  align-items: start;
+}
+
+.evaluation-dataset-upload {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+}
+
+.evaluation-dataset-format {
+  max-width: 22rem;
+  margin: 0;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #9eb0b8;
+}
+
+.evaluation-dataset-format summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.evaluation-dataset-format pre {
+  margin: 6px 0 0;
+  white-space: pre-wrap;
+  font: inherit;
+}
+
+.evaluation-dataset-errors {
+  margin: 8px 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.78rem;
+}
+
+.evaluation-dataset-errors [data-kind="error"] {
+  color: #f0a8a8;
+}
+
+.evaluation-dataset-errors [data-kind="warning"] {
+  color: #e6c07b;
+}
+
+.evaluation-page .patient-signal-tree .patient-context-patient-list {
+  flex: 0 0 auto;
+  min-height: auto;
+}
+
+.evaluation-controls,
+.evaluation-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px 14px;
+}
+
+.evaluation-dataset-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.82rem;
+}
+
+.evaluation-setup-agents {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.evaluation-setup-agent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: end;
+  font-size: 0.82rem;
+}
+
+.evaluation-setup-line {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+}
+
+.evaluation-coverage-warning {
+  margin: 8px 0;
+  font-size: 0.78rem;
+  color: #e6c07b;
+}
+
+.evaluation-coverage-warning p {
+  margin: 0 0 4px;
+  font-weight: 650;
+}
+
+.evaluation-coverage-warning ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.evaluation-matrix-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #0d1418;
+  padding: 4px 0 8px;
+}
+
+.evaluation-matrix-header-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.evaluation-column-label {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.evaluation-column-label:disabled {
+  color: #9eb0b8;
+  cursor: not-allowed;
+}
+
+.evaluation-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+}
+
+.evaluation-cell[data-disabled="true"] {
+  color: #9eb0b8;
+}
+
+.evaluation-cell-done {
+  color: #9ddeaf;
+}
+
+.evaluation-cell-outdated,
+.evaluation-cell-legacy {
+  color: #9eb0b8;
+}
+
+.evaluation-cell-failed {
+  color: #f0a8a8;
+}
+
+.evaluation-cell-stopped {
+  color: #e6c36a;
+  font-weight: 600;
+}
+
+.evaluation-stopped-banner {
+  margin: 0 0 8px;
+  color: #e6c36a;
+}
+
+.evaluation-gt-chip {
+  display: inline-block;
+  margin: 0 4px 2px 0;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #182228;
+  font-size: 0.75rem;
+}
+
+.evaluation-split-slot {
+  min-width: 8rem;
+  min-height: 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.evaluation-split-select {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+}
+
+.evaluation-split-counts,
+.evaluation-split-warning {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #c5d4dc;
+}
+
+.evaluation-split-editor {
+  flex: 1 0 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 0;
+}
+
+.evaluation-split-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.evaluation-split-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #182228;
+  font-size: 0.75rem;
+}
+
+.evaluation-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.evaluation-table th,
+.evaluation-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.evaluation-table th {
+  font-weight: 650;
+  color: #c5d4dc;
+}
+
+.evaluation-verdict-pass {
+  color: #9ddeaf;
+}
+
+.evaluation-verdict-fail {
+  color: #f0a8a8;
+}
+
+.evaluation-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+}
+
+.evaluation-metrics p {
+  margin: 0;
+}
+
+.evaluation-metrics-note {
+  color: #9eb0b8;
+  max-width: 46rem;
+}
+
+.evaluation-diagnosis-note {
+  display: block;
+  margin-top: 2px;
+  color: #c5d4dc;
+  font-size: 0.75rem;
+}
+
+.evaluation-cost-counter {
+  font-size: 0.82rem;
+}
+
+.evaluation-cost-counter p {
+  margin: 0;
+}
+
+.evaluation-split-marker {
+  color: #ffdca4;
+}
+
+.evaluation-previous.home-model-list {
+  max-height: none;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.evaluation-previous .signal-open-button {
+  width: 100%;
+  max-width: 48rem;
+  justify-content: flex-start;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.evaluation-previous .signal-open-button.is-active {
+  background: rgba(46, 96, 106, 0.98);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+.evaluation-page .patient-context-signals .evaluation-table {
+  width: 100%;
+}
+
+.evaluation-page .patient-context-row > input[type="checkbox"] {
+  flex: 0 0 auto;
+}
+
+.evaluation-area[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.dataset-metadata-pane {
+  min-height: 0;
+  overflow: auto;
+  padding: var(--space-3, 8px) var(--space-4, 12px);
+  font-size: var(--text-sm, 0.82rem);
+}
+
+.dataset-metadata-pane section {
+  margin-bottom: var(--space-4, 12px);
+}
+
+.dataset-metadata-pane strong {
+  display: block;
+  margin-bottom: var(--space-2, 4px);
+}
+
+.dataset-metadata-pane p {
+  margin: 0;
+}
+
+.dataset-metadata-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-4, 12px);
+}
+
+.dataset-metadata-table th,
+.dataset-metadata-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--space-2, 4px) var(--space-3, 8px) var(--space-2, 4px) 0;
+}
+
+.dataset-metadata-unknown {
+  color: var(--text-muted, #9aa6b2);
+  font-style: italic;
+}
+
+.dataset-metadata-context {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

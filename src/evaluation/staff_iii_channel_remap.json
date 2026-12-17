@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "issue": "STA-479",
+  "tolerance_mV": 0.075,
+  "window_seconds": 10,
+  "citation": "docs/specs/STA-479/investigation.md",
+  "permutations": {
+    "limb_first_under_staff_names": {
+      "description": "Nine stored channels are limb-first (I, II, III, V1-V6) while the PhysioNet header uses STAFF order (V1-V6, I, II, III).",
+      "header_order": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "I",
+        "II",
+        "III"
+      ],
+      "stored_as": [
+        "I",
+        "II",
+        "III",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "header_name_to_true_lead": {
+        "V1": "I",
+        "V2": "II",
+        "V3": "III",
+        "V4": "V1",
+        "V5": "V2",
+        "V6": "V3",
+        "I": "V4",
+        "II": "V5",
+        "III": "V6"
+      }
+    }
+  },
+  "records": {
+    "004a": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 3.4012,
+        "p95_mV": 0.5594,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0256,
+        "p95_mV": 0.0031,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md",
+      "limb_orientation_not_independently_verified": true
+    },
+    "004b": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 1.6306,
+        "p95_mV": 0.23,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0181,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md",
+      "limb_orientation_not_independently_verified": true
+    },
+    "004c": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 2.2531,
+        "p95_mV": 0.8094,
+        "fail_windows": 29,
+        "counted_windows": 29
+      },
+      "after": {
+        "max_mV": 0.0137,
+        "p95_mV": 0.0037,
+        "fail_windows": 0,
+        "counted_windows": 29
+      },
+      "citation": "docs/specs/STA-479/investigation.md",
+      "limb_orientation_not_independently_verified": true
+    },
+    "004d": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 2.1613,
+        "p95_mV": 0.2356,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0187,
+        "p95_mV": 0.0031,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md",
+      "limb_orientation_not_independently_verified": true
+    },
+    "005a": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 1.4056,
+        "p95_mV": 0.4775,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.015,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "005b": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 13.7094,
+        "p95_mV": 0.6031,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0112,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "005c": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 10.2625,
+        "p95_mV": 1.0575,
+        "fail_windows": 17,
+        "counted_windows": 17
+      },
+      "after": {
+        "max_mV": 1.4456,
+        "p95_mV": 0.0356,
+        "fail_windows": 2,
+        "counted_windows": 17
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "006b": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 1.3438,
+        "p95_mV": 0.3331,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0106,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "006c": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 1.1819,
+        "p95_mV": 0.33,
+        "fail_windows": 35,
+        "counted_windows": 35
+      },
+      "after": {
+        "max_mV": 0.0094,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 35
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "006d": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 1.1156,
+        "p95_mV": 0.3263,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 0.0281,
+        "p95_mV": 0.0025,
+        "fail_windows": 0,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "089b": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 35.1069,
+        "p95_mV": 0.7446,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after": {
+        "max_mV": 35.7969,
+        "p95_mV": 0.0044,
+        "fail_windows": 2,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "089c": {
+      "permutation": "limb_first_under_staff_names",
+      "before": {
+        "max_mV": 35.5444,
+        "p95_mV": 0.7131,
+        "fail_windows": 45,
+        "counted_windows": 45
+      },
+      "after": {
+        "max_mV": 41.0744,
+        "p95_mV": 0.0038,
+        "fail_windows": 3,
+        "counted_windows": 45
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    },
+    "089e": {
+      "permutation": "limb_first_under_staff_names",
+      "read": {
+        "dat_channels": 11,
+        "byte_offset": 512,
+        "drop_columns": [
+          0,
+          1
+        ],
+        "column_0": "constant 21845 on every sample",
+        "column_1": "stepping dummy (values 0, 63, 127); not an ECG lead",
+        "then": "apply limb_first_under_staff_names to the remaining 9 columns"
+      },
+      "before": {
+        "note": "9-channel read of the 11-channel file (what wfdb and the current loader do using the .hea n_sig=9). The constant 21845 appears as 13.653125 mV and is present on 81.8% of samples in at least one misaligned lead.",
+        "max_mV": 14.2225,
+        "p95_mV": 13.6825,
+        "fail_windows": 30,
+        "counted_windows": 30,
+        "fraction_samples_with_21845_on_any_misread_lead": 0.818
+      },
+      "after": {
+        "max_mV": 0.20375,
+        "p95_mV": 0.003125,
+        "fail_windows": 1,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md",
+      "precordials_verified_through_089d": {
+        "same_signal_as_excluded_089d": true,
+        "references": [
+          "089a",
+          "089f"
+        ],
+        "hungarian_assignment": "identity",
+        "correlation_range": "0.89-0.98"
+      }
+    }
+  },
+  "excluded": {
+    "089d": {
+      "reason": "duplicate_of_089e",
+      "not_loadable": true,
+      "keeps_record": "089e",
+      "089e_label": "post_cathlab",
+      "evidence": {
+        "physionet_089e_read_as_11_channels_drop_columns_0_1_array_equal_089d_dat_on_all_9_leads": true,
+        "uploaded_089d_signal_npy_array_equal_089d_dat_on_all_9_header_named_leads": true,
+        "shared_einthoven_failing_window_s": 68.07,
+        "089d_label": "278 s proximal RCA inflation, territory II/III/aVF from 0 to 278000; diagnoses empty",
+        "inferior_ST_vs_089b_mV": "flat at about -0.03 in every 30 s slot (measured -0.037 to -0.022 in II and III)",
+        "089c_same_patient_RCA_inflation": "II/III dST rises to about +0.21/+0.30 mV by 180 s and falls after deflation at 314 s (measured +0.28/+0.32 in the 180-210 s slot)",
+        "physionet_sha256": "9c578d208211710af6e991da944d59993622ae7fddd74e408eef24de81663112",
+        "not_upstream_truncation": "PhysioNet 089d.dat is a copy of the 089e post-cathlab ECG behind a 468554-sample header, not a truncated inflation recording."
+      },
+      "before": {
+        "max_mV": 1.47,
+        "p95_mV": 0.3031,
+        "fail_windows": 30,
+        "counted_windows": 30
+      },
+      "after_if_remapped": {
+        "max_mV": 0.2038,
+        "p95_mV": 0.0031,
+        "fail_windows": 1,
+        "counted_windows": 30
+      },
+      "citation": "docs/specs/STA-479/investigation.md"
+    }
+  },
+  "not_remapped_same_patients": {
+    "comment": "These recordings of patients 4-6 and 89 already satisfy I+III=II on every 10 s window. They are not in records[]. No other tune-split record showed this rotation (001b, 001c, 096c, 096d are burst/dropout artifacts, not a 3-channel rename).",
+    "record_ids": [
+      "005d",
+      "006a",
+      "006e",
+      "089a",
+      "089f"
+    ],
+    "citation": "docs/specs/STA-479/investigation.md"
+  },
+  "notes": {
+    "089e": "Not corrupt and not excluded. The PhysioNet .hea says 9 channels; the .dat is 512 + 300000 x 11 x 2 bytes. The embedded 512-byte header lists dum1, dum1, V1..V6, I, II, III. After dropping columns 0-1, columns 2-4 satisfy Einthoven and the limb-first map applies. Do not describe 21845 as a documented filler. The 11-channel read is selected only by records.089e.read, never by sniffing file size. Precordials are verified through the excluded 089d copy (sample-identical) against 089a and 089f (Hungarian identity, r 0.89-0.98).",
+    "list_reconciliation": "Researcher's 520-record survey (first ~20 s) found exactly 14 limb-first records: 004a-d, 005a-c, 006b-d, 089b-e. This table remaps 13 of them (004a-d, 005a-c, 006b-d, 089b, 089c, 089e). 089d is excluded as a duplicate of 089e, not remapped and not loadable for evaluation.",
+    "089d_excluded_duplicate": "Do not describe 089d as upstream truncation and do not write that note on label.json. load_record(\"089d\") raises StaffIIIExcludedRecordError. The default list_processed_records drops 089d and still returns the other records, without raising, even though index.csv lists 089d. Which label the shared signal carries is Stan's call; exclusion is the default until then."
+  }
+}

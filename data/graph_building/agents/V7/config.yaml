@@ -1,0 +1,55 @@
+agent_name: V7
+agent_description: |
+  One lead plans the graph, dispatches short-lived section workers, and
+  integrates their findings. Workers get the dispatched section in the first
+  message, call submit_finding per finding, and finalize. The lead does not
+  read section text. Related-node briefings include name, type, value, formula,
+  description, and sorted neighbour names, with no character clip. ECG formulas
+  combine ECG nodes. Patient formulas combine Patient nodes. Rules mix those
+  parents. Diagnosis titles use book-title capitals.
+
+full_related_node_briefings: true
+
+# Writable Patient-node datatypes for this builder (STA-335). Readers on every
+# version accept enum; only V7 writes it.
+patient_datatypes:
+  - bool
+  - number
+  - enum
+
+# Shared worker error policy (STA-314): retry 429s, abort on ModelUnreachable.
+worker_error_policy: true
+
+audit_instructions: |
+  validate_graph is hygiene. Before save_graph, read_skill("audit_quality")
+  and apply that checklist. Inspect, fix with the same write tools, then save.
+
+# Shared worker pool (STA-316). start_width is the current V6 value (4):
+# provider/machine rate-limit width, not a tuned quality parameter.
+# max_width is the thread / file-handle safety ceiling; also a
+# provider/machine limit, not a quality parameter.
+worker_pool:
+  start_width: 4
+  max_width: 16
+max_ask_sections: 10
+
+prefix_skills:
+  - application
+  - node_types
+  - qualifiers
+
+on_demand_skills:
+  - default_build
+  - audit_quality
+  - revise_graph
+  - ecg_scripts
+
+context_editing:
+  clear_high_tokens: 220000
+  clear_low_tokens: 120000
+  keep_pairs: 3
+  exclude_tools: []
+  # Provider's published cache read multiplier for the 5-minute TTL in use.
+  cache_read_ratio: 0.1
+  # Provider's published cache write multiplier for the 5-minute TTL in use.
+  cache_write_ratio: 1.25

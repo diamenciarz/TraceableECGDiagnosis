@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecgpipeline"
+version = "0.1.0"
+description = "Rule-based heart disease diagnosis grounded by medical literature: literature → knowledge graph → diagnosis → evaluation"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bm25s==0.3.14",
+]
+
+[project.scripts]
+ecgpipeline = "ecgpipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+# Mutation testing is not part of the default pytest command.
+# Run with: .venv/bin/mutmut run
+[tool.mutmut]
+source_paths = ["src"]
+only_mutate = [
+    "src/graph_building/lead_worker.py",
+    "src/graph_building/workers.py",
+    "src/graph_building/section_structure.py",
+    "src/graph_building/unused_nodes.py",
+    "src/app/case_session.py",
+    "src/reasoning/lead_worker.py",
+    "src/reasoning/read_tools.py",
+    "src/reasoning/wiki_pages.py",
+    "src/reasoning/wiki_index.py",
+    "src/reasoning/refs.py",
+    "src/reasoning/citation_grammar.py",
+    "src/reasoning/run_scope.py",
+]
+pytest_add_cli_args = [
+    "-q",
+    "--tb=line",
+    "--deselect=tests/reasoning/test_read_tools.py::test_measure_inspect_size_script_on_saved_run",
+]
+pytest_add_cli_args_test_selection = [
+    "tests/graph_building/test_section_structure.py",
+    "tests/graph_building/test_unused_nodes.py",
+    "tests/graph_building/test_sta204_unused_nodes.py",
+    "tests/graph_building/test_sta207_content_overlap.py",
+    "tests/graph_building/test_sta194_ask_sections.py",
+    "tests/graph_building/test_sta203_stated_figures.py",
+    "tests/graph_building/test_sta149_certainty_quotes.py",
+    "tests/graph_building/test_lead_worker.py",
+    "tests/graph_building/test_sta210_lead_worker.py",
+    "tests/graph_building/test_workers.py",
+    "tests/graph_building/test_findings_recovery.py",
+    "tests/graph_building/test_worker_inputs.py",
+    "tests/graph_building/test_source_agnostic.py",
+    "tests/viewer/test_case_session.py",
+    "tests/viewer/test_u7_run_button.py",
+    "tests/reasoning/test_refs.py",
+    "tests/reasoning/test_citation_grammar.py",
+    "tests/reasoning/test_wiki_pages.py",
+    "tests/reasoning/test_wiki_index.py",
+    "tests/reasoning/test_read_tools.py",
+    "tests/reasoning/test_sta166_lead_worker.py",
+]
+use_git_change_detection = false
+mutate_only_covered_lines = true
+also_copy = [
+    "pyproject.toml",
+    "tests/",
+    "data/graph_building/agents/",
+    "data/reasoning_agents/",
+    "fixtures/",
+]
+
