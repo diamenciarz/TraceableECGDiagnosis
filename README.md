@@ -3,7 +3,7 @@
 Rule-based heart disease diagnosis grounded in medical literature (master's thesis code, Maastricht University).
 The app has a Python backend (API on `http://127.0.0.1:8000`) and a React frontend (UI on `http://localhost:5173`).
 
-Requires Python 3.12+ and Node.js 20+. The backend setup below uses uv; an alternative without uv follows it.
+Requires Python 3.12+ and Node.js 22.18.0 or newer in the 22.x line, or Node.js 24.11.0 or newer. The backend setup below uses uv; an alternative without uv follows it.
 
 ## Install uv
 
@@ -53,6 +53,16 @@ python -m ecgpipeline viewer
 ~~~
 
 Frontend (terminal 2):
+
+Before installing the frontend dependencies, check the Node.js version:
+
+~~~bash
+node --version
+~~~
+
+Some frontend packages require Node.js `^22.18.0 || >=24.11.0`, meaning 22.18.0 or newer within 22.x, or 24.11.0 or newer. On an older version, such as 22.14.0, `npm ci` prints many `npm warn EBADENGINE Unsupported engine` messages. Node.js 23 does not meet this requirement.
+
+If the version is too old, install a supported version from the [Node.js download page](https://nodejs.org/en/download), such as the current 24 LTS release. Then open a new terminal and check `node --version` again before running the commands below.
 
 ~~~bash
 cd apps/viewer
