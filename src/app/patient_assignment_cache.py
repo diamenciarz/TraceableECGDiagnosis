@@ -205,6 +205,46 @@ def _finished_assignment(payload: dict[str, Any] | None) -> dict[str, Any] | Non
     return payload
 
 
+EXAMPLE_CACHE_DIR = Path(__file__).resolve().parents[2] / "data" / "demo" / "example-cache"
+EXAMPLE_MATCH_FIELDS = ("signal_content", "context_hash", "patient_nodes_hash")
+
+
+def _load_example_assignment(
+    patient_id: str,
+    signal_id: str,
+    graph_path: str,
+    *,
+    patient_id_inputs: dict[str, Any] | None = None,
+) -> dict[str, Any] | None:
+    """Bundled example context, used only when no saved cache matches.
+
+    The example was produced for the bundled demo patient. It is accepted when
+    the recording, its context documents and the knowledge base's Patient nodes
+    match the ones it was made from, whatever model or prompt is selected now.
+    """
+    if not EXAMPLE_CACHE_DIR.is_dir():
+        return None
+    try:
+        current = _inputs_for(graph_path, patient_id, signal_id, patient_id_inputs)
+    except Exception:
+        return None
+    for path in sorted(EXAMPLE_CACHE_DIR.glob("*.json")):
+        payload = _finished_assignment(_read_assignment_payload(path))
+        if payload is None:
+            continue
+        if str(payload.get("patient_id") or "") != str(patient_id):
+            continue
+        if str(payload.get("signal_id") or "") != str(signal_id):
+            continue
+        saved = payload.get("inputs")
+        if not isinstance(saved, dict):
+            continue
+        if all(str(saved.get(field) or "") == str(current.get(field) or "") and str(current.get(field) or "")
+               for field in EXAMPLE_MATCH_FIELDS):
+            return payload
+    return None
+
+
 def load_assignment_cache(
     graph_path: str,
     patient_id: str,
@@ -222,6 +262,10 @@ def load_assignment_cache(
     except Exception:
         path = None
         payload = None
+    if payload is None:
+        payload = _load_example_assignment(patient_id, signal_id, graph_path, patient_id_inputs=inputs)
+        if payload is not None:
+            return payload
     if payload is not None:
         if is_legacy_entry(CACHE_NAME, payload):
             if allow_legacy:

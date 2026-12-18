@@ -1,0 +1,1576 @@
+{
+  "schema_version": 2,
+  "status": "ok",
+  "kb_id": "run_build_20261203_225507_Graph",
+  "kb_hash": "kb1:a285d14c02bc9935",
+  "graph_path": "run_build_20261203_225507/Graph.graphml",
+  "patient_id": "Demo_patient_E",
+  "signal_id": "uploaded:Demo_patient_E/E55",
+  "assignments": [
+    {
+      "node_name": "acs_prompt_revascularization",
+      "label": "ACS Prompt Revascularization Context",
+      "datatype": "bool",
+      "subject_key": "acs_prompt_revascularization",
+      "description": "Whether ACS prompted rapid coronary revascularization with a single preprocedural baseline value.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:1f4bdc757ab1d047"
+    },
+    {
+      "node_name": "acute_ischemic_symptoms",
+      "label": "Acute Ischemic Symptoms",
+      "datatype": "bool",
+      "subject_key": "acute_ischemic_symptoms",
+      "description": "Symptoms considered consistent with acute myocardial ischemia.",
+      "unit": "",
+      "quotes": [
+        "Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm. Sweating and nausea at onset.",
+        "She describes central, heavy chest pain that started at about 08:30 while she was walking the dog. It goes into her left arm, she felt sweaty and sick with it, and it has not settled with rest.",
+        "She says the pain feels \"the same as the heart attack in Spain, only a bit less\".",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 311,
+          "end": 504
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 187,
+          "end": 327
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 802,
+          "end": 883
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:ecd6b4d1efc27f00",
+      "status": "clear"
+    },
+    {
+      "node_name": "acute_mi_event_after_prior_mi",
+      "label": "Acute MI Event After Prior MI",
+      "datatype": "bool",
+      "subject_key": "acute_mi_event_after_prior_mi",
+      "description": "Whether a new acute MI event has been identified after a prior MI.",
+      "unit": "",
+      "quotes": [
+        "Central chest pain since about 08:30 today.",
+        "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L\n- 12:50: 131 ng/L"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 306,
+          "end": 349
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3154
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:d2d28d2e162e7ad9",
+      "status": "clear"
+    },
+    {
+      "node_name": "acute_myocardial_ischemia_evidence",
+      "label": "Evidence of Acute Myocardial Ischemia",
+      "datatype": "bool",
+      "subject_key": "acute_myocardial_ischemia_evidence",
+      "description": "Clinical and/or ECG evidence supporting acute myocardial ischemia.",
+      "unit": "",
+      "quotes": [
+        "She describes central, heavy chest pain that started at about 08:30 while she was walking the dog. It goes into her left arm, she felt sweaty and sick with it, and it has not settled with rest.",
+        "She says the pain feels \"the same as the heart attack in Spain, only a bit less\".",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 311,
+          "end": 504
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 802,
+          "end": 883
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:5a9906841637f0f4",
+      "status": "clear"
+    },
+    {
+      "node_name": "age",
+      "label": "Age",
+      "datatype": "number",
+      "subject_key": "age",
+      "description": "Patient age in years.",
+      "unit": "",
+      "quotes": [
+        "Patient: Halina Malinowska, date of birth 12/03/1972 (54 years), female",
+        "Patient: Halina Malinowska, female, 54 years",
+        "Re: Mrs Halina Malinowska, date of birth 12/03/1972 (54 years), female",
+        "age: 54"
+      ],
+      "spans": [
+        {
+          "doc_id": "Demo_patient_E/E55/context.txt",
+          "start": 0,
+          "end": 7
+        },
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 118,
+          "end": 188
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 107,
+          "end": 151
+        },
+        {
+          "doc_id": "documents/demo-e-03-nursing-note-collateral-history-a.txt",
+          "start": 98,
+          "end": 142
+        },
+        {
+          "doc_id": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+          "start": 98,
+          "end": 142
+        },
+        {
+          "doc_id": "documents/demo-e-05-medication-reconciliation.txt",
+          "start": 91,
+          "end": 135
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 138,
+          "end": 209
+        }
+      ],
+      "value": 54,
+      "candidate_set_hash": "csh1:ecd03390a71d0138",
+      "status": "clear"
+    },
+    {
+      "node_name": "aivr_present",
+      "label": "Accelerated Idioventricular Rhythm Present",
+      "datatype": "bool",
+      "subject_key": "aivr_present",
+      "description": "Whether accelerated idioventricular rhythm meeting the cited rhythm description is present.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:2a402015adc0a5e2"
+    },
+    {
+      "node_name": "atrial_tachyarrhythmia_run_present",
+      "label": "Atrial Tachyarrhythmia Run Present",
+      "datatype": "bool",
+      "subject_key": "atrial_tachyarrhythmia_run_present",
+      "description": "Whether a run of more than three regular or irregular rapid atrial complexes is present.",
+      "unit": "",
+      "quotes": [
+        "Cardiac monitoring since 11:45. No ventricular tachycardia, no runs of ventricular ectopics, no atrial fibrillation or other atrial tachyarrhythmia."
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3460,
+          "end": 3608
+        }
+      ],
+      "value": false,
+      "candidate_set_hash": "csh1:18d5505dec7f070a",
+      "status": "clear"
+    },
+    {
+      "node_name": "cabg_context",
+      "label": "CABG Context",
+      "datatype": "bool",
+      "subject_key": "cabg_context",
+      "description": "Whether CABG occurred in the relevant procedural period.",
+      "unit": "",
+      "quotes": [
+        "No previous coronary artery bypass surgery or other cardiac surgery"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 1861,
+          "end": 1928
+        }
+      ],
+      "value": false,
+      "candidate_set_hash": "csh1:5432ed522100fcc3",
+      "status": "clear"
+    },
+    {
+      "node_name": "cabg_new_graft_or_native_occlusion",
+      "label": "New Graft or Native Coronary Occlusion",
+      "datatype": "bool",
+      "subject_key": "cabg_new_graft_or_native_occlusion",
+      "description": "Whether a new graft or native coronary occlusion is angiographically documented after CABG.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:846789e87e266a96"
+    },
+    {
+      "node_name": "cabg_new_ischaemic_imaging",
+      "label": "New Ischemic Imaging Evidence After CABG",
+      "datatype": "bool",
+      "subject_key": "cabg_new_ischaemic_imaging",
+      "description": "Imaging evidence of new loss of viable myocardium or a new regional wall-motion abnormality in an ischemic pattern.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:ee8e2599d235284a"
+    },
+    {
+      "node_name": "cabg_new_pathological_q_waves",
+      "label": "New Pathological Q Waves After CABG",
+      "datatype": "bool",
+      "subject_key": "cabg_new_pathological_q_waves",
+      "description": "Whether new pathological Q waves are present after CABG.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:b0cc192a44c6d332"
+    },
+    {
+      "node_name": "cabg_postproc_ctn_rise_percent",
+      "label": "CABG Post-Procedure cTn Rise Percent",
+      "datatype": "number",
+      "subject_key": "cabg_postproc_ctn_rise_percent",
+      "description": "Percent rise in cTn after CABG from baseline.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:9f523d04bcc402bb"
+    },
+    {
+      "node_name": "cabg_preop_ctn_stable_or_falling",
+      "label": "CABG Pre-Procedure cTn Stable or Falling",
+      "datatype": "bool",
+      "subject_key": "cabg_preop_ctn_stable_or_falling",
+      "description": "Whether elevated pre-CABG cTn is stable within the quoted variation or falling.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:2d166fc8b48c0b63"
+    },
+    {
+      "node_name": "cardiac_death",
+      "label": "Cardiac Death",
+      "datatype": "bool",
+      "subject_key": "cardiac_death",
+      "description": "Whether the patient suffered cardiac death.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:6c4ed653b1780de4"
+    },
+    {
+      "node_name": "chest_pain",
+      "label": "Chest Pain",
+      "datatype": "bool",
+      "subject_key": "chest_pain",
+      "description": "Whether chest pain is present with the ECG.",
+      "unit": "",
+      "quotes": [
+        "Central chest pain since about 08:30 today.",
+        "Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm.",
+        "She describes central, heavy chest pain that started at about 08:30 while she was walking the dog.",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 311,
+          "end": 409
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 187,
+          "end": 297
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 306,
+          "end": 349
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:58d567588bac40fc",
+      "status": "clear"
+    },
+    {
+      "node_name": "complete_lbbb_present",
+      "label": "Complete LBBB Present",
+      "datatype": "bool",
+      "subject_key": "complete_lbbb_present",
+      "description": "Whether complete left bundle-branch block is present.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:c77e19cd19a5fb01"
+    },
+    {
+      "node_name": "coronary_thrombus_identified",
+      "label": "Coronary Thrombus Identified",
+      "datatype": "bool",
+      "subject_key": "coronary_thrombus_identified",
+      "description": "Coronary thrombus identified by angiography, intracoronary imaging, or autopsy.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:8469eefb6b17cf82"
+    },
+    {
+      "node_name": "ctn_above_99th_percentile_url",
+      "label": "cTn Above 99th Percentile URL",
+      "datatype": "bool",
+      "subject_key": "ctn_above_99th_percentile_url",
+      "description": "Whether at least one cardiac troponin value is above the assay's 99th percentile upper reference limit.",
+      "unit": "",
+      "quotes": [
+        "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L\n- 12:50: 131 ng/L"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3154
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:510bba15bb1f57fd",
+      "status": "clear"
+    },
+    {
+      "node_name": "ctn_rising_or_falling",
+      "label": "Dynamic cTn Rise or Fall",
+      "datatype": "bool",
+      "subject_key": "ctn_rising_or_falling",
+      "description": "Whether serial cardiac troponin demonstrates a rising and/or falling pattern.",
+      "unit": "",
+      "quotes": [
+        "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L\n- 12:50: 131 ng/L"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3154
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:fafe66ef1091b60d",
+      "status": "clear"
+    },
+    {
+      "node_name": "days_since_prior_mi",
+      "label": "Days Since Prior MI",
+      "datatype": "number",
+      "subject_key": "days_since_prior_mi",
+      "description": "Elapsed days from the previous MI event.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:9d35754b1c1600ea",
+      "status": "conflict",
+      "candidates": [
+        {
+          "subject_key": "days_since_prior_mi",
+          "node_name": "days_since_prior_mi",
+          "label": "Days Since Prior MI",
+          "value": 33,
+          "polarity": "asserted",
+          "quotes": [
+            "Mr Jan Malinowski says the heart attack happened on 30 September 2026, in Malaga, which is 33 days before today's admission."
+          ],
+          "spans": [
+            {
+              "doc_id": "documents/demo-e-03-nursing-note-collateral-history-a.txt",
+              "start": 305,
+              "end": 429
+            }
+          ],
+          "measured_date": "",
+          "unit": "",
+          "lab": ""
+        },
+        {
+          "subject_key": "days_since_prior_mi",
+          "node_name": "days_since_prior_mi",
+          "label": "Days Since Prior MI",
+          "value": 24,
+          "polarity": "asserted",
+          "quotes": [
+            "Mr Piotr Malinowski says the heart attack happened on 9 October 2026, in Malaga, which is 24 days before today's admission."
+          ],
+          "spans": [
+            {
+              "doc_id": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+              "start": 303,
+              "end": 426
+            }
+          ],
+          "measured_date": "",
+          "unit": "",
+          "lab": ""
+        }
+      ]
+    },
+    {
+      "node_name": "death_before_biomarker_confirmation",
+      "label": "Death Before Biomarker Confirmation",
+      "datatype": "bool",
+      "subject_key": "death_before_biomarker_confirmation",
+      "description": "Whether death occurred before biomarkers could be obtained or before they rose sufficiently to identify MI.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:79da5998de219357"
+    },
+    {
+      "node_name": "high_suspicion_acute_ischemic_event",
+      "label": "High Suspicion Acute Ischemic Event",
+      "datatype": "bool",
+      "subject_key": "high_suspicion_acute_ischemic_event",
+      "description": "Whether clinical suspicion for an acute myocardial ischemic event is high.",
+      "unit": "",
+      "quotes": [
+        "Assessment pending ECG report.",
+        "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L\n- 12:50: 131 ng/L",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3154
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3702,
+          "end": 3732
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:c4cf6ea9b28b670a",
+      "status": "clear"
+    },
+    {
+      "node_name": "hours_after_cabg",
+      "label": "Hours After CABG",
+      "datatype": "number",
+      "subject_key": "hours_after_cabg",
+      "description": "Hours elapsed since CABG.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:1847d0db190923ee"
+    },
+    {
+      "node_name": "increased_vpb_count_twofold",
+      "label": "Ventricular Premature Beats Increased Twofold",
+      "datatype": "bool",
+      "subject_key": "increased_vpb_count_twofold",
+      "description": "Whether ventricular premature beats increased twofold per 5-minute interval.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:c17e09b64807a665"
+    },
+    {
+      "node_name": "infarct_territory_restenosis_only",
+      "label": "Infarct Territory Restenosis Only Explanation",
+      "datatype": "bool",
+      "subject_key": "infarct_territory_restenosis_only",
+      "description": "Whether in-stent or post-balloon restenosis in the infarct territory is the sole angiographic explanation, with no other culprit lesion or thrombus.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:76b1fb67ffe2dbae"
+    },
+    {
+      "node_name": "ischemic_symptom_presentation",
+      "label": "Ischemic Symptom Presentation",
+      "datatype": "bool",
+      "subject_key": "ischemic_symptom_presentation",
+      "description": "Chest discomfort or other symptoms considered ischemic.",
+      "unit": "",
+      "quotes": [
+        "Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm. Sweating and nausea at onset.",
+        "She describes central, heavy chest pain that started at about 08:30 while she was walking the dog. It goes into her left arm, she felt sweaty and sick with it, and it has not settled with rest.",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 311,
+          "end": 504
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 187,
+          "end": 327
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:cd0044cb29c0743c",
+      "status": "clear"
+    },
+    {
+      "node_name": "lbbb_concordant_elev_score_5",
+      "label": "LBBB Concordant Elevation Score Criterion",
+      "datatype": "bool",
+      "subject_key": "lbbb_concordant_elev_score_5",
+      "description": "ST elevation >1 mm concordant with a positive QRS and positive T wave in I, aVL, V5, or V6.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:0dfd43dabbee00a2"
+    },
+    {
+      "node_name": "lbbb_discordant_elevation_score_2",
+      "label": "LBBB Discordant Elevation Score Criterion",
+      "datatype": "bool",
+      "subject_key": "lbbb_discordant_elevation_score_2",
+      "description": "ST elevation >5 mm discordant with the QRS in V2, V3, or V4.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:a654561b3a41f905"
+    },
+    {
+      "node_name": "lbbb_negative_qrs_lead_present",
+      "label": "LBBB Negative-QRS Lead Present",
+      "datatype": "bool",
+      "subject_key": "lbbb_negative_qrs_lead_present",
+      "description": "Whether a lead with negative QRS polarity is identified for this criterion.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:f654bce46c6f0660"
+    },
+    {
+      "node_name": "lbbb_negative_qrs_st_elevation_mm",
+      "label": "LBBB Negative-QRS ST Elevation Magnitude",
+      "datatype": "number",
+      "subject_key": "lbbb_negative_qrs_st_elevation_mm",
+      "description": "ST elevation in a lead with a negative QRS complex, in mm.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:0b38ae23da43975d"
+    },
+    {
+      "node_name": "lbbb_positive_qrs_st_deviation_mm",
+      "label": "LBBB Positive-QRS ST Deviation",
+      "datatype": "number",
+      "subject_key": "lbbb_positive_qrs_st_deviation_mm",
+      "description": "ST elevation in a lead with a positive QRS, in millimetres.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:55419ac15637bdc8"
+    },
+    {
+      "node_name": "lbbb_positive_qrs_st_elevation_present",
+      "label": "LBBB Positive-QRS Lead Present",
+      "datatype": "bool",
+      "subject_key": "lbbb_positive_qrs_st_elevation_present",
+      "description": "Whether a lead with positive QRS polarity is identified for this criterion.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:701b415347b345a5"
+    },
+    {
+      "node_name": "lbbb_v1_depression_mm",
+      "label": "LBBB V1 ST Deviation",
+      "datatype": "number",
+      "subject_key": "lbbb_v1_depression_mm",
+      "description": "ST deviation in lead V1, in millimetres.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:54b2b58dcf9fda3e"
+    },
+    {
+      "node_name": "lbbb_v1_v3_depression_score_3",
+      "label": "LBBB V1–V3 Depression Score Criterion",
+      "datatype": "bool",
+      "subject_key": "lbbb_v1_v3_depression_score_3",
+      "description": "ST depression >1 mm in lead V1, V2, or V3 with LBBB.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:49f55cdefe6b9942"
+    },
+    {
+      "node_name": "lbbb_v1_v3_dominant_s_waves",
+      "label": "LBBB Dominant S Waves in V1–V3",
+      "datatype": "bool",
+      "subject_key": "lbbb_v1_v3_dominant_s_waves",
+      "description": "Whether V1 through V3 have dominant S waves.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:c8b2315349d5cabd"
+    },
+    {
+      "node_name": "lbbb_v2_depression_mm",
+      "label": "LBBB V2 ST Deviation",
+      "datatype": "number",
+      "subject_key": "lbbb_v2_depression_mm",
+      "description": "ST deviation in lead V2, in millimetres.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:9066d2b8591c86c4"
+    },
+    {
+      "node_name": "lbbb_v3_depression_mm",
+      "label": "LBBB V3 ST Deviation",
+      "datatype": "number",
+      "subject_key": "lbbb_v3_depression_mm",
+      "description": "ST deviation in lead V3, in millimetres.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:533e72390cef248f"
+    },
+    {
+      "node_name": "minoca_ischemic_mechanism",
+      "label": "MINOCA Ischemic Mechanism",
+      "datatype": "bool",
+      "subject_key": "minoca_ischemic_mechanism",
+      "description": "Evidence that ischemia is the mechanism responsible for myocardial injury.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:6b86aefdfa2d41cc"
+    },
+    {
+      "node_name": "minoca_no_obstructive_cad",
+      "label": "MINOCA No Obstructive CAD",
+      "datatype": "bool",
+      "subject_key": "minoca_no_obstructive_cad",
+      "description": "Angiography shows no obstructive CAD (no major epicardial vessel stenosis meeting the cited cutoff).",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:8bf640e1c26f39b1"
+    },
+    {
+      "node_name": "minoca_nonischemic_causes_excluded",
+      "label": "MINOCA Nonischemic Causes Excluded",
+      "datatype": "bool",
+      "subject_key": "minoca_nonischemic_causes_excluded",
+      "description": "Nonischemic causes, such as myocarditis, have been excluded.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:f4bb3ac660048ec9"
+    },
+    {
+      "node_name": "minoca_overlooked_obstruction_excluded",
+      "label": "MINOCA Overlooked Obstruction Excluded",
+      "datatype": "bool",
+      "subject_key": "minoca_overlooked_obstruction_excluded",
+      "description": "Potentially overlooked obstructive CAD, including coronary dissection, has been assessed.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:68d0a52e67ba3e46"
+    },
+    {
+      "node_name": "new_bundle_branch_block_with_ischemic_repolarization",
+      "label": "New Bundle Branch Block With Ischemic Repolarization",
+      "datatype": "bool",
+      "subject_key": "new_bundle_branch_block_with_ischemic_repolarization",
+      "description": "Whether new bundle branch block is present with an ischemic repolarization pattern.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:2cc2a57b5a29bad2"
+    },
+    {
+      "node_name": "new_ischaemic_imaging_evidence",
+      "label": "New Ischemic Imaging Evidence",
+      "datatype": "bool",
+      "subject_key": "new_ischaemic_imaging_evidence",
+      "description": "New loss of viable myocardium or a new regional wall-motion abnormality in an ischemic pattern.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:5f0a8be96377c2f2"
+    },
+    {
+      "node_name": "new_pathological_q_waves",
+      "label": "New Pathological Q Waves",
+      "datatype": "bool",
+      "subject_key": "new_pathological_q_waves",
+      "description": "Whether new pathological Q waves have been identified.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:c27b80dd290b393b"
+    },
+    {
+      "node_name": "new_st_elevation_status",
+      "label": "New ST Elevation",
+      "datatype": "bool",
+      "subject_key": "new_st_elevation_status",
+      "description": "Whether the ST elevation is new or presumed new compared with prior ECG/clinical context.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:1b146d763cad8271"
+    },
+    {
+      "node_name": "no_evolving_or_ongoing_ischemia",
+      "label": "No Ongoing or Evolving Ischemia",
+      "datatype": "bool",
+      "subject_key": "no_evolving_or_ongoing_ischemia",
+      "description": "Whether there is no further ECG evidence of evolving infarction or ongoing ischemia.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:cfc2e45508bdbb61"
+    },
+    {
+      "node_name": "nonsustained_vt_present",
+      "label": "Nonsustained Ventricular Tachycardia Present",
+      "datatype": "bool",
+      "subject_key": "nonsustained_vt_present",
+      "description": "Whether ventricular rhythm >120 beats/min lasting <30 seconds is present.",
+      "unit": "",
+      "quotes": [
+        "Cardiac monitoring since 11:45. No ventricular tachycardia, no runs of ventricular ectopics, no atrial fibrillation or other atrial tachyarrhythmia."
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3460,
+          "end": 3608
+        }
+      ],
+      "value": false,
+      "candidate_set_hash": "csh1:5f7747c08942ba18",
+      "status": "clear"
+    },
+    {
+      "node_name": "nstemi_classification_gate",
+      "label": "No ST Elevation at Presentation",
+      "datatype": "bool",
+      "subject_key": "nstemi_classification_gate",
+      "description": "Whether ST elevation is absent at presentation.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:e3bc69b2e84fba98"
+    },
+    {
+      "node_name": "pci_or_cabg_context",
+      "label": "PCI or CABG Context",
+      "datatype": "bool",
+      "subject_key": "pci_or_cabg_context",
+      "description": "Whether PCI or CABG has occurred in the relevant temporal context.",
+      "unit": "",
+      "quotes": [
+        "Myocardial infarction treated with PCI and stent in Spain (see above)",
+        "She had a myocardial infarction while on holiday in Malaga, Spain, treated with a coronary stent there.",
+        "She had a stent put in and came home a few days later."
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-03-nursing-note-collateral-history-a.txt",
+          "start": 430,
+          "end": 484
+        },
+        {
+          "doc_id": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+          "start": 427,
+          "end": 481
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 1166,
+          "end": 1269
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 1718,
+          "end": 1787
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:b298b7b085f2a1f4",
+      "status": "clear"
+    },
+    {
+      "node_name": "post_chest_pain_ecg",
+      "label": "Post-Chest-Pain ECG Context",
+      "datatype": "bool",
+      "subject_key": "post_chest_pain_ecg",
+      "description": "Whether the ECG is being interpreted after a chest-pain episode.",
+      "unit": "",
+      "quotes": [
+        "12-lead ECG recorded at 11:44 and handed to the ED doctor immediately.",
+        "Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm."
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 187,
+          "end": 297
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 663,
+          "end": 733
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:77c43ca081aef572",
+      "status": "clear"
+    },
+    {
+      "node_name": "postprocedure_ctn_initially_stable_falling_then_rises",
+      "label": "Post-Procedure cTn Stable/Falling Then Rises",
+      "datatype": "bool",
+      "subject_key": "postprocedure_ctn_initially_stable_falling_then_rises",
+      "description": "Whether postprocedural cTn is initially stable or falling, followed by a subsequent rise.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:bea2f2b7c63f66e8"
+    },
+    {
+      "node_name": "postprocedure_ctn_rise_percent",
+      "label": "Post-Procedure cTn Rise Percent",
+      "datatype": "number",
+      "subject_key": "postprocedure_ctn_rise_percent",
+      "description": "Percent rise of postprocedural cTn from baseline.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:35176b714d1859a1"
+    },
+    {
+      "node_name": "postprocedure_ctn_url_multiple",
+      "label": "Post-Procedure cTn in URL Multiples",
+      "datatype": "number",
+      "subject_key": "postprocedure_ctn_url_multiple",
+      "description": "Postprocedural cTn expressed as a multiple of the 99th percentile URL.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:31789146745f3c66"
+    },
+    {
+      "node_name": "preprocedure_ctn_stable_or_falling",
+      "label": "Pre-Procedure cTn Stable or Falling",
+      "datatype": "bool",
+      "subject_key": "preprocedure_ctn_stable_or_falling",
+      "description": "Whether preprocedural cTn is stable or falling, as required for attribution when baseline is elevated.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:ea68293d3b984f1b"
+    },
+    {
+      "node_name": "preprocedure_ctn_url_multiple",
+      "label": "Pre-Procedure cTn in URL Multiples",
+      "datatype": "number",
+      "subject_key": "preprocedure_ctn_url_multiple",
+      "description": "Preprocedural cTn expressed as a multiple of the 99th percentile URL.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:86af6ed7373ed471"
+    },
+    {
+      "node_name": "presumed_new_ischemic_ecg_changes",
+      "label": "Presumed New Ischemic ECG Changes",
+      "datatype": "bool",
+      "subject_key": "presumed_new_ischemic_ecg_changes",
+      "description": "Whether presumed new ischemic ECG changes are present.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:3caa539cb8bea6d6"
+    },
+    {
+      "node_name": "prior_mi_ischaemic_imaging",
+      "label": "Prior MI Ischemic Imaging Evidence",
+      "datatype": "bool",
+      "subject_key": "prior_mi_ischaemic_imaging",
+      "description": "Imaging shows loss of viable myocardium in a pattern consistent with ischemic etiology.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:86ecc979773cc022",
+      "status": "no_value"
+    },
+    {
+      "node_name": "prior_mi_pathological_evidence",
+      "label": "Prior MI Pathological Evidence",
+      "datatype": "bool",
+      "subject_key": "prior_mi_pathological_evidence",
+      "description": "Pathological findings demonstrate prior MI.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:1515728152af75ec"
+    },
+    {
+      "node_name": "prior_mi_pathological_q_waves",
+      "label": "Prior MI Pathological Q Waves",
+      "datatype": "bool",
+      "subject_key": "prior_mi_pathological_q_waves",
+      "description": "Pathological Q-wave criteria in Table 3 are present, with or without symptoms and in the absence of nonischemic causes.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:e5ee534d655e7ddc"
+    },
+    {
+      "node_name": "rbbb_new_or_presumed_new",
+      "label": "RBBB New or Presumed New",
+      "datatype": "bool",
+      "subject_key": "rbbb_new_or_presumed_new",
+      "description": "Whether the RBBB is new or presumed new.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:b194842d7fab4fa1"
+    },
+    {
+      "node_name": "rbbb_present",
+      "label": "RBBB Present",
+      "datatype": "bool",
+      "subject_key": "rbbb_present",
+      "description": "Whether right bundle-branch block is present.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:039ec79476ec1269"
+    },
+    {
+      "node_name": "rbbb_st_elevation_ge_1mm",
+      "label": "RBBB ST Elevation at Least 1 mm",
+      "datatype": "bool",
+      "subject_key": "rbbb_st_elevation_ge_1mm",
+      "description": "Whether new or presumed new ST elevation ≥1 mm is present with RBBB.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:4f4355a1abb48b10"
+    },
+    {
+      "node_name": "rbbb_st_or_t_abnormality_outside_v1_v4",
+      "label": "RBBB ST-T Abnormality Outside V1–V4",
+      "datatype": "bool",
+      "subject_key": "rbbb_st_or_t_abnormality_outside_v1_v4",
+      "description": "Whether ST-segment or T-wave abnormality is present in leads other than V1–V4 with RBBB.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:6541101729bf768a"
+    },
+    {
+      "node_name": "resting_ecg_otherwise_unremarkable",
+      "label": "Resting ECG Otherwise Unremarkable",
+      "datatype": "bool",
+      "subject_key": "resting_ecg_otherwise_unremarkable",
+      "description": "Whether the resting ECG is otherwise unremarkable, as required for this criterion.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:5d7e95408b820049"
+    },
+    {
+      "node_name": "rv_paced_concordant_st_elevation_ge_1mm",
+      "label": "RV Paced Concordant ST Elevation at Least 1 mm",
+      "datatype": "bool",
+      "subject_key": "rv_paced_concordant_st_elevation_ge_1mm",
+      "description": "Whether at least 1 mm concordant ST elevation with QRS is present in a right ventricular paced rhythm.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:998a809bb0d0f557"
+    },
+    {
+      "node_name": "rv_paced_rhythm_present",
+      "label": "Right Ventricular Paced Rhythm Present",
+      "datatype": "bool",
+      "subject_key": "rv_paced_rhythm_present",
+      "description": "Whether a right ventricular paced rhythm is present.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:d092e217939d8f58"
+    },
+    {
+      "node_name": "sex",
+      "label": "Sex",
+      "datatype": "enum",
+      "subject_key": "sex",
+      "description": "Patient sex used for the cited sex-specific J-point thresholds.",
+      "unit": "",
+      "allowed_values": [
+        "M",
+        "F"
+      ],
+      "quotes": [
+        "Patient: Halina Malinowska, date of birth 12/03/1972 (54 years), female",
+        "Patient: Halina Malinowska, female, 54 years",
+        "Re: Mrs Halina Malinowska, date of birth 12/03/1972 (54 years), female",
+        "sex: F"
+      ],
+      "spans": [
+        {
+          "doc_id": "Demo_patient_E/E55/context.txt",
+          "start": 8,
+          "end": 14
+        },
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 118,
+          "end": 188
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 107,
+          "end": 151
+        },
+        {
+          "doc_id": "documents/demo-e-03-nursing-note-collateral-history-a.txt",
+          "start": 98,
+          "end": 142
+        },
+        {
+          "doc_id": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+          "start": 98,
+          "end": 142
+        },
+        {
+          "doc_id": "documents/demo-e-05-medication-reconciliation.txt",
+          "start": 91,
+          "end": 135
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 138,
+          "end": 209
+        }
+      ],
+      "value": "F",
+      "candidate_set_hash": "csh1:245a4eb874edfb25",
+      "status": "clear"
+    },
+    {
+      "node_name": "single_preprocedure_ctn_sample",
+      "label": "Single Pre-Procedure cTn Sample",
+      "datatype": "bool",
+      "subject_key": "single_preprocedure_ctn_sample",
+      "description": "Whether only one preprocedural cTn measurement is available.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:16dca450c4c3e325"
+    },
+    {
+      "node_name": "stent_scaffold_thrombosis",
+      "label": "Stent or Scaffold Thrombosis Documented",
+      "datatype": "bool",
+      "subject_key": "stent_scaffold_thrombosis",
+      "description": "Whether stent/scaffold thrombosis is documented by angiography or autopsy using type 1 MI criteria.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:0c1f7207e4776825"
+    },
+    {
+      "node_name": "type1_postmortem_criterion",
+      "label": "Type 1 MI Post-Mortem Criterion",
+      "datatype": "bool",
+      "subject_key": "type1_postmortem_criterion",
+      "description": "Post-mortem atherothrombus supplying infarcted myocardium or a large circumscribed necrotic area, with or without intramyocardial hemorrhage.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:280b6449eecc2d3f"
+    },
+    {
+      "node_name": "type2_supply_demand_mismatch_without_thrombosis",
+      "label": "Type 2 Supply-Demand Mismatch Without Coronary Thrombosis",
+      "datatype": "bool",
+      "subject_key": "type2_supply_demand_mismatch_without_thrombosis",
+      "description": "Clinical evidence of acute myocardial oxygen supply-demand imbalance unrelated to acute coronary thrombosis.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:99dd97aa3b9422ea"
+    },
+    {
+      "node_name": "type4a_autopsy_thrombus_or_necrosis",
+      "label": "Type 4a Autopsy Thrombus or Necrosis",
+      "datatype": "bool",
+      "subject_key": "type4a_autopsy_thrombus_or_necrosis",
+      "description": "Autopsy evidence of recent procedure-related culprit thrombus or a large circumscribed necrotic area, with or without intramyocardial hemorrhage.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:7ecb730663787204"
+    },
+    {
+      "node_name": "type4a_flow_limiting_complication",
+      "label": "Type 4a Flow-Limiting Complication",
+      "datatype": "bool",
+      "subject_key": "type4a_flow_limiting_complication",
+      "description": "Procedure-related coronary flow limitation, including dissection, major or side-branch occlusion/thrombus, collateral disruption, slow/no-reflow, or distal embolization.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:5b7a5b803b842834"
+    },
+    {
+      "node_name": "type4a_new_ischaemic_ecg",
+      "label": "Type 4a New Ischemic ECG Evidence",
+      "datatype": "bool",
+      "subject_key": "type4a_new_ischaemic_ecg",
+      "description": "New ischemic ECG changes after PCI.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:a25e1660c139a9ad"
+    },
+    {
+      "node_name": "type4a_new_ischaemic_imaging",
+      "label": "Type 4a New Ischemic Imaging Evidence",
+      "datatype": "bool",
+      "subject_key": "type4a_new_ischaemic_imaging",
+      "description": "Imaging evidence of new loss of viable myocardium or new regional wall-motion abnormality consistent with ischemia.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:2a05b099b540457f"
+    },
+    {
+      "node_name": "type4a_new_pathological_q_waves",
+      "label": "Type 4a New Pathological Q Waves",
+      "datatype": "bool",
+      "subject_key": "type4a_new_pathological_q_waves",
+      "description": "New pathological Q waves after PCI.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:35138143d703710a"
+    },
+    {
+      "node_name": "typical_acute_ischemia_presentation",
+      "label": "Typical Acute Ischemia Presentation",
+      "datatype": "bool",
+      "subject_key": "typical_acute_ischemia_presentation",
+      "description": "Whether the presentation is typical of acute myocardial ischemia/infarction.",
+      "unit": "",
+      "quotes": [
+        "It did not ease with rest.",
+        "Presenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm. Sweating and nausea at onset.",
+        "She describes central, heavy chest pain that started at about 08:30 while she was walking the dog. It goes into her left arm, she felt sweaty and sick with it, and it has not settled with rest.",
+        "heavy, pressing central chest pain going into the left arm, with sweating and nausea"
+      ],
+      "spans": [
+        {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 311,
+          "end": 504
+        },
+        {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 187,
+          "end": 327
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 444,
+          "end": 528
+        },
+        {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 530,
+          "end": 556
+        }
+      ],
+      "value": true,
+      "candidate_set_hash": "csh1:1c8df01461658b90",
+      "status": "clear"
+    },
+    {
+      "node_name": "v4r_recorded",
+      "label": "V4R Recorded",
+      "datatype": "bool",
+      "subject_key": "v4r_recorded",
+      "description": "Whether supplemental lead V4R was recorded.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:6a2342e717eab278"
+    },
+    {
+      "node_name": "ventricular_fibrillation",
+      "label": "Ventricular Fibrillation",
+      "datatype": "bool",
+      "subject_key": "ventricular_fibrillation",
+      "description": "Whether ventricular fibrillation occurred.",
+      "unit": "",
+      "quotes": [],
+      "spans": [],
+      "value": null,
+      "candidate_set_hash": "csh1:817e23e05876bddd"
+    }
+  ],
+  "inputs": {
+    "signal_content": "sh1:d48c0d6d648234120f1c14704c0f9498bd39ccf9f768b2f16fa933a9cb15013f",
+    "context_hash": "ch1:03cde0824267aaa1",
+    "patient_nodes_hash": "pn1:31ddd1e08e1cbdc6",
+    "model_id": "openai/gpt-6-luna",
+    "prompt_version": "V2"
+  },
+  "used_by_kb_hashes": [
+    "kb1:a285d14c02bc9935"
+  ],
+  "legacy": false,
+  "records": {
+    "labs": [
+      {
+        "metric": "HbA1c",
+        "value": 61,
+        "unit": "mmol/mol",
+        "date": "2026-05",
+        "quote": "last HbA1c in our practice 61 mmol/mol (May 2026)",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 827,
+          "end": 876
+        }
+      },
+      {
+        "metric": "high-sensitivity cardiac troponin T",
+        "value": 58,
+        "unit": "ng/L",
+        "date": "2026-11-02 11:50",
+        "quote": "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3136
+        }
+      },
+      {
+        "metric": "high-sensitivity cardiac troponin T",
+        "value": 131,
+        "unit": "ng/L",
+        "date": "2026-11-02 12:50",
+        "quote": "High-sensitivity cardiac troponin T (assay 99th-percentile upper reference limit 14 ng/L):\n- 11:50: 58 ng/L\n- 12:50: 131 ng/L",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 3029,
+          "end": 3154
+        }
+      }
+    ],
+    "meds": [
+      {
+        "drug": "aspirin",
+        "dose": "300 mg chewed",
+        "start": "2026-11-02",
+        "stop": "",
+        "quote": "I gave aspirin 300 mg chewed and called an ambulance.",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 505,
+          "end": 558
+        }
+      },
+      {
+        "drug": "ramipril",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "Hypertension, on ramipril",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 879,
+          "end": 904
+        }
+      },
+      {
+        "drug": "metformin",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "Type 2 diabetes, on metformin, last HbA1c in our practice 61 mmol/mol (May 2026)",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 796,
+          "end": 876
+        }
+      },
+      {
+        "drug": "atorvastatin",
+        "dose": "20 mg",
+        "start": "",
+        "stop": "",
+        "quote": "Hypercholesterolaemia, on atorvastatin 20 mg (may have been changed in Spain)",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 907,
+          "end": 984
+        }
+      },
+      {
+        "drug": "aspirin",
+        "dose": "300 mg",
+        "start": "",
+        "stop": "",
+        "quote": "She received aspirin 300 mg from her GP",
+        "span": {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 367,
+          "end": 406
+        }
+      },
+      {
+        "drug": "GTN",
+        "dose": "one spray",
+        "start": "",
+        "stop": "",
+        "quote": "one spray of GTN from the ambulance crew",
+        "span": {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 411,
+          "end": 451
+        }
+      },
+      {
+        "drug": "ticagrelor",
+        "dose": "",
+        "start": "",
+        "stop": "2026-10-28",
+        "quote": "she stopped ticagrelor herself five days ago because of nosebleeds and bleeding gums.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 2079,
+          "end": 2164
+        }
+      },
+      {
+        "drug": "aspirin",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "She has continued aspirin.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 2165,
+          "end": 2191
+        }
+      },
+      {
+        "drug": "bisoprolol",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "Continue bisoprolol, ramipril and atorvastatin 80 mg.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 4102,
+          "end": 4155
+        }
+      },
+      {
+        "drug": "ramipril",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "Continue bisoprolol, ramipril and atorvastatin 80 mg.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 4102,
+          "end": 4155
+        }
+      },
+      {
+        "drug": "atorvastatin",
+        "dose": "80 mg",
+        "start": "",
+        "stop": "",
+        "quote": "Continue bisoprolol, ramipril and atorvastatin 80 mg.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 4102,
+          "end": 4155
+        }
+      },
+      {
+        "drug": "metformin",
+        "dose": "",
+        "start": "",
+        "stop": "",
+        "quote": "Hold metformin.",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 4156,
+          "end": 4171
+        }
+      }
+    ],
+    "visits": [
+      {
+        "date": "2026-11-02",
+        "observation": "Urgent appointment at 09:40 for persistent exertional central heavy chest pain radiating to left arm with sweating and nausea; ambulance called.",
+        "quote": "whom I saw this morning at an urgent appointment at 09:40. She describes central, heavy chest pain that started at about 08:30 while she was walking the dog. It goes into her left arm, she felt sweaty and sick with it, and it has not settled with rest. I gave aspirin 300 mg chewed and called an ambulance.",
+        "span": {
+          "doc_id": "documents/demo-e-01-gp-referral-letter.txt",
+          "start": 252,
+          "end": 558
+        }
+      },
+      {
+        "date": "2026-11-02",
+        "observation": "ED triage; chest pain with radiation, sweating and nausea; urgent resuscitation and monitoring.",
+        "quote": "Date: 2 November 2026, 11:40\nPatient: Halina Malinowska, female, 54 years\nArrival: by ambulance, sent by GP\nPresenting complaint: central chest pain since about 08:30 today, heavy and pressing, going into the left arm. Sweating and nausea at onset. Pain score 6/10 on arrival (was 8/10).",
+        "span": {
+          "doc_id": "documents/demo-e-02-ed-triage-note.txt",
+          "start": 78,
+          "end": 366
+        }
+      },
+      {
+        "date": "2026-11-02",
+        "observation": "Collateral history from patient's son reports a heart attack on 9 October 2026 (24 days before admission) and stent placement; discharge papers unavailable.",
+        "quote": "NURSING NOTE: COLLATERAL HISTORY\n\nCity General Hospital, Acute Cardiac Unit\nDate: 2 November 2026",
+        "span": {
+          "doc_id": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+          "start": 0,
+          "end": 97
+        }
+      },
+      {
+        "date": "2026-11-02",
+        "observation": "Cardiology admission review; assessment pending ECG report.",
+        "quote": "Date: 2 November 2026, 13:00 (written after cardiology review)",
+        "span": {
+          "doc_id": "documents/demo-e-06-cardiology-admission-clerking.txt",
+          "start": 75,
+          "end": 137
+        }
+      }
+    ]
+  },
+  "example_source": "Final evaluation final-69e4, full-context-E-variants, record dataset:demo/E55, attempt at-5c5cf538242a48e38445fd673e44572a"
+}
