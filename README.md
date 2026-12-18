@@ -46,6 +46,14 @@ On Windows, Git Bash uses `source .venv/Scripts/activate`. In PowerShell, use `.
 
 You can also skip activation and call the environment's Python directly. On Windows that is `.venv/Scripts/python.exe -m ecgpipeline viewer`, and on Linux or macOS it is `.venv/bin/python -m ecgpipeline viewer`.
 
+Emergency option: if the backend command exits with code 1 without starting the server, run this from the repository root instead:
+
+~~~bash
+uv run --no-sync python -m ecgpipeline viewer
+~~~
+
+`--no-sync` uses the packages already installed in `.venv` and does not change them.
+
 Alternative backend setup without uv (terminal 1, from the repository root). Use this instead of the uv commands above:
 
 ~~~bash
@@ -90,6 +98,8 @@ source .venv/Scripts/activate      # Windows (Git Bash)
 .venv/Scripts/Activate.ps1        # Windows (PowerShell)
 python -m ecgpipeline viewer
 ~~~
+
+If this backend command exits with code 1 without starting the server, use the emergency option `uv run --no-sync python -m ecgpipeline viewer`.
 
 Frontend (terminal 2):
 
