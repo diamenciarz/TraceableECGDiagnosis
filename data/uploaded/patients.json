@@ -1,0 +1,45 @@
+{
+    "schema_version": 1,
+    "patients": [
+        {
+            "id": "Demo_patient_E",
+            "name": "Demo patient E",
+            "kind": "user",
+            "signal_ids": [
+                "uploaded:Demo_patient_E/E55"
+            ],
+            "documents": [
+                {
+                    "name": "GP referral letter",
+                    "link": "documents/demo-e-01-gp-referral-letter.txt",
+                    "text_link": "documents/demo-e-01-gp-referral-letter.txt"
+                },
+                {
+                    "name": "ED triage note",
+                    "link": "documents/demo-e-02-ed-triage-note.txt",
+                    "text_link": "documents/demo-e-02-ed-triage-note.txt"
+                },
+                {
+                    "name": "Nursing note: collateral history (1)",
+                    "link": "documents/demo-e-03-nursing-note-collateral-history-a.txt",
+                    "text_link": "documents/demo-e-03-nursing-note-collateral-history-a.txt"
+                },
+                {
+                    "name": "Nursing note: collateral history (2)",
+                    "link": "documents/demo-e-04-nursing-note-collateral-history-b.txt",
+                    "text_link": "documents/demo-e-04-nursing-note-collateral-history-b.txt"
+                },
+                {
+                    "name": "Medication reconciliation",
+                    "link": "documents/demo-e-05-medication-reconciliation.txt",
+                    "text_link": "documents/demo-e-05-medication-reconciliation.txt"
+                },
+                {
+                    "name": "Cardiology admission note",
+                    "link": "documents/demo-e-06-cardiology-admission-clerking.txt",
+                    "text_link": "documents/demo-e-06-cardiology-admission-clerking.txt"
+                }
+            ]
+        }
+    ]
+}

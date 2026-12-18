@@ -58,7 +58,13 @@ book_documents.jsonl
 data/literature/*
 !data/literature/extractor_defaults/
 # Run records, uploads and generated outputs
-data/uploaded/
+data/uploaded/*
+!data/uploaded/patients.json
+!data/uploaded/Demo_patient_E/
+!data/uploaded/Demo_patient_E/**
+!data/uploaded/documents/
+data/uploaded/documents/*
+!data/uploaded/documents/demo-e-*.txt
 data/generated/
 data/splits/
 data/backups/
