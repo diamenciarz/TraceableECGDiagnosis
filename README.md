@@ -28,6 +28,8 @@ More options are in the [uv installation guide](https://docs.astral.sh/uv/gettin
 
 ## Start the app
 
+### First-time setup
+
 Backend (terminal 1, from the repository root):
 
 ~~~bash
@@ -59,6 +61,27 @@ npm run dev
 ~~~
 
 Open http://localhost:5173. The app opens on the Developer Mode menu.
+
+### Subsequent runs
+
+After the first-time setup, you do not need to install anything again. Run only these commands.
+
+Backend (terminal 1, from the repository root):
+
+~~~bash
+source .venv/bin/activate          # Linux / macOS
+# .venv\Scripts\activate           # Windows (cmd / PowerShell)
+python -m ecgpipeline viewer
+~~~
+
+Frontend (terminal 2):
+
+~~~bash
+cd apps/viewer
+npm run dev
+~~~
+
+Then open http://localhost:5173.
 
 LLM features (building knowledge bases, extracting sources, reasoning) need an OpenRouter key:
 `cp .env.example .env` and set `API_KEY=...`. Browsing and diagnosing with a ready knowledge base does not.
