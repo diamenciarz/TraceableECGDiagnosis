@@ -3,7 +3,28 @@
 Rule-based heart disease diagnosis grounded in medical literature (master's thesis code, Maastricht University).
 The app has a Python backend (API on `http://127.0.0.1:8000`) and a React frontend (UI on `http://localhost:5173`).
 
-Requires Python 3.12+, Node.js 20+ and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Requires Python 3.12+, Node.js 20+ and uv.
+
+## Install uv
+
+[uv](https://docs.astral.sh/uv/) is a fast Python package and project manager from Astral.
+It creates the virtual environment (`.venv`) and installs the Python dependencies below.
+If `uv --version` already prints a version, skip this step.
+
+Windows (PowerShell):
+
+~~~powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+~~~
+
+Linux / macOS:
+
+~~~bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+~~~
+
+Open a new terminal afterwards and check the installation with `uv --version`.
+More options are in the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/).
 
 ## Start the app
 
