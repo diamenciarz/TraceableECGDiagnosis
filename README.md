@@ -3,7 +3,7 @@
 Rule-based heart disease diagnosis grounded in medical literature (master's thesis code, Maastricht University).
 The app has a Python backend (API on `http://127.0.0.1:8000`) and a React frontend (UI on `http://localhost:5173`).
 
-Requires Python 3.12+, Node.js 20+ and uv.
+Requires Python 3.12+ and Node.js 20+. The backend setup below uses uv; an alternative without uv follows it.
 
 ## Install uv
 
@@ -36,6 +36,17 @@ source .venv/bin/activate          # Linux / macOS
 # .venv\Scripts\activate           # Windows (cmd / PowerShell)
 uv pip install -r requirements.txt
 uv pip install -e .
+python -m ecgpipeline viewer
+~~~
+
+Alternative backend setup without uv (terminal 1, from the repository root). Use this instead of the uv commands above:
+
+~~~bash
+python -m venv .venv
+source .venv/bin/activate          # Linux / macOS
+# .venv\Scripts\activate           # Windows (cmd / PowerShell)
+pip install -r requirements.txt
+pip install -e .
 python -m ecgpipeline viewer
 ~~~
 
