@@ -35,18 +35,22 @@ Backend (terminal 1, from the repository root):
 ~~~bash
 uv venv --python 3.12 .venv
 source .venv/bin/activate          # Linux / macOS
-# .venv\Scripts\activate           # Windows (cmd / PowerShell)
+.venv\Scripts\Activate.ps1        # Windows (PowerShell)
 uv pip install -r requirements.txt
 uv pip install -e .
 python -m ecgpipeline viewer
 ~~~
+
+On Windows, run the commands in PowerShell. If PowerShell refuses to run `Activate.ps1`, activate the environment for that terminal with `Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned` and run `.venv\Scripts\Activate.ps1` again. In Command Prompt, use `.venv\Scripts\activate.bat` instead.
+
+You can also skip activation and call the environment's Python directly. On Windows that is `.venv\Scripts\python.exe -m ecgpipeline viewer`, and on Linux or macOS it is `.venv/bin/python -m ecgpipeline viewer`.
 
 Alternative backend setup without uv (terminal 1, from the repository root). Use this instead of the uv commands above:
 
 ~~~bash
 python -m venv .venv
 source .venv/bin/activate          # Linux / macOS
-# .venv\Scripts\activate           # Windows (cmd / PowerShell)
+.venv\Scripts\Activate.ps1        # Windows (PowerShell)
 pip install -r requirements.txt
 pip install -e .
 python -m ecgpipeline viewer
@@ -80,7 +84,7 @@ Backend (terminal 1, from the repository root):
 
 ~~~bash
 source .venv/bin/activate          # Linux / macOS
-# .venv\Scripts\activate           # Windows (cmd / PowerShell)
+.venv\Scripts\Activate.ps1        # Windows (PowerShell)
 python -m ecgpipeline viewer
 ~~~
 
