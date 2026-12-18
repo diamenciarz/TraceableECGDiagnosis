@@ -359,7 +359,8 @@ function App() {
   const [patientContextOpen, setPatientContextOpen] = useState(false);
   const [annotationsRevision, setAnnotationsRevision] = useState(0);
   const [homeOpen, setHomeOpen] = useState(true);
-  const [navMode, setNavMode] = useState<NavMode>("none");
+  // Clinician (Wiki) view is disabled; Developer Mode is the only mode.
+  const [navMode] = useState<NavMode>("developer");
   const hideGroundTruth = navMode === "clinician";
   const [caseSessionId, setCaseSessionId] = useState<string | null>(null);
   const caseSession = useCaseSession(hideGroundTruth ? caseSessionId : null);
@@ -3894,8 +3895,6 @@ function App() {
 
       <HomeScreen
         open={homeOpen}
-        mode={navMode}
-        onModeChange={setNavMode}
         kbCount={graphOptions.length}
         canContinue={sessionAccepted && !kbStale && Boolean(selectedGraphPath && selectedSignalId)}
         onContinue={() => {

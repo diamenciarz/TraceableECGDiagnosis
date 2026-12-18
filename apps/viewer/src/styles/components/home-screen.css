@@ -61,26 +61,72 @@
   margin-left: 0;
 }
 
-.home-mode-picker,
-.home-mode-actions {
+.home-menu {
   flex: 1 1 auto;
   min-height: 0;
+  overflow: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 24px 14px;
+  gap: 20px;
+  padding: 28px 20px;
 }
 
-.home-mode-button-clinician {
-  font-size: 1.35rem;
-  padding: 14px 28px;
+.home-menu-continue {
+  font-size: 1rem;
+  padding: 10px 28px;
 }
 
-.home-mode-button-developer {
-  font-size: 0.88rem;
-  padding: 6px 14px;
+.home-menu-grid {
+  width: 100%;
+  max-width: 960px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.home-menu-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.home-menu-group h3 {
+  margin: 0 0 2px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(232, 238, 242, 0.6);
+}
+
+.home-menu-group .home-screen-disabled-wrap {
+  display: block;
+}
+
+.signal-open-button.home-menu-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.home-menu-card-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.home-menu-card-hint {
+  font-size: 0.75rem;
+  font-weight: 400;
+  opacity: 0.65;
 }
 
 .signal-open-button.home-continue-button {

@@ -1,10 +1,9 @@
-import { useState } from "react";
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import axios from "axios";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { patientValuesFromAssignments } from "../src/components/home/DiagnosePatientWindow";
-import { HomeScreen, type NavMode } from "../src/components/home/HomeScreen";
+import { HomeScreen } from "../src/components/home/HomeScreen";
 import { SelectLlmProviderWindow } from "../src/components/home/SelectLlmProviderWindow";
 
 const mocks = vi.hoisted(() => ({
@@ -106,13 +105,9 @@ function renderHome(
     onOpenInspector: () => void;
   }> = {},
 ) {
-  function Harness() {
-    const [mode, setMode] = useState<NavMode>("none");
-    return (
+  return render(
       <HomeScreen
         open
-        mode={mode}
-        onModeChange={setMode}
         kbCount={kbCount}
         canContinue={extras.canContinue}
         onContinue={extras.onContinue ?? noop}
@@ -125,20 +120,8 @@ function renderHome(
         onOpenEvaluate={extras.onOpenEvaluate ?? noop}
         onOpenCompare={extras.onOpenCompare ?? noop}
         onOpenInspector={extras.onOpenInspector ?? noop}
-      />
-    );
-  }
-  return render(<Harness />);
-}
-
-function openClinician() {
-  fireEvent.click(screen.getByTestId("clinician-mode"));
-  expect(screen.getByTestId("clinician-mode-panel")).toBeInTheDocument();
-}
-
-function openDeveloper() {
-  fireEvent.click(screen.getByTestId("developer-mode"));
-  expect(screen.getByTestId("developer-mode-panel")).toBeInTheDocument();
+      />,
+  );
 }
 
 function renderLlm() {
@@ -162,122 +145,87 @@ describe("HomeScreen", () => {
     cleanup();
   });
 
-  it("shows Clinician Mode and Developer Mode buttons on Home", () => {
+  it("opens directly on Developer Mode with no mode picker or Clinician entry", () => {
     renderHome(1);
-    const buttons = within(screen.getByTestId("home-mode-picker")).getAllByRole("button");
-    expect(buttons.map((button) => button.textContent)).toEqual([
-      "Clinician Mode",
-      "Developer Mode",
-    ]);
-    expect(screen.getByRole("heading", { name: "Home" })).toBeInTheDocument();
-    expect(screen.queryByTestId("diagnose-patient")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("select-llm-provider")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("continue-diagnosis")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("evaluation-mode-toggle")).not.toBeInTheDocument();
-  });
-
-  it("does not show a my read first control in clinician mode", () => {
-    renderHome(1);
-    openClinician();
-    expect(screen.queryByTestId("my-read-first-toggle")).not.toBeInTheDocument();
-  });
-
-  it("lists Clinician Mode actions with Continue only when a session can resume", () => {
-    const onContinue = vi.fn();
-    const onOpenDiagnose = vi.fn();
-    renderHome(0, { onContinue, onOpenDiagnose });
-    openClinician();
-    expect(screen.getByRole("heading", { name: "Clinician Mode" })).toBeInTheDocument();
-    expect(screen.queryByTestId("continue-diagnosis")).not.toBeInTheDocument();
-    const buttons = within(screen.getByTestId("clinician-mode-actions")).getAllByRole("button");
-    expect(buttons.map((button) => button.textContent)).toEqual([
-      "Diagnose Patient",
-      "Manage Patient Context",
-    ]);
-    const diagnose = screen.getByTestId("diagnose-patient");
-    expect(diagnose).toBeDisabled();
-    expect(screen.getByTitle("Build a knowledge base first.")).toContainElement(diagnose);
-    fireEvent.click(screen.getByTestId("mode-back"));
-    expect(screen.getByTestId("home-screen")).toBeInTheDocument();
-    expect(screen.queryByTestId("clinician-mode-panel")).not.toBeInTheDocument();
-    cleanup();
-    renderHome(1, { canContinue: true, onContinue, onOpenDiagnose });
-    openClinician();
-    expect(within(screen.getByTestId("clinician-mode-actions")).getAllByRole("button").map((button) => button.textContent)).toEqual([
-      "Continue Diagnosis",
-      "Diagnose Patient",
-      "Manage Patient Context",
-    ]);
-    fireEvent.keyDown(window, { key: "Escape" });
-    expect(onContinue).not.toHaveBeenCalled();
-    expect(screen.getByTestId("clinician-mode-panel")).toBeInTheDocument();
-    fireEvent.click(screen.getByTestId("diagnose-patient"));
-    expect(onOpenDiagnose).toHaveBeenCalledTimes(1);
-    fireEvent.click(screen.getByTestId("continue-diagnosis"));
-    expect(onContinue).toHaveBeenCalledTimes(1);
-  });
-
-  it("keeps Select LLM Provider out of clinician mode actions", () => {
-    renderHome(1);
-    openClinician();
-    expect(within(screen.getByTestId("clinician-mode-actions")).queryByTestId("select-llm-provider")).not.toBeInTheDocument();
-  });
-
-  it("lists Developer Mode tools from Evaluate down to Select LLM Provider", () => {
-    const onOpenSelectLlmProvider = vi.fn();
-    const onOpenExtractSources = vi.fn();
-    const onOpenBuildKb = vi.fn();
-    const onOpenManagePatientContext = vi.fn();
-    const onOpenSelectKnowledgeBase = vi.fn();
-    const onOpenCompare = vi.fn();
-    const onOpenEvaluate = vi.fn();
-    const onOpenInspector = vi.fn();
-    renderHome(1, {
-      canContinue: true,
-      onOpenSelectLlmProvider,
-      onOpenExtractSources,
-      onOpenBuildKb,
-      onOpenManagePatientContext,
-      onOpenSelectKnowledgeBase,
-      onOpenCompare,
-      onOpenEvaluate,
-      onOpenInspector,
-    });
-    openDeveloper();
+    expect(screen.getByTestId("developer-mode-panel")).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Developer Mode" })).toBeInTheDocument();
-    const buttons = within(screen.getByTestId("developer-mode-actions")).getAllByRole("button");
-    expect(buttons.map((button) => button.textContent)).toEqual([
+    expect(screen.queryByTestId("home-mode-picker")).not.toBeInTheDocument();
+    expect(screen.queryByTestId("clinician-mode")).not.toBeInTheDocument();
+    expect(screen.queryByTestId("developer-mode")).not.toBeInTheDocument();
+    expect(screen.queryByTestId("mode-back")).not.toBeInTheDocument();
+    expect(screen.queryByText(/Clinician/)).not.toBeInTheDocument();
+    expect(screen.queryByTestId("continue-diagnosis")).not.toBeInTheDocument();
+  });
+
+  it("groups every Developer Mode button into menu sections and wires each one", () => {
+    const handlers = {
+      onContinue: vi.fn(),
+      onOpenSelectLlmProvider: vi.fn(),
+      onOpenExtractSources: vi.fn(),
+      onOpenBuildKb: vi.fn(),
+      onOpenManagePatientContext: vi.fn(),
+      onOpenSelectKnowledgeBase: vi.fn(),
+      onOpenDiagnose: vi.fn(),
+      onOpenCompare: vi.fn(),
+      onOpenEvaluate: vi.fn(),
+      onOpenInspector: vi.fn(),
+    };
+    renderHome(1, { canContinue: true, ...handlers });
+    expect(screen.getAllByRole("heading", { level: 3 }).map((h) => h.textContent)).toEqual([
+      "Diagnose",
+      "Knowledge bases",
+      "Analysis",
+      "Settings",
+    ]);
+    const labels = within(screen.getByTestId("developer-mode-actions"))
+      .getAllByRole("button")
+      .map((button) => button.querySelector(".home-menu-card-label")?.textContent ?? button.textContent);
+    expect(labels).toEqual([
       "Continue Diagnosis",
-      "Evaluate",
-      "Run Inspector",
       "Diagnose Patient",
       "Manage Patient Context",
       "Select Knowledge Base",
       "Compare Knowledge Bases",
       "Build Knowledge Base",
       "Extract Sources",
+      "Evaluate",
+      "Run Inspector",
       "Select LLM Provider",
     ]);
-    fireEvent.click(screen.getByTestId("open-evaluation"));
-    fireEvent.click(screen.getByTestId("open-inspector"));
-    fireEvent.click(screen.getByTestId("select-llm-provider"));
-    fireEvent.click(screen.getByTestId("extract-sources"));
-    fireEvent.click(screen.getByTestId("build-kb"));
-    fireEvent.click(screen.getByTestId("open-compare"));
-    fireEvent.click(screen.getByTestId("select-knowledge-base"));
-    fireEvent.click(screen.getByTestId("manage-patient-context"));
-    expect(onOpenEvaluate).toHaveBeenCalledTimes(1);
-    expect(onOpenInspector).toHaveBeenCalledTimes(1);
-    expect(onOpenSelectLlmProvider).toHaveBeenCalledTimes(1);
-    expect(onOpenExtractSources).toHaveBeenCalledTimes(1);
-    expect(onOpenBuildKb).toHaveBeenCalledTimes(1);
-    expect(onOpenCompare).toHaveBeenCalledTimes(1);
-    expect(onOpenSelectKnowledgeBase).toHaveBeenCalledTimes(1);
-    expect(onOpenManagePatientContext).toHaveBeenCalledTimes(1);
+    const ids: Array<[string, keyof typeof handlers]> = [
+      ["continue-diagnosis", "onContinue"],
+      ["diagnose-patient", "onOpenDiagnose"],
+      ["manage-patient-context", "onOpenManagePatientContext"],
+      ["select-knowledge-base", "onOpenSelectKnowledgeBase"],
+      ["open-compare", "onOpenCompare"],
+      ["build-kb", "onOpenBuildKb"],
+      ["extract-sources", "onOpenExtractSources"],
+      ["open-evaluation", "onOpenEvaluate"],
+      ["open-inspector", "onOpenInspector"],
+      ["select-llm-provider", "onOpenSelectLlmProvider"],
+    ];
+    for (const [testId, handler] of ids) {
+      fireEvent.click(screen.getByTestId(testId));
+      expect(handlers[handler]).toHaveBeenCalledTimes(1);
+    }
     expect(screen.queryByTestId("home-llm-settings")).not.toBeInTheDocument();
-    fireEvent.click(screen.getByTestId("mode-back"));
-    expect(screen.getByTestId("home-screen")).toBeInTheDocument();
-    expect(screen.queryByTestId("developer-mode-panel")).not.toBeInTheDocument();
+  });
+
+  it("disables KB-dependent buttons until a knowledge base exists, and Escape does not continue", () => {
+    const onContinue = vi.fn();
+    renderHome(0, { onContinue });
+    for (const testId of ["diagnose-patient", "select-knowledge-base", "open-evaluation"]) {
+      const button = screen.getByTestId(testId);
+      expect(button).toBeDisabled();
+      expect(button.closest(".home-screen-disabled-wrap")).toHaveAttribute("title", "Build a knowledge base first.");
+    }
+    for (const testId of ["build-kb", "extract-sources", "open-compare", "open-inspector", "manage-patient-context", "select-llm-provider"]) {
+      expect(screen.getByTestId(testId)).toBeEnabled();
+    }
+    expect(screen.queryByTestId("continue-diagnosis")).not.toBeInTheDocument();
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(onContinue).not.toHaveBeenCalled();
+    expect(screen.getByTestId("developer-mode-panel")).toBeInTheDocument();
   });
 
   it("lists LLM use cases and catalog properties", async () => {
